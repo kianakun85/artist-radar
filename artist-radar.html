@@ -251,9 +251,12 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
       if (sort === "deadline") return String(a.deadline || "9999").localeCompare(String(b.deadline || "9999"));
       return Number(b.match_score == null ? 0 : b.match_score) - Number(a.match_score == null ? 0 : a.match_score);
     });
-    var timeTxt = generatedAt ? " · 갱신 " + generatedAt.slice(0, 16).replace("T", " ") : "";
-    if (items.length > 0 || byId("statusLine").textContent.indexOf("JSON 없음") === -1) {
-      byId("statusLine").textContent = "표시 " + listData.length + "건 · 전체 " + items.length + "건 · 저장 " + saved.size + " · 숨김 " + hidden.size + timeTxt;
+    var timeTxt = "";
+    if (generatedAt) {
+      var dt = new Date(generatedAt);
+      timeTxt = isNaN(dt.getTime())
+        ? " · 갱신 " + generatedAt.slice(0, 16).replace("T", " ")
+        : " · 갱신 " + dt.toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
     }
     if (!listData.length) {
       byId("list").innerHTML = '<div class="empty">표시할 공고가 없습니다.</div>';
