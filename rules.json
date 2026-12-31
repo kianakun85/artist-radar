@@ -1,12 +1,4 @@
 {
-  "exclude_terms": [
-    "druckgrafik", "radierung", "lithografie", "siebdruck", "holzschnitt", "printmaking",
-    "u35", "unter 35", "under 35",
-    "stellenausschreibung", "job", "vacancies", "채용", "기관 전용"
-  ],
-  "low_priority_terms": ["sculpture", "skulptur", "kinetic", "키네틱"],
-  "review_terms": [
-    "installation", "rauminstallation", "wohnsitz", "residency requirement",
-    "german only", "deutschkenntnisse", "pdf"
-  ]
+  "include_keywords": ["stipendi", "residen", "residency", "förder"],
+  "exclude_keywords": []
 }
