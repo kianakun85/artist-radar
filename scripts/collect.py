@@ -12,14 +12,24 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 BBK_URL = "https://www.bbk-bundesverband.de/ausschreibungen/aktuelle-ausschreibungen"
 
-NOISE_PATTERNS = (
-    "/service/kontakt",
-    "/service/sitemap",
-    "/service/impressum",
-    "/service/datenschutzerklaerung",
-    "/aktuelles/newsletter",
-    "/meldeformular-fuer-ausschreibungen",
-)
+SKIP_URLS = {
+    "https://www.bbk-bundesverband.de",
+    "https://www.bbk-bundesverband.de/ueber-uns",
+    "https://www.bbk-bundesverband.de/aktuelles",
+    "https://www.bbk-bundesverband.de/beruf-kunst",
+    "https://www.bbk-bundesverband.de/ausschreibungen",
+    "https://www.bbk-bundesverband.de/ausschreibungen/aktuelle-ausschreibungen",
+    "https://www.bbk-bundesverband.de/projekte",
+    "https://www.bbk-bundesverband.de/publikationen",
+    "https://www.bbk-bundesverband.de/ausschreibungen/meldeformular-fuer-ausschreibungen",
+    "https://www.bbk-bundesverband.de/ausschreibungen/service/suche",
+    "https://www.bbk-bundesverband.de/ausschreibungen/service/login",
+    "https://www.bbk-bundesverband.de/ausschreibungen/service/kontakt",
+    "https://www.bbk-bundesverband.de/ausschreibungen/service/sitemap",
+    "https://www.bbk-bundesverband.de/ausschreibungen/service/impressum",
+    "https://www.bbk-bundesverband.de/ausschreibungen/service/datenschutzerklaerung",
+    "https://www.bbk-bundesverband.de/aktuelles/newsletter",
+}
 
 DATE_RE = re.compile(
     r"(\d{1,2}\.\s*[A-Za-zÀ-ÿ]+\s*\d{4}|\d{1,2}\.\d{1,2}\.\d{2,4}|\d{4}-\d{2}-\d{2})"
@@ -39,9 +49,15 @@ def clean_text(text: str) -> str:
     return " ".join((text or "").split())
 
 
-def is_noise_url(url: str) -> bool:
-    u = url.lower()
-    return any(p in u for p in NOISE_PATTERNS)
+def is_in_chrome(el) -> bool:
+    for parent in el.parents:
+        name = (parent.name or "").lower()
+        if name in ("header", "nav", "footer", "aside"):
+            return True
+        cls = " ".join(parent.get("class") or []).lower()
+        if any(k in cls for k in ("nav", "menu", "header", "footer", "breadcrumb", "cookie")):
+            return True
+    return False
 
 
 def fetch_bbk_only() -> list[dict]:
@@ -56,22 +72,26 @@ def fetch_bbk_only() -> list[dict]:
     res.raise_for_status()
 
     soup = BeautifulSoup(res.text, "html.parser")
+    main = soup.find("main") or soup
+
     items = []
     seen_keys = set()
 
-    # 1차: 카드/항목 단위 블록에서 제목, 기간, 링크 추출
-    for blk in soup.select("article, li, .ce-textpic, .frame, .news-item, tr"):
+    # 1차: 본문 내 카드/아티클/테이블 행 단위 추출 (메뉴·헤더·푸터 제외)
+    for blk in main.select("article, .ce-textpic, .news-item, tr"):
+        if is_in_chrome(blk):
+            continue
         a = blk.find("a", href=True)
-        if not a:
+        if not a or is_in_chrome(a):
             continue
+
         href = urljoin(BBK_URL, a["href"]).split("#")[0].rstrip("/")
-        if "bbk-bundesverband.de" not in href or is_noise_url(href):
-            continue
-        if href.endswith("/aktuelle-ausschreibungen"):
+        if not href.startswith("http") or href in SKIP_URLS:
             continue
 
         heading = blk.find(["h1", "h2", "h3", "h4"])
-        title = clean_text(heading.get_text(" ", strip=True) if heading else a.get_text(" ", strip=True))
+        raw_title = heading.get_text(" ", strip=True) if heading else a.get_text(" ", strip=True)
+        title = clean_text(raw_title)
         if len(title) < 4:
             continue
 
@@ -95,29 +115,35 @@ def fetch_bbk_only() -> list[dict]:
                 "summary_ko": txt[:240],
                 "match_score": 6,
                 "verdict": "review",
-                "match_reasons": ["BBK 단일 페이지 수집"],
+                "match_reasons": ["BBK 본문 카드 수집"],
                 "links": [{"label": "BBK 원문", "url": href}],
             }
         )
 
-    # 2차: 블록이 0개일 때 /ausschreibungen/ 하위 링크 폴백
+    # 2차: 카드 블록이 없으면 본문 내 /ausschreibungen/ 상세 링크만 추출
     if not items:
-        for a in soup.select("a[href]"):
+        for a in main.select("a[href]"):
+            if is_in_chrome(a):
+                continue
             href = urljoin(BBK_URL, a["href"]).split("#")[0].rstrip("/")
             if "bbk-bundesverband.de" not in href or "/ausschreibungen/" not in href:
                 continue
-            if href.endswith("/aktuelle-ausschreibungen") or is_noise_url(href):
+            if href in SKIP_URLS:
                 continue
             title = clean_text(a.get_text(" ", strip=True))
-            if len(title) < 4:
+            if len(title) < 6:
                 continue
+
             key = (title.lower(), href)
             if key in seen_keys:
                 continue
             seen_keys.add(key)
-            parent_txt = clean_text(a.parent.get_text(" ", strip=True) if a.parent else title)
+
+            parent = a.find_parent(["article", "div", "section"]) or a.parent
+            parent_txt = clean_text(parent.get_text(" ", strip=True) if parent else title)
             date_match = DATE_RE.search(parent_txt)
             deadline = date_match.group(1) if date_match else "-"
+
             uid = hashlib.sha1(f"{title}|{href}".encode("utf-8")).hexdigest()[:16]
             items.append(
                 {
@@ -129,7 +155,7 @@ def fetch_bbk_only() -> list[dict]:
                     "summary_ko": parent_txt[:240],
                     "match_score": 5,
                     "verdict": "review",
-                    "match_reasons": ["BBK 링크 폴백"],
+                    "match_reasons": ["BBK 본문 링크 수집"],
                     "links": [{"label": "BBK 원문", "url": href}],
                 }
             )
