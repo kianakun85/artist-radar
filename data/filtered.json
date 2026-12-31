@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:02:22.066531+00:00",
+  "generated_at": "2026-12-31T17:22:04.855987+00:00",
   "items": [
     {
       "id": "6b0e5fea3f236d30",
@@ -50,11 +50,10 @@
       "title": "Druckgrafikstipendium",
       "deadline": "2027-01-31",
       "summary_ko": "BBK 등록일 15.12.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
-        "기간 한정",
-        "키워드: stipendi"
+        "기간 한정"
       ],
       "links": [
         {
@@ -177,11 +176,10 @@
       "title": "Schwalenberg-Stipendium 2027",
       "deadline": "2027-02-14",
       "summary_ko": "BBK 등록일 09.12.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
-        "기간 한정",
-        "키워드: stipendi"
+        "기간 한정"
       ],
       "links": [
         {
@@ -201,11 +199,10 @@
       "title": "Artists-in-Residence am Kunst_Raum Weiherhof",
       "deadline": "2027-01-31",
       "summary_ko": "BBK 등록일 02.12.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
-        "기간 한정",
-        "키워드: residen"
+        "기간 한정"
       ],
       "links": [
         {
@@ -244,11 +241,10 @@
       "title": "Supalife Siebdruck Residenz",
       "deadline": "2027-01-31",
       "summary_ko": "BBK 등록일 30.11.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
-        "기간 한정",
-        "키워드: residen"
+        "기간 한정"
       ],
       "links": [
         {
@@ -291,11 +287,10 @@
       "title": "Aufenthaltsstipendium 2027",
       "deadline": "2027-01-16",
       "summary_ko": "BBK 등록일 25.11.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
-        "기간 한정",
-        "키워드: stipendi"
+        "기간 한정"
       ],
       "links": [
         {
@@ -380,11 +375,10 @@
       "title": "Internationale Ausschreibung 3 Kunst-Stipendien „Traum\"",
       "deadline": "2027-02-15",
       "summary_ko": "BBK 등록일 17.11.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
-        "기간 한정",
-        "키워드: stipendi"
+        "기간 한정"
       ],
       "links": [
         {
@@ -404,11 +398,10 @@
       "title": "BB Stiftung // PRIVATE VIEW // Ausstellungs- und Projektstipendien",
       "deadline": "2027-01-11",
       "summary_ko": "BBK 등록일 16.11.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
-        "기간 한정",
-        "키워드: stipendi"
+        "기간 한정"
       ],
       "links": [
         {
@@ -428,12 +421,11 @@
       "title": "artist in residence für Künstler*in vom 15. April bis zum 15. Mai 2027.",
       "deadline": "2026-02-01",
       "summary_ko": "BBK 등록일 10.11.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "review",
       "match_reasons": [
         "기간 한정",
-        "마감일이 지남: 원문 확인",
-        "키워드: residen"
+        "마감일이 지남: 원문 확인"
       ],
       "links": [
         {
@@ -541,11 +533,10 @@
       "title": "Projektstipendium KunstKommunikation 28",
       "deadline": "2027-02-10",
       "summary_ko": "BBK 등록일 01.10.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
-        "기간 한정",
-        "키워드: stipendi"
+        "기간 한정"
       ],
       "links": [
         {
@@ -622,11 +613,10 @@
       "title": "AUSSCHREIBUNG FÜR DEN FÖRDERPREIS DER ANTONIA UND HERMANN GÖTZ-STIFTUNG 2027",
       "deadline": "2027-05-04",
       "summary_ko": "BBK 등록일 29.06.2026",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
-        "기간 한정",
-        "키워드: förder"
+        "기간 한정"
       ],
       "links": [
         {
@@ -669,12 +659,11 @@
       "title": "Ateliers in Mecklenburg",
       "deadline": "",
       "summary_ko": "BBK 등록일 23.09.2013",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "review",
       "match_reasons": [
         "정기·상시",
-        "마감일 없음",
-        "키워드: förder"
+        "마감일 없음"
       ],
       "links": [
         {
@@ -710,12 +699,11 @@
       "title": "ifa - Ausstellungsförderung",
       "deadline": "2027-01-31",
       "summary_ko": "",
-      "match_score": 7,
+      "match_score": 5,
       "verdict": "match",
       "match_reasons": [
         "정기·상시",
-        "halbjährlich",
-        "키워드: förder"
+        "halbjährlich"
       ],
       "links": [
         {
