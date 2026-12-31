@@ -1,1 +1,35 @@
+name: Artist Radar Scan
 
+on:
+  schedule:
+    - cron: "0 6 * * 1,4"   # 매주 월·목 06:00 UTC
+  workflow_dispatch:
+
+concurrency:
+  group: artist-radar-scan
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/collect.py
+      - name: Commit updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/collected.json data/filtered.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update artist radar data"
+            git push
+          fi
