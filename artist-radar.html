@@ -7,8 +7,8 @@
 <style>
 :root {
   color-scheme: light dark;
-  --bg: #fafafa; --surface: #fff; --surface-2: #f4f4f5; --border: #e4e4e7;
-  --text: #09090b; --muted: #71717a; --accent: #18181b; --accent-text: #fff;
+  --bg: #fafafa; --surface: #ffffff; --surface-2: #f4f4f5; --border: #e4e4e7;
+  --text: #09090b; --muted: #71717a; --accent: #18181b; --accent-text: #ffffff;
   --blue: #2563eb; --blue-bg: #eff6ff; --green: #059669; --green-bg: #ecfdf5;
   --amber: #b45309; --amber-bg: #fffbeb;
 }
@@ -21,16 +21,25 @@
   }
 }
 * { box-sizing: border-box; }
-body { margin: 0; padding: 28px 18px 60px; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Pretendard", sans-serif; }
-.app { max-width: 820px; margin: 0 auto; }
+body {
+  margin: 0; padding: 28px 18px 60px; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Pretendard", sans-serif;
+}
+.app { max-width: 820px; margin: 0 auto; position: relative; z-index: 1; }
 header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 18px; flex-wrap: wrap; }
 h1 { margin: 0; font-size: 26px; font-weight: 800; }
 .stats { margin-top: 4px; font-size: 13px; color: var(--muted); }
 .header-actions { display: flex; gap: 8px; }
-button, input, select { font: inherit; font-size: 13px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); height: 36px; padding: 0 12px; }
+button, input, select {
+  font: inherit; font-size: 13px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); height: 36px; padding: 0 12px;
+}
 button { cursor: pointer; font-weight: 600; }
 button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
-.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px; margin-bottom: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
+.toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px;
+  margin-bottom: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+}
 .tabs { display: inline-flex; background: var(--surface-2); padding: 3px; border-radius: 10px; gap: 2px; }
 .tab { height: 30px; padding: 0 12px; border: none; background: transparent; color: var(--muted); border-radius: 8px; font-size: 12px; }
 .tab.active { background: var(--surface); color: var(--text); }
@@ -56,8 +65,11 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
 .mini-btn { height: 30px; padding: 0 10px; border-radius: 8px; font-size: 12px; color: var(--muted); }
 .mini-btn.saved { color: var(--blue); border-color: var(--blue); background: var(--blue-bg); }
 .empty { padding: 48px 20px; text-align: center; color: var(--muted); background: var(--surface); border: 1px dashed var(--border); border-radius: 16px; }
-.modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.5); align-items: center; justify-content: center; padding: 16px; z-index: 50; }
-.modal.active { display: flex; }
+.modal {
+  display: none; pointer-events: none; position: fixed; inset: 0;
+  background: rgba(0,0,0,.5); align-items: center; justify-content: center; padding: 16px; z-index: 50;
+}
+.modal.active { display: flex; pointer-events: auto; }
 .modal-box { width: 100%; max-width: 400px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px; display: grid; gap: 10px; }
 .modal-actions { display: flex; gap: 8px; }
 .modal-actions button { flex: 1; }
@@ -68,22 +80,22 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
   <header>
     <div>
       <h1>Artist Radar</h1>
-      <div id="statusLine" class="stats">불러오는 중...</div>
+      <div id="statusLine" class="stats">준비됨</div>
     </div>
     <div class="header-actions">
-      <button id="btnLocal">JSON</button>
-      <button id="btnReload">새로고침</button>
-      <button id="btnSettings" class="primary">설정</button>
-      <input id="localJsonInput" type="file" accept=".json,application/json" hidden>
+      <button id="btnLocal" type="button">JSON</button>
+      <button id="btnReload" type="button">새로고침</button>
+      <button id="btnSettings" type="button" class="primary">설정</button>
+      <input id="localJsonInput" type="file" accept=".json,application/json" style="display:none">
     </div>
   </header>
 
   <section class="toolbar">
     <div class="tabs" id="tabs">
-      <button class="tab active" data-tab="match">추천</button>
-      <button class="tab" data-tab="review">검토</button>
-      <button class="tab" data-tab="saved">저장함</button>
-      <button class="tab" data-tab="hidden">숨김</button>
+      <button class="tab active" type="button" data-tab="match">추천</button>
+      <button class="tab" type="button" data-tab="review">검토</button>
+      <button class="tab" type="button" data-tab="saved">저장함</button>
+      <button class="tab" type="button" data-tab="hidden">숨김</button>
     </div>
     <input id="searchInput" type="search" placeholder="키워드·기관 검색">
     <div class="score-filter">
@@ -102,147 +114,201 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
 
 <div id="settingsModal" class="modal">
   <div class="modal-box">
-    <h2>연결 설정 (Public 저장소 권장)</h2>
+    <h2>연결 설정</h2>
     <label>GitHub Owner</label>
-    <input id="cfgOwner" type="text" placeholder="예: kiwanchoi">
+    <input id="cfgOwner" type="text" value="kianakun85">
     <label>Repository</label>
-    <input id="cfgRepo" type="text" placeholder="artist-radar">
+    <input id="cfgRepo" type="text" value="artist-radar">
     <label>Branch</label>
-    <input id="cfgBranch" type="text" placeholder="main">
+    <input id="cfgBranch" type="text" value="main">
     <label>JSON 경로</label>
-    <input id="cfgPath" type="text" placeholder="data/filtered.json">
+    <input id="cfgPath" type="text" value="data/filtered.json">
     <div class="modal-actions">
-      <button id="btnCancelCfg">취소</button>
-      <button id="btnSaveCfg" class="primary">저장 및 불러오기</button>
+      <button id="btnCancelCfg" type="button">취소</button>
+      <button id="btnSaveCfg" type="button" class="primary">저장 및 불러오기</button>
     </div>
   </div>
 </div>
 
 <script>
-const CFG_KEY = "ar_cfg_v3";
-const SAVED_KEY = "ar_saved_ids";
-const HIDDEN_KEY = "ar_hidden_ids";
-let items = [];
-let generatedAt = "";
-let currentTab = "match";
+(function () {
+  var CFG_KEY = "ar_cfg_v4";
+  var SAVED_KEY = "ar_saved_ids";
+  var HIDDEN_KEY = "ar_hidden_ids";
+  var items = [];
+  var generatedAt = "";
+  var currentTab = "match";
 
-const readJson = (k, fb) => { try { return JSON.parse(localStorage.getItem(k) || JSON.stringify(fb)); } catch { return fb; } };
-const writeJson = (k, v) => localStorage.setItem(k, JSON.stringify(v));
-const getSaved = () => new Set(readJson(SAVED_KEY, []));
-const getHidden = () => new Set(readJson(HIDDEN_KEY, []));
-const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
-const safeUrl = u => /^https?:\/\//i.test(String(u || "").trim()) ? String(u).trim() : "";
-
-function applyPayload(parsed) {
-  if (Array.isArray(parsed)) { items = parsed; generatedAt = ""; }
-  else { items = Array.isArray(parsed?.items) ? parsed.items : []; generatedAt = parsed?.generated_at || ""; }
-  render();
-}
-
-async function loadData() {
-  const cfg = readJson(CFG_KEY, {});
-  const candidates = [];
-  if (cfg.owner && cfg.repo) {
-    candidates.push(`https://raw.githubusercontent.com/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/${encodeURIComponent(cfg.branch || "main")}/${(cfg.path || "data/filtered.json").replace(/^\/+/, "")}`);
+  function byId(id) { return document.getElementById(id); }
+  function readJson(k, fb) {
+    try { return JSON.parse(localStorage.getItem(k) || JSON.stringify(fb)); }
+    catch (e) { return fb; }
   }
-  candidates.push("data/filtered.json");
-
-  statusLine.textContent = "공고를 불러오는 중...";
-  for (const url of candidates) {
-    try {
-      const res = await fetch(url, { cache: "no-store" });
-      if (!res.ok) continue;
-      applyPayload(await res.json());
+  function writeJson(k, v) {
+    try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}
+  }
+  function getSaved() { return new Set(readJson(SAVED_KEY, [])); }
+  function getHidden() { return new Set(readJson(HIDDEN_KEY, [])); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (m) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m];
+    });
+  }
+  function safeUrl(u) {
+    var s = String(u || "").trim();
+    return /^https?:\/\//i.test(s) ? s : "";
+  }
+  function applyPayload(parsed) {
+    if (Array.isArray(parsed)) {
+      items = parsed;
+      generatedAt = "";
+    } else if (parsed && Array.isArray(parsed.items)) {
+      items = parsed.items;
+      generatedAt = parsed.generated_at || "";
+    } else {
+      items = [];
+      generatedAt = "";
+    }
+    render();
+  }
+  function loadData() {
+    var cfg = readJson(CFG_KEY, { owner: "kianakun85", repo: "artist-radar", branch: "main", path: "data/filtered.json" });
+    var owner = (cfg.owner || "kianakun85").trim();
+    var repo = (cfg.repo || "artist-radar").trim();
+    var branch = (cfg.branch || "main").trim();
+    var path = (cfg.path || "data/filtered.json").replace(/^\/+/, "");
+    var urls = [
+      "https://raw.githubusercontent.com/" + encodeURIComponent(owner) + "/" + encodeURIComponent(repo) + "/" + encodeURIComponent(branch) + "/" + path + "?t=" + Date.now(),
+      "data/filtered.json?t=" + Date.now()
+    ];
+    byId("statusLine").textContent = "공고를 불러오는 중...";
+    function tryNext(i) {
+      if (i >= urls.length) {
+        byId("statusLine").textContent = "JSON을 찾지 못했습니다. [JSON]으로 파일을 열거나 [설정]을 확인하세요.";
+        render();
+        return;
+      }
+      fetch(urls[i], { cache: "no-store" })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(applyPayload)
+        .catch(function () { tryNext(i + 1); });
+    }
+    tryNext(0);
+  }
+  function render() {
+    var saved = getSaved(), hidden = getHidden();
+    var q = byId("searchInput").value.trim().toLowerCase();
+    var minS = Number(byId("minScore").value || 0);
+    var sort = byId("sortSelect").value;
+    var listData = items.filter(function (it) {
+      var id = String(it.id || it.title || "");
+      var verdict = it.verdict || "match";
+      var score = Number(it.match_score == null ? 0 : it.match_score);
+      if (currentTab === "hidden") return hidden.has(id);
+      if (hidden.has(id)) return false;
+      if (currentTab === "saved") return saved.has(id);
+      if (currentTab === "review") return verdict === "review";
+      return verdict !== "review" && score >= minS;
+    }).filter(function (it) {
+      if (!q) return true;
+      var reasons = Array.isArray(it.match_reasons) ? it.match_reasons.join(" ") : "";
+      var blob = (it.title || "") + " " + (it.organization || "") + " " + (it.summary_ko || "") + " " + reasons;
+      return blob.toLowerCase().indexOf(q) !== -1;
+    }).sort(function (a, b) {
+      if (sort === "deadline") return String(a.deadline || "9999").localeCompare(String(b.deadline || "9999"));
+      return Number(b.match_score == null ? 0 : b.match_score) - Number(a.match_score == null ? 0 : a.match_score);
+    });
+    var timeTxt = generatedAt ? " · 갱신 " + generatedAt.slice(0, 16).replace("T", " ") : "";
+    byId("statusLine").textContent = "표시 " + listData.length + "건 · 전체 " + items.length + "건 · 저장 " + saved.size + " · 숨김 " + hidden.size + timeTxt;
+    if (!listData.length) {
+      byId("list").innerHTML = '<div class="empty">표시할 공고가 없습니다.</div>';
       return;
-    } catch {}
-  }
-  statusLine.textContent = "JSON을 찾지 못했습니다. [설정]에서 Owner/Repo를 입력하거나 [JSON]으로 파일을 여세요.";
-}
-
-function render() {
-  const saved = getSaved(), hidden = getHidden();
-  const q = searchInput.value.trim().toLowerCase();
-  const minS = Number(minScore.value || 0);
-  const sort = sortSelect.value;
-
-  const listData = items.filter(it => {
-    const id = String(it.id || it.title || "");
-    const verdict = it.verdict || "match";
-    const score = Number(it.match_score ?? 0);
-    if (currentTab === "hidden") return hidden.has(id);
-    if (hidden.has(id)) return false;
-    if (currentTab === "saved") return saved.has(id);
-    if (currentTab === "review") return verdict === "review";
-    return verdict !== "review" && score >= minS;
-  }).filter(it => {
-    if (!q) return true;
-    const blob = `${it.title || ""} ${it.organization || ""} ${it.summary_ko || ""} ${(it.match_reasons || []).join(" ")}`.toLowerCase();
-    return blob.includes(q);
-  }).sort((a, b) => sort === "deadline"
-    ? String(a.deadline || "9999").localeCompare(String(b.deadline || "9999"))
-    : Number(b.match_score ?? 0) - Number(a.match_score ?? 0));
-
-  const timeTxt = generatedAt ? ` · 갱신 ${generatedAt.slice(0, 16).replace("T", " ")}` : "";
-  statusLine.textContent = `표시 ${listData.length}건 · 전체 ${items.length}건 · 저장 ${saved.size} · 숨김 ${hidden.size}${timeTxt}`;
-
-  if (!listData.length) {
-    list.innerHTML = `<div class="empty">표시할 공고가 없습니다.</div>`;
-    return;
-  }
-
-  list.innerHTML = listData.map(it => {
-    const id = String(it.id || it.title || "");
-    const verdict = it.verdict || "match";
-    const isSaved = saved.has(id), isHidden = hidden.has(id);
-    const links = (it.links || []).map(lk => {
-      const u = safeUrl(lk.url);
-      return u ? `<a class="link-btn" href="${esc(u)}" target="_blank" rel="noopener">${esc(lk.label || "원문")}</a>` : "";
+    }
+    byId("list").innerHTML = listData.map(function (it) {
+      var id = String(it.id || it.title || "");
+      var verdict = it.verdict || "match";
+      var isSaved = saved.has(id), isHidden = hidden.has(id);
+      var links = (Array.isArray(it.links) ? it.links : []).map(function (lk) {
+        var u = safeUrl(lk && lk.url);
+        return u ? '<a class="link-btn" href="' + esc(u) + '" target="_blank" rel="noopener">' + esc((lk && lk.label) || "원문") + "</a>" : "";
+      }).join("");
+      var tags = (Array.isArray(it.match_reasons) ? it.match_reasons.slice(0, 6) : []).map(function (r) {
+        return '<span class="tag">' + esc(r) + "</span>";
+      }).join("");
+      return '<article class="card" data-id="' + esc(id) + '">' +
+        '<div class="pill-group">' +
+          '<span class="pill deadline">마감 ' + esc(it.deadline || "-") + "</span>" +
+          '<span class="pill score">점수 ' + esc(it.match_score == null ? 0 : it.match_score) + "</span>" +
+          (verdict === "review" ? '<span class="pill verdict-review">검토 필요</span>' : "") +
+          '<span class="pill source">' + esc(it.source || "") + "</span>" +
+        "</div>" +
+        '<h2 class="title">' + esc(it.title || "") + "</h2>" +
+        '<p class="org">' + esc(it.organization || "") + "</p>" +
+        (it.summary_ko ? '<p class="summary">' + esc(it.summary_ko) + "</p>" : "") +
+        (tags ? '<div class="tags">' + tags + "</div>" : "") +
+        '<div class="card-foot"><div class="links">' + links + '</div><div class="card-actions">' +
+          '<button class="mini-btn ' + (isSaved ? "saved" : "") + '" type="button" data-act="save">' + (isSaved ? "저장됨" : "저장") + "</button>" +
+          '<button class="mini-btn" type="button" data-act="hide">' + (isHidden ? "복구" : "숨기기") + "</button>" +
+        "</div></div></article>";
     }).join("");
-    const tags = (it.match_reasons || []).slice(0, 6).map(r => `<span class="tag">${esc(r)}</span>`).join("");
-
-    return `<article class="card" data-id="${esc(id)}">
-      <div class="pill-group">
-        <span class="pill deadline">마감 ${esc(it.deadline || "-")}</span>
-        <span class="pill score">점수 ${esc(it.match_score ?? 0)}</span>
-        ${verdict === "review" ? `<span class="pill verdict-review">검토 필요</span>` : ""}
-        <span class="pill source">${esc(it.source || "")}</span>
-      </div>
-      <h2 class="title">${esc(it.title || "")}</h2>
-      <p class="org">${esc(it.organization || "")}</p>
-      ${it.summary_ko ? `<p class="summary">${esc(it.summary_ko)}</p>` : ""}
-      ${tags ? `<div class="tags">${tags}</div>` : ""}
-      <div class="card-foot">
-        <div class="links">${links}</div>
-        <div class="card-actions">
-          <button class="mini-btn ${isSaved ? "saved" : ""}" data-act="save">${isSaved ? "저장됨" : "저장"}</button>
-          <button class="mini-btn" data-act="hide">${isHidden ? "복구" : "숨기기"}</button>
-        </div>
-      </div>
-    </article>`;
-  }).join("");
-}
-
-tabs.addEventListener("click", e => {
-  const btn = e.target.closest(".tab");
-  if (!btn) return;
-  currentTab = btn.dataset.tab;
-  tabs.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b === btn));
-  render();
-});
-
-list.addEventListener("click", e => {
-  const btn = e.target.closest("button[data-act]");
-  const card = e.target.closest(".card");
-  if (!btn || !card) return;
-  const id = card.dataset.id;
-  if (btn.dataset.act === "save") {
-    const s = getSaved(); s.has(id) ? s.delete(id) : s.add(id); writeJson(SAVED_KEY, [...s]);
-  } else {
-    const h = getHidden(); h.has(id) ? h.delete(id) : h.add(id); writeJson(HIDDEN_KEY, [...h]);
   }
-  render();
-});
 
-searchInput.addEventListener("input", render);
-minScore.addEventListener("input", () => { minScoreVal.textContent = minScore.value; render(); });
-sortSelect.add
+  byId("tabs").addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest(".tab") : null;
+    if (!btn) return;
+    currentTab = btn.getAttribute("data-tab");
+    var all = byId("tabs").querySelectorAll(".tab");
+    for (var i = 0; i < all.length; i++) all[i].classList.toggle("active", all[i] === btn);
+    render();
+  });
+  byId("list").addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("button[data-act]") : null;
+    var card = e.target.closest ? e.target.closest(".card") : null;
+    if (!btn || !card) return;
+    var id = card.getAttribute("data-id");
+    if (btn.getAttribute("data-act") === "save") {
+      var s = getSaved(); s.has(id) ? s.delete(id) : s.add(id); writeJson(SAVED_KEY, Array.from(s));
+    } else {
+      var h = getHidden(); h.has(id) ? h.delete(id) : h.add(id); writeJson(HIDDEN_KEY, Array.from(h));
+    }
+    render();
+  });
+  byId("searchInput").addEventListener("input", render);
+  byId("minScore").addEventListener("input", function () { byId("minScoreVal").textContent = byId("minScore").value; render(); });
+  byId("sortSelect").addEventListener("change", render);
+  byId("btnReload").addEventListener("click", loadData);
+  byId("btnLocal").addEventListener("click", function () { byId("localJsonInput").click(); });
+  byId("localJsonInput").addEventListener("change", function (e) {
+    var f = e.target.files && e.target.files[0];
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function () {
+      try { applyPayload(JSON.parse(String(r.result || "{}"))); }
+      catch (err) { byId("statusLine").textContent = "JSON 오류: " + err.message; }
+    };
+    r.readAsText(f, "utf-8");
+  });
+  byId("btnSettings").addEventListener("click", function () {
+    var cfg = readJson(CFG_KEY, { owner: "kianakun85", repo: "artist-radar", branch: "main", path: "data/filtered.json" });
+    byId("cfgOwner").value = cfg.owner || "kianakun85";
+    byId("cfgRepo").value = cfg.repo || "artist-radar";
+    byId("cfgBranch").value = cfg.branch || "main";
+    byId("cfgPath").value = cfg.path || "data/filtered.json";
+    byId("settingsModal").classList.add("active");
+  });
+  byId("btnCancelCfg").addEventListener("click", function () { byId("settingsModal").classList.remove("active"); });
+  byId("btnSaveCfg").addEventListener("click", function () {
+    writeJson(CFG_KEY, {
+      owner: byId("cfgOwner").value.trim(),
+      repo: byId("cfgRepo").value.trim(),
+      branch: byId("cfgBranch").value.trim() || "main",
+      path: byId("cfgPath").value.trim() || "data/filtered.json"
+    });
+    byId("settingsModal").classList.remove("active");
+    loadData();
+  });
+  loadData();
+})();
+</script>
+</body>
+</html>
