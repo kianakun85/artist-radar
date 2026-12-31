@@ -176,13 +176,10 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     var s = String(u || "").trim();
     return /^https?:\/\//i.test(s) ? s : "";
   }
-  function formatTime(iso) {
-    if (!iso) return "";
+   function formatTime(iso) {
     var dt = new Date(iso);
-    if (isNaN(dt.getTime())) return " · 갱신 " + String(iso).slice(0, 16).replace("T", " ");
-    return " · 갱신 " + dt.toLocaleString(undefined, {
-      month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit"
-    });
+    if (!iso || isNaN(dt.getTime())) return "";
+    return " · 갱신 " + dt.toLocaleString("ko-KR", { timeZone: "Europe/Berlin", dateStyle: "medium", timeStyle: "short" }) + " (독일 시간)";
   }
   function applyPayload(parsed) {
     loadFailed = false;
