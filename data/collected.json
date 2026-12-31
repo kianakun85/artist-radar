@@ -1,4 +1,119 @@
 {
-  "generated_at": "2026-12-31T16:33:50.517520+00:00",
-  "items": []
+  "generated_at": "2026-12-31T16:38:36.085618+00:00",
+  "items": [
+    {
+      "id": "https://www.bbk-bundesverband.de/ausschreibungen/meldeformular-fuer-ausschreibungen",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Meldeformular für Ausschreibungen",
+      "deadline": "-",
+      "summary_ko": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 목록 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ausschreibungen/meldeformular-fuer-ausschreibungen"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bbk-bundesverband.de/ausschreibungen/service/kontakt/",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Kontakt",
+      "deadline": "-",
+      "summary_ko": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 목록 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ausschreibungen/service/kontakt/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bbk-bundesverband.de/ausschreibungen/aktuelles/newsletter/",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Newsletter",
+      "deadline": "-",
+      "summary_ko": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 목록 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ausschreibungen/aktuelles/newsletter/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bbk-bundesverband.de/ausschreibungen/service/sitemap/",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Sitemap",
+      "deadline": "-",
+      "summary_ko": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 목록 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ausschreibungen/service/sitemap/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bbk-bundesverband.de/ausschreibungen/service/impressum/",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Impressum",
+      "deadline": "-",
+      "summary_ko": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 목록 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ausschreibungen/service/impressum/"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bbk-bundesverband.de/ausschreibungen/service/datenschutzerklaerung/",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Datenschutzerklärung",
+      "deadline": "-",
+      "summary_ko": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 목록 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ausschreibungen/service/datenschutzerklaerung/"
+        }
+      ]
+    }
+  ]
 }
