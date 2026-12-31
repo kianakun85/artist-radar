@@ -1,5 +1,4 @@
 import json
-import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -11,6 +10,21 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 BBK_URL = "https://www.bbk-bundesverband.de/ausschreibungen/aktuelle-ausschreibungen"
+
+SKIP_PATH_PARTS = (
+    "/service/",
+    "/aktuelles/",
+    "/kontakt",
+    "/newsletter",
+    "/sitemap",
+    "/impressum",
+    "/datenschutz",
+    "/meldeformular",
+    "/ueber-uns",
+    "/verband",
+    "/mitglied",
+    "/presse",
+)
 
 
 def load_json(path: Path, default):
@@ -33,29 +47,36 @@ def fetch_bbk() -> list[dict]:
     res.raise_for_status()
 
     soup = BeautifulSoup(res.text, "html.parser")
+    main = soup.find("main") or soup
+
     seen_urls = set()
     items = []
 
-    for a in soup.select("a[href]"):
+    for a in main.select("a[href]"):
         href = (a.get("href") or "").strip()
         title = " ".join(a.get_text(" ", strip=True).split())
-        if not href or len(title) < 6:
+        if not href or len(title) < 8:
             continue
 
-        full_url = urljoin(BBK_URL, href)
-        if "bbk-bundesverband.de" not in full_url:
+        full_url = urljoin(BBK_URL, href).split("#")[0].rstrip("/")
+        lower_url = full_url.lower()
+
+        if "bbk-bundesverband.de" not in lower_url:
             continue
-        if "/ausschreibungen/" not in full_url or full_url.rstrip("/").endswith(
-            "aktuelle-ausschreibungen"
+        if "/ausschreibungen/" not in lower_url:
+            continue
+        if lower_url.endswith("/ausschreibungen") or lower_url.endswith(
+            "/aktuelle-ausschreibungen"
         ):
+            continue
+        if any(part in lower_url for part in SKIP_PATH_PARTS):
             continue
         if full_url in seen_urls:
             continue
         seen_urls.add(full_url)
 
-        parent_txt = " ".join(
-            (a.parent.get_text(" ", strip=True) if a.parent else "").split()
-        )
+        container = a.find_parent(["article", "li", "div"]) or a.parent
+        parent_txt = " ".join((container.get_text(" ", strip=True) if container else "").split())
         date_match = re.search(
             r"\b(\d{1,2}\.\d{1,2}\.\d{2,4}|\d{4}-\d{2}-\d{2})\b", parent_txt
         )
@@ -71,7 +92,7 @@ def fetch_bbk() -> list[dict]:
                 "summary_ko": "",
                 "match_score": 5,
                 "verdict": "review",
-                "match_reasons": ["BBK 목록 수집"],
+                "match_reasons": ["BBK 공고 후보"],
                 "links": [{"label": "BBK 원문", "url": full_url}],
             }
         )
