@@ -1,4 +1,157 @@
 {
-  "generated_at": "2026-12-31T16:41:07.815940+00:00",
-  "items": []
+  "generated_at": "2026-12-31T16:46:33.690687+00:00",
+  "items": [
+    {
+      "id": "2c92aec954777f9c",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Über uns",
+      "deadline": "-",
+      "summary_ko": "Über uns Selbstverständnis Kodex Transparenz und Fairness BBK Arbeitsprogramm 2026-2029 BBK Handlungsfelder Geschichte des BBK Struktur Bundesdelegiertenversammlung und Bundesausschuss Bundesvorstand BBK Gremien- und Verbandsarbeit Film 50 ",
+      "match_score": 6,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 단일 페이지 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ueber-uns"
+        }
+      ]
+    },
+    {
+      "id": "f19a0e5e9a468e45",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Aktuelles",
+      "deadline": "-",
+      "summary_ko": "Aktuelles Meldungen Pressemitteilungen Newsletter Newsletter - Archiv #standwithukraine",
+      "match_score": 6,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 단일 페이지 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/aktuelles"
+        }
+      ]
+    },
+    {
+      "id": "b61a5a88f6c8d090",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Beruf Kunst",
+      "deadline": "-",
+      "summary_ko": "Beruf Kunst Ausbildung und Bildung Darlehensrückzahlung Ausstellungsvergütung Ausstellungsvergütung international Beruf Künstlerin Freier Eintritt in Museen Förderprogramme Atelierförderprogramme Förderprogramme allgemein Förderprogramme Ku",
+      "match_score": 6,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 단일 페이지 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/beruf-kunst"
+        }
+      ]
+    },
+    {
+      "id": "be623aefa934f363",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Ausschreibungen",
+      "deadline": "-",
+      "summary_ko": "Ausschreibungen Aktuelle Ausschreibungen Meldeformular für Ausschreibungen Gerstaecker Förderfonds für BBK Verbände",
+      "match_score": 6,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 단일 페이지 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ausschreibungen"
+        }
+      ]
+    },
+    {
+      "id": "c32fde45a4c9f924",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Projekte",
+      "deadline": "-",
+      "summary_ko": "Projekte Tag der Druckkunst Newsletter \"Tag der Druckkunst\" Symposien Kultur macht stark. Wir können Kunst Newsletter \"Wir können Kunst\" ProTalks Kollektive Arbeitsweisen Elternschaft und Kunst Schreiben über die eigene Kunst Honorare vs Au",
+      "match_score": 6,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 단일 페이지 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/projekte"
+        }
+      ]
+    },
+    {
+      "id": "d615687e95fa61be",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Publikationen",
+      "deadline": "-",
+      "summary_ko": "Publikationen kultur politik kultur politik - Archiv Studie zur wirtschaftlichen und sozialen Situation (2025) Impulse und Wege von der Kunst zu leben (2025) Leitfaden HONORARE ProKunsT 6 ProKunsT6 Broschüren ZEITGLEICH ZEITZEICHEN Postkart",
+      "match_score": 6,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 단일 페이지 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/publikationen"
+        }
+      ]
+    },
+    {
+      "id": "27f09c3cd3d6fb20",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Suche",
+      "deadline": "-",
+      "summary_ko": "Suche |",
+      "match_score": 6,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 단일 페이지 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ausschreibungen/service/suche"
+        }
+      ]
+    },
+    {
+      "id": "b22cacdeafc72589",
+      "source": "BBK",
+      "organization": "BBK Bundesverband",
+      "title": "Login",
+      "deadline": "-",
+      "summary_ko": "Login |",
+      "match_score": 6,
+      "verdict": "review",
+      "match_reasons": [
+        "BBK 단일 페이지 수집"
+      ],
+      "links": [
+        {
+          "label": "BBK 원문",
+          "url": "https://www.bbk-bundesverband.de/ausschreibungen/service/login"
+        }
+      ]
+    }
+  ]
 }
