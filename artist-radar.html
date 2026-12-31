@@ -67,7 +67,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
 .empty { padding: 48px 20px; text-align: center; color: var(--muted); background: var(--surface); border: 1px dashed var(--border); border-radius: 16px; }
 .modal {
   display: none; pointer-events: none; position: fixed; inset: 0;
-  background: rgba(0,0,0,.5); align-items: center; justify-content: center; padding: 16px; z-index: 50;
+  background: rgba(0,0,0,.5); align-items: center; justify-content: center; padding: 16px; z-index: 9999;
 }
 .modal.active { display: flex; pointer-events: auto; }
 .modal-box { width: 100%; max-width: 400px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px; display: grid; gap: 10px; }
@@ -80,7 +80,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
   <header>
     <div>
       <h1>Artist Radar</h1>
-      <div id="statusLine" class="stats">준비됨</div>
+      <div id="statusLine" class="stats">대기 중</div>
     </div>
     <div class="header-actions">
       <button id="btnLocal" type="button">JSON</button>
@@ -132,20 +132,31 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
 
 <script>
 (function () {
-  var CFG_KEY = "ar_cfg_v4";
+  var CFG_KEY = "ar_cfg_v5";
   var SAVED_KEY = "ar_saved_ids";
   var HIDDEN_KEY = "ar_hidden_ids";
   var items = [];
   var generatedAt = "";
   var currentTab = "match";
+  var memCfg = { owner: "kianakun85", repo: "artist-radar", branch: "main", path: "data/filtered.json" };
 
   function byId(id) { return document.getElementById(id); }
   function readJson(k, fb) {
-    try { return JSON.parse(localStorage.getItem(k) || JSON.stringify(fb)); }
-    catch (e) { return fb; }
+    try {
+      var raw = window.localStorage ? window.localStorage.getItem(k) : null;
+      return raw ? JSON.parse(raw) : fb;
+    } catch (e) { return fb; }
   }
   function writeJson(k, v) {
-    try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}
+    try { if (window.localStorage) window.localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}
+  }
+  function getCfg() {
+    var saved = readJson(CFG_KEY, null);
+    return (saved && typeof saved === "object") ? saved : memCfg;
+  }
+  function setCfg(cfg) {
+    memCfg = cfg;
+    writeJson(CFG_KEY, cfg);
   }
   function getSaved() { return new Set(readJson(SAVED_KEY, [])); }
   function getHidden() { return new Set(readJson(HIDDEN_KEY, [])); }
@@ -171,25 +182,47 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     }
     render();
   }
+  function fetchWithTimeout(url, ms) {
+    return new Promise(function (resolve, reject) {
+      var done = false;
+      var timer = setTimeout(function () {
+        if (!done) { done = true; reject(new Error("timeout")); }
+      }, ms);
+      fetch(url, { cache: "no-store" })
+        .then(function (r) {
+          clearTimeout(timer);
+          if (done) return;
+          done = true;
+          if (!r.ok) return reject(new Error("HTTP " + r.status));
+          return r.text().then(function (txt) {
+            if (!txt || !txt.trim()) return reject(new Error("empty"));
+            try { resolve(JSON.parse(txt)); } catch (e) { reject(e); }
+          });
+        })
+        .catch(function (e) {
+          clearTimeout(timer);
+          if (!done) { done = true; reject(e); }
+        });
+    });
+  }
   function loadData() {
-    var cfg = readJson(CFG_KEY, { owner: "kianakun85", repo: "artist-radar", branch: "main", path: "data/filtered.json" });
+    var cfg = getCfg();
     var owner = (cfg.owner || "kianakun85").trim();
     var repo = (cfg.repo || "artist-radar").trim();
     var branch = (cfg.branch || "main").trim();
     var path = (cfg.path || "data/filtered.json").replace(/^\/+/, "");
     var urls = [
-      "https://raw.githubusercontent.com/" + encodeURIComponent(owner) + "/" + encodeURIComponent(repo) + "/" + encodeURIComponent(branch) + "/" + path + "?t=" + Date.now(),
-      "data/filtered.json?t=" + Date.now()
+      "data/filtered.json?t=" + Date.now(),
+      "https://raw.githubusercontent.com/" + encodeURIComponent(owner) + "/" + encodeURIComponent(repo) + "/" + encodeURIComponent(branch) + "/" + path + "?t=" + Date.now()
     ];
     byId("statusLine").textContent = "공고를 불러오는 중...";
     function tryNext(i) {
       if (i >= urls.length) {
-        byId("statusLine").textContent = "JSON을 찾지 못했습니다. [JSON]으로 파일을 열거나 [설정]을 확인하세요.";
+        byId("statusLine").textContent = "JSON 없음(저장소가 Private이거나 아직 비어 있음). [설정]·[JSON] 버튼은 사용 가능합니다.";
         render();
         return;
       }
-      fetch(urls[i], { cache: "no-store" })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      fetchWithTimeout(urls[i], 5000)
         .then(applyPayload)
         .catch(function () { tryNext(i + 1); });
     }
@@ -197,13 +230,13 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
   }
   function render() {
     var saved = getSaved(), hidden = getHidden();
-    var q = byId("searchInput").value.trim().toLowerCase();
+    var q = (byId("searchInput").value || "").trim().toLowerCase();
     var minS = Number(byId("minScore").value || 0);
     var sort = byId("sortSelect").value;
     var listData = items.filter(function (it) {
-      var id = String(it.id || it.title || "");
-      var verdict = it.verdict || "match";
-      var score = Number(it.match_score == null ? 0 : it.match_score);
+      var id = String((it && (it.id || it.title)) || "");
+      var verdict = (it && it.verdict) || "match";
+      var score = Number((it && it.match_score) == null ? 0 : it.match_score);
       if (currentTab === "hidden") return hidden.has(id);
       if (hidden.has(id)) return false;
       if (currentTab === "saved") return saved.has(id);
@@ -219,7 +252,9 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
       return Number(b.match_score == null ? 0 : b.match_score) - Number(a.match_score == null ? 0 : a.match_score);
     });
     var timeTxt = generatedAt ? " · 갱신 " + generatedAt.slice(0, 16).replace("T", " ") : "";
-    byId("statusLine").textContent = "표시 " + listData.length + "건 · 전체 " + items.length + "건 · 저장 " + saved.size + " · 숨김 " + hidden.size + timeTxt;
+    if (items.length > 0 || byId("statusLine").textContent.indexOf("JSON 없음") === -1) {
+      byId("statusLine").textContent = "표시 " + listData.length + "건 · 전체 " + items.length + "건 · 저장 " + saved.size + " · 숨김 " + hidden.size + timeTxt;
+    }
     if (!listData.length) {
       byId("list").innerHTML = '<div class="empty">표시할 공고가 없습니다.</div>';
       return;
@@ -253,60 +288,68 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     }).join("");
   }
 
-  byId("tabs").addEventListener("click", function (e) {
-    var btn = e.target.closest ? e.target.closest(".tab") : null;
-    if (!btn) return;
-    currentTab = btn.getAttribute("data-tab");
-    var all = byId("tabs").querySelectorAll(".tab");
-    for (var i = 0; i < all.length; i++) all[i].classList.toggle("active", all[i] === btn);
-    render();
-  });
-  byId("list").addEventListener("click", function (e) {
-    var btn = e.target.closest ? e.target.closest("button[data-act]") : null;
-    var card = e.target.closest ? e.target.closest(".card") : null;
-    if (!btn || !card) return;
-    var id = card.getAttribute("data-id");
-    if (btn.getAttribute("data-act") === "save") {
-      var s = getSaved(); s.has(id) ? s.delete(id) : s.add(id); writeJson(SAVED_KEY, Array.from(s));
-    } else {
-      var h = getHidden(); h.has(id) ? h.delete(id) : h.add(id); writeJson(HIDDEN_KEY, Array.from(h));
-    }
-    render();
-  });
-  byId("searchInput").addEventListener("input", render);
-  byId("minScore").addEventListener("input", function () { byId("minScoreVal").textContent = byId("minScore").value; render(); });
-  byId("sortSelect").addEventListener("change", render);
-  byId("btnReload").addEventListener("click", loadData);
-  byId("btnLocal").addEventListener("click", function () { byId("localJsonInput").click(); });
-  byId("localJsonInput").addEventListener("change", function (e) {
-    var f = e.target.files && e.target.files[0];
-    if (!f) return;
-    var r = new FileReader();
-    r.onload = function () {
-      try { applyPayload(JSON.parse(String(r.result || "{}"))); }
-      catch (err) { byId("statusLine").textContent = "JSON 오류: " + err.message; }
-    };
-    r.readAsText(f, "utf-8");
-  });
-  byId("btnSettings").addEventListener("click", function () {
-    var cfg = readJson(CFG_KEY, { owner: "kianakun85", repo: "artist-radar", branch: "main", path: "data/filtered.json" });
-    byId("cfgOwner").value = cfg.owner || "kianakun85";
-    byId("cfgRepo").value = cfg.repo || "artist-radar";
-    byId("cfgBranch").value = cfg.branch || "main";
-    byId("cfgPath").value = cfg.path || "data/filtered.json";
-    byId("settingsModal").classList.add("active");
-  });
-  byId("btnCancelCfg").addEventListener("click", function () { byId("settingsModal").classList.remove("active"); });
-  byId("btnSaveCfg").addEventListener("click", function () {
-    writeJson(CFG_KEY, {
-      owner: byId("cfgOwner").value.trim(),
-      repo: byId("cfgRepo").value.trim(),
-      branch: byId("cfgBranch").value.trim() || "main",
-      path: byId("cfgPath").value.trim() || "data/filtered.json"
+  function bindEvents() {
+    byId("tabs").addEventListener("click", function (e) {
+      var t = e.target;
+      while (t && t !== byId("tabs") && (!t.classList || !t.classList.contains("tab"))) t = t.parentNode;
+      if (!t || !t.getAttribute) return;
+      currentTab = t.getAttribute("data-tab");
+      var all = byId("tabs").querySelectorAll(".tab");
+      for (var i = 0; i < all.length; i++) all[i].classList.toggle("active", all[i] === t);
+      render();
     });
-    byId("settingsModal").classList.remove("active");
-    loadData();
-  });
+    byId("list").addEventListener("click", function (e) {
+      var btn = e.target;
+      while (btn && btn !== byId("list") && (!btn.getAttribute || !btn.getAttribute("data-act"))) btn = btn.parentNode;
+      var card = btn;
+      while (card && card !== byId("list") && (!card.classList || !card.classList.contains("card"))) card = card.parentNode;
+      if (!btn || !card) return;
+      var id = card.getAttribute("data-id");
+      if (btn.getAttribute("data-act") === "save") {
+        var s = getSaved(); s.has(id) ? s.delete(id) : s.add(id); writeJson(SAVED_KEY, Array.from(s));
+      } else {
+        var h = getHidden(); h.has(id) ? h.delete(id) : h.add(id); writeJson(HIDDEN_KEY, Array.from(h));
+      }
+      render();
+    });
+    byId("searchInput").addEventListener("input", render);
+    byId("minScore").addEventListener("input", function () { byId("minScoreVal").textContent = byId("minScore").value; render(); });
+    byId("sortSelect").addEventListener("change", render);
+    byId("btnReload").addEventListener("click", loadData);
+    byId("btnLocal").addEventListener("click", function () { byId("localJsonInput").click(); });
+    byId("localJsonInput").addEventListener("change", function (e) {
+      var f = e.target.files && e.target.files[0];
+      if (!f) return;
+      var r = new FileReader();
+      r.onload = function () {
+        try { applyPayload(JSON.parse(String(r.result || "{}"))); }
+        catch (err) { byId("statusLine").textContent = "JSON 오류: " + err.message; }
+      };
+      r.readAsText(f, "utf-8");
+    });
+    byId("btnSettings").addEventListener("click", function () {
+      var cfg = getCfg();
+      byId("cfgOwner").value = cfg.owner || "kianakun85";
+      byId("cfgRepo").value = cfg.repo || "artist-radar";
+      byId("cfgBranch").value = cfg.branch || "main";
+      byId("cfgPath").value = cfg.path || "data/filtered.json";
+      byId("settingsModal").classList.add("active");
+    });
+    byId("btnCancelCfg").addEventListener("click", function () { byId("settingsModal").classList.remove("active"); });
+    byId("btnSaveCfg").addEventListener("click", function () {
+      setCfg({
+        owner: (byId("cfgOwner").value || "").trim(),
+        repo: (byId("cfgRepo").value || "").trim(),
+        branch: (byId("cfgBranch").value || "").trim() || "main",
+        path: (byId("cfgPath").value || "").trim() || "data/filtered.json"
+      });
+      byId("settingsModal").classList.remove("active");
+      loadData();
+    });
+  }
+
+  bindEvents();
+  render();
   loadData();
 })();
 </script>
