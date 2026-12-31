@@ -132,15 +132,22 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
 
 <script>
 (function () {
-  var CFG_KEY = "ar_cfg_v5";
+  var CFG_KEY = "ar_cfg_v6";
   var SAVED_KEY = "ar_saved_ids";
   var HIDDEN_KEY = "ar_hidden_ids";
   var items = [];
   var generatedAt = "";
   var currentTab = "match";
+  var loadFailed = false;
   var memCfg = { owner: "kianakun85", repo: "artist-radar", branch: "main", path: "data/filtered.json" };
 
   function byId(id) { return document.getElementById(id); }
+
+  window.onerror = function (msg) {
+    var el = byId("statusLine");
+    if (el) el.textContent = "스크립트 오류: " + msg;
+  };
+
   function readJson(k, fb) {
     try {
       var raw = window.localStorage ? window.localStorage.getItem(k) : null;
@@ -169,7 +176,16 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     var s = String(u || "").trim();
     return /^https?:\/\//i.test(s) ? s : "";
   }
+  function formatTime(iso) {
+    if (!iso) return "";
+    var dt = new Date(iso);
+    if (isNaN(dt.getTime())) return " · 갱신 " + String(iso).slice(0, 16).replace("T", " ");
+    return " · 갱신 " + dt.toLocaleString(undefined, {
+      month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit"
+    });
+  }
   function applyPayload(parsed) {
+    loadFailed = false;
     if (Array.isArray(parsed)) {
       items = parsed;
       generatedAt = "";
@@ -218,7 +234,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     byId("statusLine").textContent = "공고를 불러오는 중...";
     function tryNext(i) {
       if (i >= urls.length) {
-        byId("statusLine").textContent = "JSON 없음(저장소가 Private이거나 아직 비어 있음). [설정]·[JSON] 버튼은 사용 가능합니다.";
+        loadFailed = true;
         render();
         return;
       }
@@ -251,12 +267,11 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
       if (sort === "deadline") return String(a.deadline || "9999").localeCompare(String(b.deadline || "9999"));
       return Number(b.match_score == null ? 0 : b.match_score) - Number(a.match_score == null ? 0 : a.match_score);
     });
-    var timeTxt = "";
-    if (generatedAt) {
-      var dt = new Date(generatedAt);
-      timeTxt = isNaN(dt.getTime())
-        ? " · 갱신 " + generatedAt.slice(0, 16).replace("T", " ")
-        : " · 갱신 " + dt.toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+    var timeTxt = formatTime(generatedAt);
+    if (loadFailed && items.length === 0) {
+      byId("statusLine").textContent = "JSON 없음(저장소가 Private이거나 아직 비어 있음) · 저장 " + saved.size + " · 숨김 " + hidden.size;
+    } else {
+      byId("statusLine").textContent = "표시 " + listData.length + "건 · 전체 " + items.length + "건 · 저장 " + saved.size + " · 숨김 " + hidden.size + timeTxt;
     }
     if (!listData.length) {
       byId("list").innerHTML = '<div class="empty">표시할 공고가 없습니다.</div>';
