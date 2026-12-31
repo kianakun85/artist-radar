@@ -1,1 +1,8 @@
-
+{
+  "bbk_pages": 2,
+  "timeout_sec": 20,
+  "sleep_sec": 1.0,
+  "max_pdf_mb": 8,
+  "gemini_model": "gemini-2.5-flash",
+  "max_gemini_calls_per_run": 30
+}
