@@ -1,4 +1,756 @@
 {
-  "generated_at": "2026-12-31T16:55:19.726586+00:00",
-  "items": []
+  "generated_at": "2026-12-31T17:02:22.065929+00:00",
+  "items": [
+    {
+      "id": "6b0e5fea3f236d30",
+      "source": "BBK",
+      "organization": "Hanse- und Universitätsstadt Rostock",
+      "title": "Kunstwettbewerb für den neuen Bürgerschaftssaal",
+      "deadline": "2027-02-05",
+      "summary_ko": "BBK 등록일 18.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://ovf.wettbewerbe-aktuell.de/de/wettbewerb-63517"
+        }
+      ]
+    },
+    {
+      "id": "7575999fbd8ce3cb",
+      "source": "BBK",
+      "organization": "Achtung! Kunstleerer Raum – Würzburg",
+      "title": "UTOPIEN – Utopien in Zeiten von Resignation | International Open Call",
+      "deadline": "2027-02-25",
+      "summary_ko": "BBK 등록일 17.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://kunstleerer-raum.de/utopien-in-zeiten-der-resignation-2/"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/utopien.pdf"
+        }
+      ]
+    },
+    {
+      "id": "026ed9763207b4bb",
+      "source": "BBK",
+      "organization": "Galerie des Heimatvereins Göpfersdorf",
+      "title": "Druckgrafikstipendium",
+      "deadline": "2027-01-31",
+      "summary_ko": "BBK 등록일 15.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.quellen-hof.de/kulturgut-quellenhof/artists-in-residence/"
+        }
+      ]
+    },
+    {
+      "id": "2b6ecf33aa34268b",
+      "source": "BBK",
+      "organization": "Hans-und-Lea-Grundig-Preis",
+      "title": "Hans-und-Lea-Grundig-Preis 2027",
+      "deadline": "2027-03-31",
+      "summary_ko": "BBK 등록일 14.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.hans-und-lea-grundig.de/auslobung-des-hans-und-lea-grundig-preises-2027/#more-1706"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/auslobung_hlgp2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "6915144fb96daf29",
+      "source": "BBK",
+      "organization": "Instituts français Deutschland und Goethe-Instituts",
+      "title": "Fonds PERSPEKTIVE— Bildende Kunst",
+      "deadline": "2027-01-18",
+      "summary_ko": "BBK 등록일 11.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://bav-ifa.de/de/programme/fonds-perspektive/fonds-perspektive-bildende-kunst"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/perspektive_arts_visuels_reglement_leitfaden_2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "20011b5a9279af0a",
+      "source": "BBK",
+      "organization": "Gemeinde Zetel",
+      "title": "4. Neuenburger Kunstwoche",
+      "deadline": "2027-03-15",
+      "summary_ko": "BBK 등록일 11.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.zetel.de/portal/seiten/neuenburger-kunstwoche-909000045-20930.html"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_neuenburger_kunstwoche_2027_public.pdf"
+        }
+      ]
+    },
+    {
+      "id": "09f0f28150d5fe08",
+      "source": "BBK",
+      "organization": "Kulturamt der Stadt Gera",
+      "title": "StadtLandFluss – Kunstparcours im natürlichen Kreislauf - Bundesgartenschau",
+      "deadline": "2027-01-15",
+      "summary_ko": "BBK 등록일 11.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.gera.de/maerkte-und-feste/20-jahre-buga-gera-ronneburg"
+        }
+      ]
+    },
+    {
+      "id": "e299781851bc749d",
+      "source": "BBK",
+      "organization": "Bernd und Gisela Rosenheim-Stiftung",
+      "title": "14. Europäischer Kunstpreis Thema: Homo ludens",
+      "deadline": "2027-04-30",
+      "summary_ko": "BBK 등록일 09.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.rosenheim-kunstpreis.de/"
+        }
+      ]
+    },
+    {
+      "id": "5a4a65a05fd19abd",
+      "source": "BBK",
+      "organization": "Landesverband Lippe, Lippische Kulturagentur",
+      "title": "Schwalenberg-Stipendium 2027",
+      "deadline": "2027-02-14",
+      "summary_ko": "BBK 등록일 09.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.kulturagentur-online.de/malerstadt-schwalenberg/stipendium/"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibungschwalenberg-stipendium_2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "748a7948a0913e08",
+      "source": "BBK",
+      "organization": "Bezirk Schwaben",
+      "title": "Artists-in-Residence am Kunst_Raum Weiherhof",
+      "deadline": "2027-01-31",
+      "summary_ko": "BBK 등록일 02.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://kunst-raum.bezirk-schwaben.de"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/2026_pm_stipendienprogramm_weiherhof.pdf"
+        }
+      ]
+    },
+    {
+      "id": "6ef7ad7c87847d53",
+      "source": "BBK",
+      "organization": "BBK Bayern",
+      "title": "Verbindungslinien 2027",
+      "deadline": "2027-01-17",
+      "summary_ko": "BBK 등록일 01.12.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.bbk-bayern.de/aktuelles/ausschreibung-verbindungslinien-2027"
+        }
+      ]
+    },
+    {
+      "id": "6141d71f252cccca",
+      "source": "BBK",
+      "organization": "Supalife e.V.",
+      "title": "Supalife Siebdruck Residenz",
+      "deadline": "2027-01-31",
+      "summary_ko": "BBK 등록일 30.11.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://supalife.de/Residenz/"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/supalife_siebdruck_residenz_2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "8f064b2594dccb6b",
+      "source": "BBK",
+      "organization": "Hochschwarzwald Tourismus GmbH",
+      "title": "30. Int. Bildhauersymposium St. Blasien",
+      "deadline": "2027-01-31",
+      "summary_ko": "BBK 등록일 27.11.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.hochschwarzwald.de/veranstaltungen-hochschwarzwald/bildhauer-symposium#kuenstler"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ibs_st._blasien_ausschreibung_2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "459c40b91dbe32ff",
+      "source": "BBK",
+      "organization": "Werkstatt Plettenberg",
+      "title": "Aufenthaltsstipendium 2027",
+      "deadline": "2027-01-16",
+      "summary_ko": "BBK 등록일 25.11.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://werkstatt-plettenberg.chayns.site/stipendiaten"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/713.pdf"
+        }
+      ]
+    },
+    {
+      "id": "71d46b603a2bea62",
+      "source": "BBK",
+      "organization": "François Maher Presley Stiftung für Kunst und Kultur",
+      "title": "Sächsischer Bildhauerwettbewerb: Kunst und Kultur im ländlichen Raum",
+      "deadline": "2027-03-31",
+      "summary_ko": "BBK 등록일 24.11.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.francois-maher-presley.com/wettbewerbe/s%C3%A4chsischer-bildhauerwettbewerb-kunst-und-kultur-im-l%C3%A4ndlichen-raum-2026/"
+        }
+      ]
+    },
+    {
+      "id": "4c8a4bbb06159689",
+      "source": "BBK",
+      "organization": "Kulturfenster Obernkirchen e.V.",
+      "title": "14. Internationales Obernkirchener Bildhauer-Symposium 2027 (IOBS)",
+      "deadline": "2027-02-15",
+      "summary_ko": "BBK 등록일 18.11.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://iobs.de/ausschreibung-2027/"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/iobs_2027_bewerbungsformular_de-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "eb4b16f38e168ce9",
+      "source": "BBK",
+      "organization": "Institute for Artistic Research & Transformation",
+      "title": "i.ART AWARD INTERNATIONAL 2026/27",
+      "deadline": "2027-02-01",
+      "summary_ko": "BBK 등록일 18.11.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.i-arts.org"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/iartausschreibungversand.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cd568229be2a6023",
+      "source": "BBK",
+      "organization": "Bösenberg-Stiftung & Künstlerhaus Meinersen",
+      "title": "Internationale Ausschreibung 3 Kunst-Stipendien „Traum\"",
+      "deadline": "2027-02-15",
+      "summary_ko": "BBK 등록일 17.11.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.kuenstlerhaus-meinersen.com/start"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_kunststipendium_traum.pdf"
+        }
+      ]
+    },
+    {
+      "id": "db4700cd21de5df1",
+      "source": "BBK",
+      "organization": "BB Stiftung Stuttgart",
+      "title": "BB Stiftung // PRIVATE VIEW // Ausstellungs- und Projektstipendien",
+      "deadline": "2027-01-11",
+      "summary_ko": "BBK 등록일 16.11.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.bb-stiftung.org/ausschreibungen/private-view/"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/bb-stiftung_opencall_veryimportantpublic_2027_de-en.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c762a39675b69992",
+      "source": "BBK",
+      "organization": "Stiftung Barna von Sartory, Grimme, Uckermark.",
+      "title": "artist in residence für Künstler*in vom 15. April bis zum 15. Mai 2027.",
+      "deadline": "2026-02-01",
+      "summary_ko": "BBK 등록일 10.11.2026",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "기간 한정",
+        "마감일이 지남: 원문 확인"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "http://www.kunsthofbarnavonsartory.de"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "bc9eb76c6031cf8c",
+      "source": "BBK",
+      "organization": "Kreis Offenbach",
+      "title": "Kunst vor Ort 2027 in Mühlheim am Main",
+      "deadline": "2027-01-29",
+      "summary_ko": "BBK 등록일 09.11.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.kreis-offenbach.de/index.php?object=tx,4013.5.1&ModID=7&FID=4013.3738.1"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_-_kunst_vor_ort_in_m__hlheim_am_main_2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "88394f43bd88dad5",
+      "source": "BBK",
+      "organization": "Kulturamt Stadt Berching",
+      "title": "Open Call - Berchinale Licht & Kunst",
+      "deadline": "2027-03-15",
+      "summary_ko": "BBK 등록일 16.10.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.berching.de/berchinale/"
+        }
+      ]
+    },
+    {
+      "id": "f3fd49f0a5aae019",
+      "source": "BBK",
+      "organization": "Gemeinde Wadersloh",
+      "title": "Wadersloher Bildhauersymposium 2027",
+      "deadline": "2027-03-01",
+      "summary_ko": "BBK 등록일 15.10.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.wadersloh.de/freizeit-und-tourismus/kultur/bildhauersymposium"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/poster_bhs_2027_a4.pdf"
+        }
+      ]
+    },
+    {
+      "id": "9571bbe0d4fd6257",
+      "source": "BBK",
+      "organization": "Bundesrepublik Deutschland",
+      "title": "KaB Institut des Sanitätsdienstes der Bundeswehr, Dienstliegenschaft Kronshagen",
+      "deadline": "2027-01-07",
+      "summary_ko": "BBK 등록일 06.10.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://ovf.wettbewerbe-aktuell.de/de/wettbewerb-51023"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/261005_kab_zinstsanbw_bekanntmachung_wettbewerb_standort_a_foyer_deu.pdf"
+        }
+      ]
+    },
+    {
+      "id": "96292bfad8a28e03",
+      "source": "BBK",
+      "organization": "DA, Kunsthaus Kloster Gravenhorst",
+      "title": "Projektstipendium KunstKommunikation 28",
+      "deadline": "2027-02-10",
+      "summary_ko": "BBK 등록일 01.10.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.da-kunsthaus.de/projektstipendium/20-jahre-pskk/"
+        }
+      ]
+    },
+    {
+      "id": "24dc7b738ee45cf4",
+      "source": "BBK",
+      "organization": "Roland Gräfe Stiftung Stiftung",
+      "title": "Roland Gräfe Stiftung Stiftung Kunstpreis 2027",
+      "deadline": "2027-01-15",
+      "summary_ko": "BBK 등록일 30.09.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.roland-graefe-stiftung.de/downloads/260718_KP05_2027_Ausschreibung_dt.pdf"
+        }
+      ]
+    },
+    {
+      "id": "6875050d6ac292f1",
+      "source": "BBK",
+      "organization": "Freundeskreis Otto Niemeyer-Holstein e.V.",
+      "title": "XIV. Internationales Pleinair im Atelier Otto Niemeyer-Holstein",
+      "deadline": "2027-04-01",
+      "summary_ko": "BBK 등록일 03.09.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.atelier-otto-niemeyer-holstein.de/de/pleinair-2027"
+        }
+      ]
+    },
+    {
+      "id": "8c7aa54d63acc7cf",
+      "source": "BBK",
+      "organization": "Kunstverein Münsterland e.V.",
+      "title": "Kunstpreis Kunstverein Münsterland",
+      "deadline": "2027-03-01",
+      "summary_ko": "BBK 등록일 09.07.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.kunstverein-muensterland.de/index.php/foerderung-kunstschaffende/kunst-preis"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/kunstverein_m__nsterland_27.pdf"
+        }
+      ]
+    },
+    {
+      "id": "3f525fe53550415d",
+      "source": "BBK",
+      "organization": "Antonia und Hermann Götz-Stiftung",
+      "title": "AUSSCHREIBUNG FÜR DEN FÖRDERPREIS DER ANTONIA UND HERMANN GÖTZ-STIFTUNG 2027",
+      "deadline": "2027-05-04",
+      "summary_ko": "BBK 등록일 29.06.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.kuenstlerhaus-marktoberdorf.de/Ausstellungen/Vorschau/FOERDERPREIS-DER-ANTONIA-UND-HERMANN-GOETZ-STIFTUNG-2027"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_f__r_den_f__rderpreis_der_antonia_und_hermann_g__tz-stiftung_2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "142c95f5802b9703",
+      "source": "BBK",
+      "organization": "Internationale Senefelder-Stiftung",
+      "title": "INTERNATIONALER SENEFELDER-PREIS 202",
+      "deadline": "2027-03-12",
+      "summary_ko": "BBK 등록일 24.04.2026",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "기간 한정"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.senefelderstiftung.de/de/"
+        },
+        {
+          "label": "공고문",
+          "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/internationaler_senefelder-preis_2028.pdf"
+        }
+      ]
+    },
+    {
+      "id": "3c5c1b1cc8c93961",
+      "source": "BBK",
+      "organization": "Förderkreis Schloss Plüschow e.V.",
+      "title": "Ateliers in Mecklenburg",
+      "deadline": "",
+      "summary_ko": "BBK 등록일 23.09.2013",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "정기·상시",
+        "마감일 없음"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "http://www.plueschow.de/kuenstler/bewerbung/"
+        }
+      ]
+    },
+    {
+      "id": "1235c49f9cd63d19",
+      "source": "BBK",
+      "organization": "Internationale Gesellschaft der Bildenden Künste (IGBK)",
+      "title": "Touring artists Online-Informationsportal für international mobile Künstlerinnen und Künstler",
+      "deadline": "",
+      "summary_ko": "BBK 등록일 21.03.2013",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "정기·상시",
+        "마감일 없음"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "http://www.touring-artists.info/"
+        }
+      ]
+    },
+    {
+      "id": "586ec88ffc9447c9",
+      "source": "BBK",
+      "organization": "Institut für Auslandsbeziehungen, Abteilung Kunst",
+      "title": "ifa - Ausstellungsförderung",
+      "deadline": "2027-01-31",
+      "summary_ko": "",
+      "match_score": 5,
+      "verdict": "match",
+      "match_reasons": [
+        "정기·상시",
+        "halbjährlich"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "http://www.ifa.de/kunst/kunstfoerderung/ausstellungsfoerderung.html"
+        }
+      ]
+    },
+    {
+      "id": "326001aa5665cb02",
+      "source": "BBK",
+      "organization": "Kunstbüro der Kunststiftung Baden-Württemberg",
+      "title": "Kunstbüro Baden-Württemberg",
+      "deadline": "",
+      "summary_ko": "BBK 등록일 09.04.2018",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "정기·상시",
+        "마감일 없음"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "https://www.kunstbuero-bw.de/ausschreibungen/"
+        }
+      ]
+    },
+    {
+      "id": "81cb78be89e4e858",
+      "source": "BBK",
+      "organization": "www.kulturpreise.de - ARCult Media GmbH",
+      "title": "Kulturpreise allgemein",
+      "deadline": "",
+      "summary_ko": "BBK 등록일 09.09.2015",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [
+        "정기·상시",
+        "마감일 없음"
+      ],
+      "links": [
+        {
+          "label": "공식 페이지",
+          "url": "http://www.kulturpreise.de/"
+        }
+      ]
+    }
+  ]
 }
