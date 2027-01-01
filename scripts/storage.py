@@ -32,13 +32,11 @@ def normalize_url(url: str) -> str:
     return urlunsplit((scheme, netloc, path, parts.query, ""))
 
 
-def make_opportunity_id(source_code: str, source_url: str, title: str) -> str:
+def make_opportunity_id(source: str, source_url: str, title: str = "") -> str:
     norm_url = normalize_url(source_url)
     clean_title = re.sub(r"\W+", "", (title or "").lower())
-    source_key = (source_code or "SRC").strip().lower()
-    basis = norm_url if norm_url else f"{source_key}|{clean_title}"
-    digest = hashlib.sha256(f"{source_key}|{basis}".encode("utf-8")).hexdigest()[:16]
-    return f"{source_key}_{digest}"
+    base = norm_url if norm_url else f"{(source or '').strip().lower()}|{clean_title}"
+    return hashlib.sha256(base.encode("utf-8")).hexdigest()[:16]
 
 
 def compute_content_hash(item: dict[str, Any]) -> str:
