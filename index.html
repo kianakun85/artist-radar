@@ -10,14 +10,14 @@
   --bg: #fafafa; --surface: #ffffff; --surface-2: #f4f4f5; --border: #e4e4e7;
   --text: #09090b; --muted: #71717a; --accent: #18181b; --accent-text: #ffffff;
   --blue: #2563eb; --blue-bg: #eff6ff; --green: #059669; --green-bg: #ecfdf5;
-  --amber: #b45309; --amber-bg: #fffbeb;
+  --amber: #b45309; --amber-bg: #fffbeb; --red: #dc2626; --red-bg: #fef2f2;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #09090b; --surface: #121215; --surface-2: #1c1c20; --border: #27272a;
     --text: #fafafa; --muted: #a1a1aa; --accent: #fafafa; --accent-text: #09090b;
     --blue: #60a5fa; --blue-bg: rgba(37,99,235,.16); --green: #34d399; --green-bg: rgba(5,150,105,.16);
-    --amber: #fbbf24; --amber-bg: rgba(245,158,11,.16);
+    --amber: #fbbf24; --amber-bg: rgba(245,158,11,.16); --red: #f87171; --red-bg: rgba(220,38,38,.16);
   }
 }
 * { box-sizing: border-box; }
@@ -53,10 +53,12 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
 .pill.deadline { background: var(--blue-bg); color: var(--blue); }
 .pill.score { background: var(--green-bg); color: var(--green); }
 .pill.verdict-review { background: var(--amber-bg); color: var(--amber); }
+.pill.verdict-excluded { background: var(--red-bg); color: var(--red); }
 .pill.source { background: var(--surface-2); color: var(--muted); }
 .title { margin: 0 0 6px; font-size: 17px; font-weight: 750; }
-.org, .summary { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.org, .summary, .meta-note { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
 .summary { color: var(--text); }
+.meta-note { font-size: 12px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .tag { font-size: 11px; color: var(--muted); border: 1px solid var(--border); padding: 2px 8px; border-radius: 6px; }
 .card-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding-top: 12px; border-top: 1px solid var(--border); }
@@ -118,7 +120,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     <label>GitHub Owner</label>
     <input id="cfgOwner" type="text" value="kianakun85">
     <label>Repository</label>
-    <input id="cfgRepo" type="text" value="artist-radar">
+    <input id="cfgRepo" type="text" value="AR">
     <label>Branch</label>
     <input id="cfgBranch" type="text" value="main">
     <label>JSON 경로</label>
@@ -139,7 +141,9 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
   var generatedAt = "";
   var currentTab = "match";
   var loadFailed = false;
-  var memCfg = { owner: "kianakun85", repo: "artist-radar", branch: "main", path: "data/filtered.json" };
+  var serverStateAvailable = false;
+  var serverState = { saved_ids: [], hidden_ids: [], notes: {}, applications: {} };
+  var memCfg = { owner: "kianakun85", repo: "AR", branch: "main", path: "data/filtered.json" };
 
   function byId(id) { return document.getElementById(id); }
 
@@ -165,8 +169,48 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     memCfg = cfg;
     writeJson(CFG_KEY, cfg);
   }
-  function getSaved() { return new Set(readJson(SAVED_KEY, [])); }
-  function getHidden() { return new Set(readJson(HIDDEN_KEY, [])); }
+  function getSaved() {
+    if (serverStateAvailable) return new Set(serverState.saved_ids || []);
+    return new Set(readJson(SAVED_KEY, []));
+  }
+  function getHidden() {
+    if (serverStateAvailable) return new Set(serverState.hidden_ids || []);
+    return new Set(readJson(HIDDEN_KEY, []));
+  }
+  function syncServerState() {
+    fetch("/api/state", { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (data && Array.isArray(data.saved_ids) && Array.isArray(data.hidden_ids)) {
+          serverStateAvailable = true;
+          serverState = {
+            saved_ids: data.saved_ids,
+            hidden_ids: data.hidden_ids,
+            notes: data.notes || {},
+            applications: data.applications || {}
+          };
+          writeJson(SAVED_KEY, serverState.saved_ids);
+          writeJson(HIDDEN_KEY, serverState.hidden_ids);
+          render();
+        }
+      })
+      .catch(function () {});
+  }
+  function persistState(savedSet, hiddenSet) {
+    var savedArr = Array.from(savedSet);
+    var hiddenArr = Array.from(hiddenSet);
+    writeJson(SAVED_KEY, savedArr);
+    writeJson(HIDDEN_KEY, hiddenArr);
+    serverState.saved_ids = savedArr;
+    serverState.hidden_ids = hiddenArr;
+    if (serverStateAvailable) {
+      fetch("/api/state", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(serverState)
+      }).catch(function () {});
+    }
+  }
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (m) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m];
@@ -176,7 +220,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     var s = String(u || "").trim();
     return /^https?:\/\//i.test(s) ? s : "";
   }
-   function formatTime(iso) {
+  function formatTime(iso) {
     var dt = new Date(iso);
     if (!iso || isNaN(dt.getTime())) return "";
     return " · 갱신 " + dt.toLocaleString("ko-KR", { timeZone: "Europe/Berlin", dateStyle: "medium", timeStyle: "short" }) + " (독일 시간)";
@@ -221,7 +265,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
   function loadData() {
     var cfg = getCfg();
     var owner = (cfg.owner || "kianakun85").trim();
-    var repo = (cfg.repo || "artist-radar").trim();
+    var repo = (cfg.repo || "AR").trim();
     var branch = (cfg.branch || "main").trim();
     var path = (cfg.path || "data/filtered.json").replace(/^\/+/, "");
     var urls = [
@@ -253,22 +297,23 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
       if (currentTab === "hidden") return hidden.has(id);
       if (hidden.has(id)) return false;
       if (currentTab === "saved") return saved.has(id);
-      if (currentTab === "review") return verdict === "review";
-      return verdict !== "review" && score >= minS;
+      if (currentTab === "review") return verdict === "review" || verdict === "excluded";
+      return verdict !== "review" && verdict !== "excluded" && score >= minS;
     }).filter(function (it) {
       if (!q) return true;
       var reasons = Array.isArray(it.match_reasons) ? it.match_reasons.join(" ") : "";
-      var blob = (it.title || "") + " " + (it.organization || "") + " " + (it.summary_ko || "") + " " + reasons;
+      var blob = (it.title || "") + " " + (it.organization || "") + " " + (it.summary_ko || "") + " " + (it.eligibility_reason || "") + " " + reasons;
       return blob.toLowerCase().indexOf(q) !== -1;
     }).sort(function (a, b) {
       if (sort === "deadline") return String(a.deadline || "9999").localeCompare(String(b.deadline || "9999"));
       return Number(b.match_score == null ? 0 : b.match_score) - Number(a.match_score == null ? 0 : a.match_score);
     });
     var timeTxt = formatTime(generatedAt);
+    var modeTxt = serverStateAvailable ? " · 로컬상태연동" : "";
     if (loadFailed && items.length === 0) {
-      byId("statusLine").textContent = "JSON 없음(저장소가 Private이거나 아직 비어 있음) · 저장 " + saved.size + " · 숨김 " + hidden.size;
+      byId("statusLine").textContent = "JSON 없음(로컬 JSON 선택 또는 스캔 실행 필요) · 저장 " + saved.size + " · 숨김 " + hidden.size + modeTxt;
     } else {
-      byId("statusLine").textContent = "표시 " + listData.length + "건 · 전체 " + items.length + "건 · 저장 " + saved.size + " · 숨김 " + hidden.size + timeTxt;
+      byId("statusLine").textContent = "표시 " + listData.length + "건 · 전체 " + items.length + "건 · 저장 " + saved.size + " · 숨김 " + hidden.size + timeTxt + modeTxt;
     }
     if (!listData.length) {
       byId("list").innerHTML = '<div class="empty">표시할 공고가 없습니다.</div>';
@@ -278,6 +323,9 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
       var id = String(it.id || it.title || "");
       var verdict = it.verdict || "match";
       var isSaved = saved.has(id), isHidden = hidden.has(id);
+      var elig = it.eligibility_status || "";
+      var strat = (it.strategic_value_score != null) ? ("전략 " + it.strategic_value_score) : "";
+      var pdfStat = (it.pdf_text_status && it.pdf_text_status !== "none") ? ("PDF:" + it.pdf_text_status) : "";
       var links = (Array.isArray(it.links) ? it.links : []).map(function (lk) {
         var u = safeUrl(lk && lk.url);
         return u ? '<a class="link-btn" href="' + esc(u) + '" target="_blank" rel="noopener">' + esc((lk && lk.label) || "원문") + "</a>" : "";
@@ -285,16 +333,24 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
       var tags = (Array.isArray(it.match_reasons) ? it.match_reasons.slice(0, 6) : []).map(function (r) {
         return '<span class="tag">' + esc(r) + "</span>";
       }).join("");
+      var noteParts = [];
+      if (it.eligibility_reason) noteParts.push("자격근거: " + it.eligibility_reason);
+      if (it.exclusion_reason) noteParts.push("제외사유: " + it.exclusion_reason);
       return '<article class="card" data-id="' + esc(id) + '">' +
         '<div class="pill-group">' +
           '<span class="pill deadline">마감 ' + esc(it.deadline || "-") + "</span>" +
-          '<span class="pill score">점수 ' + esc(it.match_score == null ? 0 : it.match_score) + "</span>" +
+          '<span class="pill score">적합 ' + esc(it.match_score == null ? 0 : it.match_score) + "</span>" +
+          (strat ? '<span class="pill score">' + esc(strat) + "</span>" : "") +
+          (elig ? '<span class="pill source">자격 ' + esc(elig) + "</span>" : "") +
+          (pdfStat ? '<span class="pill source">' + esc(pdfStat) + "</span>" : "") +
           (verdict === "review" ? '<span class="pill verdict-review">검토 필요</span>' : "") +
+          (verdict === "excluded" ? '<span class="pill verdict-excluded">제외</span>' : "") +
           '<span class="pill source">' + esc(it.source || "") + "</span>" +
         "</div>" +
         '<h2 class="title">' + esc(it.title || "") + "</h2>" +
         '<p class="org">' + esc(it.organization || "") + "</p>" +
         (it.summary_ko ? '<p class="summary">' + esc(it.summary_ko) + "</p>" : "") +
+        (noteParts.length ? '<p class="meta-note">' + esc(noteParts.join(" · ")) + "</p>" : "") +
         (tags ? '<div class="tags">' + tags + "</div>" : "") +
         '<div class="card-foot"><div class="links">' + links + '</div><div class="card-actions">' +
           '<button class="mini-btn ' + (isSaved ? "saved" : "") + '" type="button" data-act="save">' + (isSaved ? "저장됨" : "저장") + "</button>" +
@@ -320,11 +376,13 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
       while (card && card !== byId("list") && (!card.classList || !card.classList.contains("card"))) card = card.parentNode;
       if (!btn || !card) return;
       var id = card.getAttribute("data-id");
+      var s = getSaved(), h = getHidden();
       if (btn.getAttribute("data-act") === "save") {
-        var s = getSaved(); s.has(id) ? s.delete(id) : s.add(id); writeJson(SAVED_KEY, Array.from(s));
+        s.has(id) ? s.delete(id) : s.add(id);
       } else {
-        var h = getHidden(); h.has(id) ? h.delete(id) : h.add(id); writeJson(HIDDEN_KEY, Array.from(h));
+        h.has(id) ? h.delete(id) : h.add(id);
       }
+      persistState(s, h);
       render();
     });
     byId("searchInput").addEventListener("input", render);
@@ -345,7 +403,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     byId("btnSettings").addEventListener("click", function () {
       var cfg = getCfg();
       byId("cfgOwner").value = cfg.owner || "kianakun85";
-      byId("cfgRepo").value = cfg.repo || "artist-radar";
+      byId("cfgRepo").value = cfg.repo || "AR";
       byId("cfgBranch").value = cfg.branch || "main";
       byId("cfgPath").value = cfg.path || "data/filtered.json";
       byId("settingsModal").classList.add("active");
@@ -365,6 +423,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
 
   bindEvents();
   render();
+  syncServerState();
   loadData();
 })();
 </script>
