@@ -57,7 +57,8 @@ def normalize_url(url: str) -> str:
 
 def make_opportunity_id(source: str, source_url: str, title: str = "") -> str:
     norm_url = normalize_url(source_url)
-    base = norm_url if norm_url else f"{(source or '').strip().lower()}|{re.sub(r'\\W+', '', (title or '').lower())}"
+    clean_title = re.sub(r"\W+", "", (title or "").lower())
+base = norm_url if norm_url else f"{(source or '').strip().lower()}|{clean_title}"
     return hashlib.sha256(base.encode("utf-8")).hexdigest()[:16]
 
 
