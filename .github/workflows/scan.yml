@@ -1,8 +1,11 @@
-name: Artist Radar Scan
+name: Weekly Artist Radar Scan
 
 on:
   schedule:
-    - cron: "0 7 * * 1"
+    # 매주 월요일 06:00 UTC
+    # - 겨울(CET, UTC+1): 독일 시간 07:00
+    # - 여름(CEST, UTC+2): 독일 시간 08:00
+    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -12,17 +15,37 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install requests beautifulsoup4 pypdf
-      - run: python scripts/collect.py
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Collect opportunities from 4 sources
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python scripts/collect.py
+
+      - name: Analyze new/changed opportunities with Gemini
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - name: Commit updated JSON
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python scripts/analyze_gemini.py
+
+      - name: Commit updated collected/analysis/filtered data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/collected.json data/filtered.json
-          git diff --staged --quiet || (git commit -m "chore: update radar data" && git push)
+          git add -f data/collected.json data/analysis.json data/filtered.json || true
+          git diff --staged --quiet && echo "No data changes to commit." && exit 0
+          git commit -m "chore: weekly artist radar scan"
+          git push
