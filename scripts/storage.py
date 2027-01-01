@@ -3,8 +3,8 @@ import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
-from urllib.parse import urlsplit, urlunsplit
+from typing import Any, Optional
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -26,10 +26,14 @@ def normalize_url(url: str) -> str:
     parts = urlsplit(raw)
     scheme = (parts.scheme or "https").lower()
     netloc = (parts.netloc or "").lower()
-    path = parts.path or "/"
-    if path != "/" and path.endswith("/"):
-        path = path[:-1]
-    return urlunsplit((scheme, netloc, path, parts.query, ""))
+    path = re.sub(r"/+$", "", parts.path or "")
+    filtered_q = [
+        (k, v)
+        for k, v in parse_qsl(parts.query, keep_blank_values=False)
+        if not k.lower().startswith(("utm_", "fbclid", "gclid"))
+    ]
+    query = urlencode(sorted(filtered_q))
+    return urlunsplit((scheme, netloc, path, query, ""))
 
 
 def make_opportunity_id(source: str, source_url: str, title: str = "") -> str:
@@ -41,14 +45,13 @@ def make_opportunity_id(source: str, source_url: str, title: str = "") -> str:
 
 def compute_content_hash(item: dict[str, Any]) -> str:
     payload = {
-        "title": " ".join((item.get("title") or "").split()),
-        "organization": " ".join((item.get("organization") or item.get("institution") or "").split()),
-        "deadline": " ".join((item.get("deadline") or "").split()),
-        "source_url": normalize_url(item.get("source_url") or ""),
+        "title": (item.get("title") or "").strip(),
+        "deadline": (item.get("deadline") or "").strip(),
+        "publication_date": (item.get("publication_date") or "").strip(),
+        "announcement_text": re.sub(r"\s+", " ", (item.get("announcement_text") or "").strip()),
         "pdf_url": normalize_url(item.get("pdf_url") or ""),
-        "pdf_text_status": item.get("pdf_text_status") or "none",
-        "announcement_text": " ".join((item.get("announcement_text") or "").split())[:3000],
-        "pdf_text": " ".join((item.get("pdf_text") or "").split())[:3000],
+        "pdf_text": re.sub(r"\s+", " ", (item.get("pdf_text") or "").strip()),
+        "pdf_text_status": item.get("pdf_text_status") or "",
     }
     raw = json.dumps(payload, ensure_ascii=False, sort_keys=True)
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
@@ -104,9 +107,9 @@ def save_analysis_cache(records: dict[str, Any]) -> None:
 
 def merge_collected_items(
     new_items: list[dict[str, Any]],
-    prev_payload: dict[str, Any],
+    previous_payload: Optional[dict[str, Any]] = None,
 ) -> list[dict[str, Any]]:
-    prev_items = prev_payload.get("items") if isinstance(prev_payload, dict) else []
+    prev_items = previous_payload.get("items") if isinstance(previous_payload, dict) else []
     prev_by_id: dict[str, dict[str, Any]] = {}
     if isinstance(prev_items, list):
         for row in prev_items:
