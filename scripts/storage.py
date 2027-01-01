@@ -4,7 +4,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -16,7 +16,44 @@ USER_STATE_PATH = DATA_DIR / "user_state.json"
 
 
 def utc_now_iso() -> str:
-    return datetime.now(timezone.utc).isoformat()
+    return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def normalize_url(url: str) -> str:
+    raw = (url or "").strip()
+    if not raw:
+        return ""
+    parts = urlsplit(raw)
+    scheme = (parts.scheme or "https").lower()
+    netloc = (parts.netloc or "").lower()
+    path = parts.path or "/"
+    if path != "/" and path.endswith("/"):
+        path = path[:-1]
+    return urlunsplit((scheme, netloc, path, parts.query, ""))
+
+
+def make_opportunity_id(source_code: str, source_url: str, title: str) -> str:
+    norm_url = normalize_url(source_url)
+    clean_title = re.sub(r"\W+", "", (title or "").lower())
+    source_key = (source_code or "SRC").strip().lower()
+    basis = norm_url if norm_url else f"{source_key}|{clean_title}"
+    digest = hashlib.sha256(f"{source_key}|{basis}".encode("utf-8")).hexdigest()[:16]
+    return f"{source_key}_{digest}"
+
+
+def compute_content_hash(item: dict[str, Any]) -> str:
+    payload = {
+        "title": " ".join((item.get("title") or "").split()),
+        "organization": " ".join((item.get("organization") or item.get("institution") or "").split()),
+        "deadline": " ".join((item.get("deadline") or "").split()),
+        "source_url": normalize_url(item.get("source_url") or ""),
+        "pdf_url": normalize_url(item.get("pdf_url") or ""),
+        "pdf_text_status": item.get("pdf_text_status") or "none",
+        "announcement_text": " ".join((item.get("announcement_text") or "").split())[:3000],
+        "pdf_text": " ".join((item.get("pdf_text") or "").split())[:3000],
+    }
+    raw = json.dumps(payload, ensure_ascii=False, sort_keys=True)
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
 
 
 def load_json(path: Path, default: Any) -> Any:
@@ -30,127 +67,31 @@ def load_json(path: Path, default: Any) -> Any:
 
 def save_json_atomic(path: Path, payload: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = path.with_suffix(path.suffix + ".tmp")
-    tmp_path.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
-    tmp_path.replace(path)
-
-
-def normalize_url(url: str) -> str:
-    raw = (url or "").strip()
-    if not raw:
-        return ""
-    parts = urlsplit(raw)
-    scheme = (parts.scheme or "https").lower()
-    netloc = (parts.netloc or "").lower()
-    path = re.sub(r"/+$", "", parts.path or "")
-    filtered_q = [
-        (k, v)
-        for k, v in parse_qsl(parts.query, keep_blank_values=False)
-        if not k.lower().startswith(("utm_", "fbclid", "gclid"))
-    ]
-    query = urlencode(sorted(filtered_q))
-    return urlunsplit((scheme, netloc, path, query, ""))
-
-
-def make_opportunity_id(source: str, source_url: str, title: str = "") -> str:
-    norm_url = normalize_url(source_url)
-    clean_title = re.sub(r"\W+", "", (title or "").lower())
-base = norm_url if norm_url else f"{(source or '').strip().lower()}|{clean_title}"
-    return hashlib.sha256(base.encode("utf-8")).hexdigest()[:16]
-
-
-def compute_content_hash(item: dict[str, Any]) -> str:
-    payload = {
-        "title": (item.get("title") or "").strip(),
-        "deadline": (item.get("deadline") or "").strip(),
-        "publication_date": (item.get("publication_date") or "").strip(),
-        "announcement_text": re.sub(r"\s+", " ", (item.get("announcement_text") or "").strip()),
-        "pdf_url": normalize_url(item.get("pdf_url") or ""),
-        "pdf_text": re.sub(r"\s+", " ", (item.get("pdf_text") or "").strip()),
-        "pdf_text_status": item.get("pdf_text_status") or "",
-    }
-    raw = json.dumps(payload, ensure_ascii=False, sort_keys=True)
-    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(path)
 
 
 def load_user_state() -> dict[str, Any]:
-    state = load_json(
-        USER_STATE_PATH,
-        {
-            "saved_ids": [],
-            "hidden_ids": [],
-            "notes": {},
-            "applications": {},
-        },
-    )
-    if not isinstance(state, dict):
-        state = {}
+    data = load_json(USER_STATE_PATH, {})
+    if not isinstance(data, dict):
+        data = {}
     return {
-        "saved_ids": list(dict.fromkeys(state.get("saved_ids") or [])),
-        "hidden_ids": list(dict.fromkeys(state.get("hidden_ids") or [])),
-        "notes": state.get("notes") if isinstance(state.get("notes"), dict) else {},
-        "applications": state.get("applications") if isinstance(state.get("applications"), dict) else {},
+        "saved_ids": list(dict.fromkeys(data.get("saved_ids") or [])),
+        "hidden_ids": list(dict.fromkeys(data.get("hidden_ids") or [])),
+        "notes": data.get("notes") if isinstance(data.get("notes"), dict) else {},
+        "applications": data.get("applications") if isinstance(data.get("applications"), dict) else {},
     }
-
-
-def save_user_state(state: dict[str, Any]) -> None:
-    clean = {
-        "saved_ids": list(dict.fromkeys(state.get("saved_ids") or [])),
-        "hidden_ids": list(dict.fromkeys(state.get("hidden_ids") or [])),
-        "notes": state.get("notes") if isinstance(state.get("notes"), dict) else {},
-        "applications": state.get("applications") if isinstance(state.get("applications"), dict) else {},
-    }
-    save_json_atomic(USER_STATE_PATH, clean)
-
-
-def merge_collected_items(new_items: list[dict[str, Any]], previous_payload: dict[str, Any] | None = None) -> list[dict[str, Any]]:
-    prev_items = (previous_payload or {}).get("items") or []
-    prev_by_id = {str(it.get("id")): it for it in prev_items if isinstance(it, dict) and it.get("id")}
-
-    now = utc_now_iso()
-    merged: dict[str, dict[str, Any]] = {}
-
-    for raw in new_items:
-        if not isinstance(raw, dict):
-            continue
-        source_url = normalize_url(raw.get("source_url") or (raw.get("links") or [{}])[0].get("url", ""))
-        title = (raw.get("title") or "").strip()
-        source = (raw.get("source") or "").strip()
-        opp_id = str(raw.get("id") or make_opportunity_id(source, source_url, title))
-        prev = prev_by_id.get(opp_id, {})
-
-        item = {
-            **prev,
-            **raw,
-            "id": opp_id,
-            "source_url": source_url,
-            "first_seen": prev.get("first_seen") or raw.get("first_seen") or now,
-            "last_seen": now,
-        }
-        item["content_hash"] = compute_content_hash(item)
-        merged[opp_id] = item
-
-    # 이번 스캔에서 일시 누락된 기존 항목도 기록 보존(필요 시 별도 만료 정책 적용 가능)
-    for opp_id, prev in prev_by_id.items():
-        if opp_id not in merged:
-            preserved = dict(prev)
-            preserved["missing_in_latest_scan"] = True
-            merged[opp_id] = preserved
-
-    return list(merged.values())
 
 
 def load_analysis_cache() -> dict[str, Any]:
-    payload = load_json(ANALYSIS_PATH, {"updated_at": "", "records": {}})
-    if not isinstance(payload, dict):
-        return {"updated_at": "", "records": {}}
-    records = payload.get("records")
+    data = load_json(ANALYSIS_PATH, {})
+    if not isinstance(data, dict):
+        data = {}
+    records = data.get("records")
     if not isinstance(records, dict):
         records = {}
-    return {"updated_at": payload.get("updated_at") or "", "records": records}
+    return {"updated_at": data.get("updated_at") or "", "records": records}
 
 
 def save_analysis_cache(records: dict[str, Any]) -> None:
@@ -163,79 +104,147 @@ def save_analysis_cache(records: dict[str, Any]) -> None:
     )
 
 
+def merge_collected_items(
+    new_items: list[dict[str, Any]],
+    prev_payload: dict[str, Any],
+) -> list[dict[str, Any]]:
+    prev_items = prev_payload.get("items") if isinstance(prev_payload, dict) else []
+    prev_by_id: dict[str, dict[str, Any]] = {}
+    if isinstance(prev_items, list):
+        for row in prev_items:
+            if isinstance(row, dict) and row.get("id"):
+                prev_by_id[str(row["id"])] = row
+
+    now_iso = utc_now_iso()
+    merged_by_id: dict[str, dict[str, Any]] = {}
+
+    for raw in new_items:
+        item = dict(raw)
+        opp_id = str(
+            item.get("id")
+            or make_opportunity_id(
+                item.get("source") or "SRC",
+                item.get("source_url") or "",
+                item.get("title") or "",
+            )
+        )
+        item["id"] = opp_id
+        new_hash = compute_content_hash(item)
+        item["content_hash"] = new_hash
+
+        prev = prev_by_id.get(opp_id)
+        if prev:
+            old_hash = prev.get("content_hash") or ""
+            item["first_seen"] = prev.get("first_seen") or now_iso
+            item["last_seen"] = now_iso
+            item["missing_in_latest_scan"] = False
+            if old_hash and old_hash != new_hash:
+                item["last_changed"] = now_iso
+                item["changed_in_latest_scan"] = True
+            else:
+                item["last_changed"] = prev.get("last_changed") or item["first_seen"]
+                item["changed_in_latest_scan"] = False
+        else:
+            item["first_seen"] = now_iso
+            item["last_seen"] = now_iso
+            item["last_changed"] = now_iso
+            item["missing_in_latest_scan"] = False
+            item["changed_in_latest_scan"] = True
+
+        merged_by_id[opp_id] = item
+
+    for opp_id, prev in prev_by_id.items():
+        if opp_id not in merged_by_id:
+            carried = dict(prev)
+            carried["missing_in_latest_scan"] = True
+            carried["changed_in_latest_scan"] = False
+            merged_by_id[opp_id] = carried
+
+    return list(merged_by_id.values())
+
+
 def build_filtered_payload(
     collected_items: list[dict[str, Any]],
     analysis_records: dict[str, Any],
-    user_state: dict[str, Any] | None = None,
+    user_state: dict[str, Any],
 ) -> dict[str, Any]:
-    state = user_state or load_user_state()
-    saved_set = set(state.get("saved_ids") or [])
-    hidden_set = set(state.get("hidden_ids") or [])
-    notes = state.get("notes") or {}
-    applications = state.get("applications") or {}
+    saved_set = set(user_state.get("saved_ids") or [])
+    hidden_set = set(user_state.get("hidden_ids") or [])
+    notes = user_state.get("notes") or {}
+    applications = user_state.get("applications") or {}
 
-    ui_items: list[dict[str, Any]] = []
-    for it in collected_items:
-        if it.get("missing_in_latest_scan"):
+    out_items: list[dict[str, Any]] = []
+    for raw in collected_items:
+        if not isinstance(raw, dict):
             continue
-        opp_id = str(it.get("id") or "")
-        analysis = analysis_records.get(opp_id) if isinstance(analysis_records.get(opp_id), dict) else {}
+        opp_id = str(raw.get("id") or "")
+        prefilter = raw.get("prefilter") or {}
+        rec = analysis_records.get(opp_id) if isinstance(analysis_records.get(opp_id), dict) else {}
 
-        eligibility = analysis.get("eligibility") or {}
-        art_rel = analysis.get("artistic_relevance") or {}
-        strat_val = analysis.get("strategic_value") or {}
-        sculpture = analysis.get("sculpture_focus") or {}
+        same_hash = bool(
+            rec
+            and rec.get("content_hash") == raw.get("content_hash")
+            and rec.get("analysis_status") == "ok"
+        )
+        elig = rec.get("eligibility") if same_hash and isinstance(rec.get("eligibility"), dict) else {}
+        art = rec.get("artistic_relevance") if same_hash and isinstance(rec.get("artistic_relevance"), dict) else {}
+        strat = rec.get("strategic_value") if same_hash and isinstance(rec.get("strategic_value"), dict) else {}
 
-        elig_status = eligibility.get("status") or "insufficient_information"
-        rel_score = art_rel.get("score")
-        score_num = int(rel_score) if isinstance(rel_score, (int, float)) else int(it.get("match_score") or 5)
+        base_score = int(prefilter.get("pre_score", raw.get("match_score", 5)))
+        art_score = int(art["score"]) if same_hash and art.get("score") is not None else base_score
+        strat_score = int(strat["score"]) if same_hash and strat.get("score") is not None else None
 
-        if sculpture.get("is_sculpture_focused") and analysis.get("excluded"):
+        elig_status = str(elig.get("status") or "insufficient_information") if same_hash else "insufficient_information"
+        elig_reason = str(elig.get("reason") or "") if same_hash else ""
+
+        ai_excluded = bool(same_hash and rec.get("excluded"))
+        pre_excluded = bool(prefilter.get("stage_verdict") == "excluded")
+        excluded = ai_excluded or pre_excluded
+
+        if excluded:
             verdict = "excluded"
-        elif elig_status == "eligible" and score_num >= 7:
+        elif same_hash and elig_status == "eligible" and art_score >= 6:
+            verdict = "match"
+        elif prefilter.get("stage_verdict") == "match" and not same_hash:
             verdict = "match"
         else:
             verdict = "review"
 
-        reasons = list(it.get("match_reasons") or [])
-        if elig_status:
-            reasons.append(f"자격: {elig_status}")
-        if it.get("pdf_text_status") == "unavailable":
-            reasons.append("PDF 텍스트 없음(수동 확인)")
+        reasons = list(prefilter.get("reasons") or raw.get("match_reasons") or [])
+        if same_hash and rec.get("recommendation"):
+            reasons.insert(0, f"AI: {rec['recommendation']}")
 
-        source_url = it.get("source_url") or ""
-        links = list(it.get("links") or [])
-        if source_url and not any(normalize_url(x.get("url", "")) == normalize_url(source_url) for x in links if isinstance(x, dict)):
-            links.insert(0, {"label": "원문 보기", "url": source_url})
+        summary_ko = (rec.get("summary_ko") if same_hash and rec.get("summary_ko") else raw.get("summary_ko")) or ""
+        exclusion_reason = (rec.get("exclusion_reason") if ai_excluded else prefilter.get("exclusion_reason")) or ""
 
-        ui_items.append(
+        out_items.append(
             {
                 "id": opp_id,
-                "source": it.get("source") or "",
-                "organization": it.get("institution") or it.get("organization") or "",
-                "title": it.get("title") or "",
-                "deadline": analysis.get("deadline") or it.get("deadline") or "-",
-                "summary_ko": analysis.get("summary_ko") or it.get("summary_ko") or "",
-                "match_score": score_num,
+                "source": raw.get("source") or "",
+                "organization": raw.get("organization") or raw.get("institution") or "",
+                "title": raw.get("title") or "",
+                "source_url": raw.get("source_url") or "",
+                "deadline": (rec.get("deadline") if same_hash and rec.get("deadline") else raw.get("deadline")) or "-",
+                "summary_ko": summary_ko,
+                "match_score": art_score,
+                "strategic_value_score": strat_score,
                 "verdict": verdict,
-                "match_reasons": reasons[:6],
-                "links": links[:3],
-                # 확장 필드(기존 UI와 공존)
                 "eligibility_status": elig_status,
-                "eligibility_reason": eligibility.get("reason") or "",
-                "artistic_relevance_score": art_rel.get("score"),
-                "strategic_value_score": strat_val.get("score"),
-                "pdf_text_status": it.get("pdf_text_status") or "none",
-                "excluded": bool(analysis.get("excluded", False)),
-                "exclusion_reason": analysis.get("exclusion_reason") or "",
-                "user_note": notes.get(opp_id, ""),
-                "application_status": applications.get(opp_id, ""),
-                "is_saved": opp_id in saved_set,
-                "is_hidden": opp_id in hidden_set,
+                "eligibility_reason": elig_reason,
+                "pdf_text_status": raw.get("pdf_text_status") or "none",
+                "excluded": excluded,
+                "exclusion_reason": exclusion_reason,
+                "missing_in_latest_scan": bool(raw.get("missing_in_latest_scan")),
+                "match_reasons": reasons[:6],
+                "links": raw.get("links") or [],
+                "saved": opp_id in saved_set,
+                "hidden": opp_id in hidden_set,
+                "note": notes.get(opp_id) or "",
+                "application": applications.get(opp_id) or {},
             }
         )
 
     return {
         "generated_at": utc_now_iso(),
-        "items": ui_items,
+        "items": out_items,
     }
