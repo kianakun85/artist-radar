@@ -101,11 +101,34 @@ def apply_rules(items: list[dict], rules: dict) -> list[dict]:
         if any(k in blob for k in words("exclude_keywords")):
             continue
         hits = [k for k in words("include_keywords") if k in blob]
+        # 분야가 다른 공고는 지우지 않고 '검토' 탭으로
+        other = [k.strip() for k in words("review_keywords") if k in blob]
         out.append({
             **it,
+            "verdict": "review" if other else it["verdict"],
             "match_score": min(10, 5 + 2 * len(hits)),
-            "match_reasons": it["match_reasons"] + [f"키워드: {k}" for k in hits],
+            "match_reasons": it["match_reasons"] + [f"키워드: {k}" for k in hits]
+            + [f"다른 분야: {k}" for k in other],
         })
+    return out
+
+
+def apply_eligibility(items: list[dict], table: dict) -> list[dict]:
+    """eligibility.json: ok = yes(지원 가능) / no(불가, 목록에서 제외) / check(확인 필요)"""
+    out = []
+    for it in items:
+        title = it["title"].lower()
+        e = next((v for k, v in table.items() if k.lower() in title), None)
+        if e is None:
+            it["match_reasons"].append("자격 미확인")
+        elif e["ok"] == "no":
+            continue
+        else:
+            it["match_reasons"].insert(0, "자격 OK" if e["ok"] == "yes" else "자격 확인 필요")
+            it["summary_ko"] = e.get("note", "")
+            if e["ok"] != "yes":
+                it["verdict"] = "review"
+        out.append(it)
     return out
 
 
@@ -126,6 +149,9 @@ def main() -> None:
     rules_file = ROOT / "rules.json"
     rules = json.loads(rules_file.read_text(encoding="utf-8")) if rules_file.exists() else {}
     filtered = apply_rules(collected, rules)
+    elig = ROOT / "eligibility.json"
+    if elig.exists():
+        filtered = apply_eligibility(filtered, json.loads(elig.read_text(encoding="utf-8")))
     (ROOT / "data").mkdir(exist_ok=True)
     save("collected.json", collected)
     save("filtered.json", filtered)
