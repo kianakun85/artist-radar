@@ -1,6 +1,1587 @@
 {
-  "generated_at": "2026-12-31T17:22:04.855359+00:00",
+  "generated_at": "2027-01-01T17:35:32Z",
+  "errors": {},
   "items": [
+    {
+      "id": "df2900329e29a42e",
+      "source": "BBK_BERLIN",
+      "organization": "BBK Berlin",
+      "institution": "BBK Berlin",
+      "title": "The Male Figure",
+      "source_url": "https://www.bbk-berlin.de/open-calls/einreichen",
+      "publication_date": "",
+      "deadline": "21.11.2026",
+      "announcement_text": "Hinweis: Wir bemühen uns, offensichtlich unseriöse Wettbewerbsangebote nicht zu veröffentlichen und problematische als solche zu kennzeichnen. Bei aller Sorgfalt gelingt dies jedoch nicht immer, deshalb können wir für die Seriosität der Wettbewerbe und sonstigen Ausschreibungen ausdrücklich keine Gewähr übernehmen. Open calls, die noch nicht in der Liste aufgeführt werden, können Sie uns hier melden . Vielen Dank und viel Erfolg wünscht der bbk berlin und das kulturwerk! Erstellt am: Sa., 21.11.2026 The Male Figure Ausstellungs-/ Projekte Einsendeschluss: So., 07.02.2027 Örtliche Begrenzung: international Erstellt am: Do., 19.11.2026 Ausstellungsformat in der Kleingartenanlage Berlin | KGA Bornholm I&II Ausstellungs-/ Projekte Einsendeschluss: So., 10.01.2027 Örtliche Begrenzung: Deutschland Erstellt am: Do., 19.11.2026 Open Call 2 Neuwerk Lake Residency Residenzen Einsendeschluss: Fr., 15.01.2027 Örtliche Begrenzung: international Erstellt am: Mo., 16.11.2026 Hans-und-Lea-Grundig-Preis 2027 Wettbewerbe / Preise Einsendeschluss: Mi., 31.03.2027 Örtliche Begrenzung: keine Erstellt am: So., 15.11.2026 BB Stiftung // PRIVATE VIEW // Ausstellungs- und Projektstipendien Ausstellungs-/ Projekte Einsendeschluss: Mo., 11.01.2027 Örtliche Begrenzung: keine Erstellt am: So., 15.11.2026 International Open Call \"Water global local\" Ausstellungs-/ Projekte Einsendeschluss: Mo., 18.01.2027 Örtliche Begrenzung: Deutschland Erstellt am: Di., 10.11.2026 Call for Artists – HVB KunstCUBEs Berlin 2027 Wettbewerbe / Preise Einsendeschluss: Fr., 15.01.2027 Örtliche Begrenzung: Deutschland Erstellt am: Fr., 16.10.2026 Kunstbiennale ortung Wettbewerbe / Preise Einsendeschluss: Mo., 11.01.2027 Örtliche Begrenzung: keine Erstellt am: Di., 06.10.2026 Kiel-Kronshagen Institut Sanitätsdienst Bundeswehr Kunst im öffentlichen Raum Einsendeschluss: Do., 07.01.2027 Örtliche Begrenzung: international Erstellt am: Di., 05.05.2026 The Pollock-Krasner Foundation - Grant Stipendien Einsendeschluss: fortlaufend Örtliche Begrenzung: keine Erstellt am: Di., 12.08.2025 Werkleitz-Projektförderung – Media Lab's (Projekt)Förderungen Einsendeschluss: fortlaufend Örtliche Begrenzung: keine Erstellt am: Mi., 04.03.2020 Short Film Collection - Kurzfilmwettbewerb Forum junger Filme Bremen Fotografie / Film / Multimedia / Klangkunst Einsendeschluss: fortlaufend Örtliche Begrenzung: keine",
+      "summary_ko": "Hinweis: Wir bemühen uns, offensichtlich unseriöse Wettbewerbsangebote nicht zu veröffentlichen und problematische als solche zu kennzeichnen. Bei aller Sorgfalt gelingt dies jedoch nicht immer, deshalb können wir für die Seriosität der Wet",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "hier melden",
+          "url": "https://www.bbk-berlin.de/open-calls/einreichen"
+        },
+        {
+          "label": "The Male Figure",
+          "url": "https://www.bbk-berlin.de/ausschreibungen/male-figure-0"
+        },
+        {
+          "label": "Ausstellungsformat in der Kleingartenanl",
+          "url": "https://www.bbk-berlin.de/ausschreibungen/ausstellungsformat-der-kleingartenanlage-berlin-kga-bornholm-iii"
+        }
+      ],
+      "content_hash": "5fd084a26882777c2cd420c94694dd02ef34e0c82d381ae5be0c7b63279fd170",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "8beedefafa43ff40",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Künstler:innenarchiv",
+      "source_url": "https://www.kunstfonds.de/aktuelles/kuenstlerarchiv-liste",
+      "publication_date": "",
+      "deadline": "-",
+      "announcement_text": "Künstler:innenarchiv",
+      "summary_ko": "Künstler:innenarchiv",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "Künstler:innenarchiv",
+          "url": "https://www.kunstfonds.de/aktuelles/kuenstlerarchiv-liste"
+        }
+      ],
+      "content_hash": "839ed09b095f4e7bb78a63a969667e9dd01b31082ce8bff9e1b7bb79005d539e",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "3f3756a91e72ff52",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSGEZEICHNET #9: Felix Schramm - Verlängert bis 17. Mai 2026",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-9-felix-schramm-verlaengert-bis-17-mai-2026",
+      "publication_date": "",
+      "deadline": "10. Februar 2026",
+      "announcement_text": "10. Februar 2026 AUSGEZEICHNET #9: Felix Schramm - Verlängert bis 17. Mai 2026 Die Ausstellung findet in der gemeinsamen Reihe AUSGEZEICHNET des Kunstmuseum Bonn und der Stiftung Kunstfonds statt und feierte im November 2025 Eröffnung. Nun hat das Kunstmuseum Bonn entschieden, die Ausstellung bis zum 17. Mai 2026…",
+      "summary_ko": "10. Februar 2026 AUSGEZEICHNET #9: Felix Schramm - Verlängert bis 17. Mai 2026 Die Ausstellung findet in der gemeinsamen Reihe AUSGEZEICHNET des Kunstmuseum Bonn und der Stiftung Kunstfonds statt und feierte im November 2025 Eröffnung. Nun ",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-9-felix-schramm-verlaengert-bis-17-mai-2026"
+        }
+      ],
+      "content_hash": "bee71c75e005a81cecacee97e2d476a263f3739dc55e9796506f2e22e9528283",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "0283fa0add19bcce",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "REMINDER: Die Förderprogramme KUNSTFONDS_Publikation und KUNSTFONDS_Stipendium sind gestartet",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/jetzt-bewerben-die-foerderprogramme-kunstfonds-publikation-und-kunstfonds-stipendium-sind-gestartet",
+      "publication_date": "",
+      "deadline": "16. Dezember 2025",
+      "announcement_text": "16. Dezember 2025 REMINDER: Die Förderprogramme KUNSTFONDS_Publikation und KUNSTFONDS_Stipendium sind gestartet Freiberufliche bildende Künstler:innen und Künstler:innen-Duos können sich bis zum 15. Januar 2026 (24 Uhr) für ein KUNSTFONDS_Stipendium oder für eine Förderung im Programm KUNSTFONDS_Publikation bewerben. Das KUNSTFONDS_Stipendium…",
+      "summary_ko": "16. Dezember 2025 REMINDER: Die Förderprogramme KUNSTFONDS_Publikation und KUNSTFONDS_Stipendium sind gestartet Freiberufliche bildende Künstler:innen und Künstler:innen-Duos können sich bis zum 15. Januar 2026 (24 Uhr) für ein KUNSTFONDS_S",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "REMINDER: Die Förderprogramme KUNSTFONDS",
+          "url": "https://www.kunstfonds.de/aktuelles/details/jetzt-bewerben-die-foerderprogramme-kunstfonds-publikation-und-kunstfonds-stipendium-sind-gestartet"
+        }
+      ],
+      "content_hash": "07666cc4be6ed0c1efeed8ef9b2e0fc753d9f78060041ab0bd654748ecc23320",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "090e7eb7b9ce4545",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Förderjahr 2025: Stiftung Kunstfonds vergibt weitere KUNSTFONDS_Stipendien in Höhe von 396.000 Euro",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/foerderjahr-2025-stiftung-kunstfonds-vergibt-weitere-kunstfonds-stipendien-in-hoehe-von-396000-euro",
+      "publication_date": "",
+      "deadline": "15. Dezember 2025",
+      "announcement_text": "15. Dezember 2025 Förderjahr 2025: Stiftung Kunstfonds vergibt weitere KUNSTFONDS_Stipendien in Höhe von 396.000 Euro Zusätzlich zu den bereits im Frühjahr vergebenen 54 Kunstfonds_Stipendien 2025 können dank einer Mittelaufstockung weitere 20 bildende Künstler:innen sowie ein Künstler:innen-Duo gefördert werden. Im September hat der Deutsche…",
+      "summary_ko": "15. Dezember 2025 Förderjahr 2025: Stiftung Kunstfonds vergibt weitere KUNSTFONDS_Stipendien in Höhe von 396.000 Euro Zusätzlich zu den bereits im Frühjahr vergebenen 54 Kunstfonds_Stipendien 2025 können dank einer Mittelaufstockung weitere",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "Förderjahr 2025: Stiftung Kunstfonds ver",
+          "url": "https://www.kunstfonds.de/aktuelles/details/foerderjahr-2025-stiftung-kunstfonds-vergibt-weitere-kunstfonds-stipendien-in-hoehe-von-396000-euro"
+        }
+      ],
+      "content_hash": "c2c5763ad702ca5e85d1e33d4b6a76679a2cfe24f59aea4de578a21c0ed7afec",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "3b4d140ebcc27d05",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSGEZEICHNET #9: Felix Schramm",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-9-felix-schramm",
+      "publication_date": "",
+      "deadline": "23. Oktober 2025",
+      "announcement_text": "23. Oktober 2025 AUSGEZEICHNET #9: Felix Schramm Die gemeinsame Ausstellungsreihe AUSGEZEICHNET des Kunstmuseum Bonn und der Stiftung Kunstfonds geht in die nächste und letzte Runde: Vom 13. November 2025 bis zum 18. Januar 2026 werden Arbeiten des Kunstfonds-Stipendiaten Felix…",
+      "summary_ko": "23. Oktober 2025 AUSGEZEICHNET #9: Felix Schramm Die gemeinsame Ausstellungsreihe AUSGEZEICHNET des Kunstmuseum Bonn und der Stiftung Kunstfonds geht in die nächste und letzte Runde: Vom 13. November 2025 bis zum 18. Januar 2026 werden Arbe",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-9-felix-schramm"
+        }
+      ],
+      "content_hash": "c26482fd85f426c8f270c8cf018f2f3d60b2055ab8bb917b1b8c7e6da47bc384",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "e879922bfdf8aaf2",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Staatsminister Rainer Robra eröffnet Stipendiat:innen-Ausstellung des Kunstfonds in Halle an der Saale",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/staatsminister-rainer-robra-eroeffnet-stipendiatinnen-ausstellung-des-kunstfonds-in-halle-an-der-saale",
+      "publication_date": "",
+      "deadline": "14. April 2025",
+      "announcement_text": "14. April 2025 Staatsminister Rainer Robra eröffnet Stipendiat:innen-Ausstellung des Kunstfonds in Halle an der Saale Rund 130 Gäste strömten am 1. April 2025 in die Räume der Kunststiftung Sachsen-Anhalt, um sich die Ausstellung „A.D.M.D.M.G.A.G.S.H.D.K.S.K.R.M.D.P.A.S.A.W. Stipendiat:innen der Stiftung Kunstfonds“ anzuschauen. Diese präsentiert noch…",
+      "summary_ko": "14. April 2025 Staatsminister Rainer Robra eröffnet Stipendiat:innen-Ausstellung des Kunstfonds in Halle an der Saale Rund 130 Gäste strömten am 1. April 2025 in die Räume der Kunststiftung Sachsen-Anhalt, um sich die Ausstellung „A.D.M.D.M",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/staatsminister-rainer-robra-eroeffnet-stipendiatinnen-ausstellung-des-kunstfonds-in-halle-an-der-saale"
+        }
+      ],
+      "content_hash": "391fc5b55128e55759456f7824b0cf7796f1568bb1b4fe87bf73b767de62e574",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "10be3898a1fcf321",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Stipendiat:innen-Ausstellung der Stiftung Kunstfonds: Einladung zur Eröffnung am 1. April 2025",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/stipendiatinnen-ausstellung-der-stiftung-kunstfonds-einladung-zur-eroeffnung-am-1-april-2025",
+      "publication_date": "",
+      "deadline": "12. März 2025",
+      "announcement_text": "12. März 2025 Stipendiat:innen-Ausstellung der Stiftung Kunstfonds: Einladung zur Eröffnung am 1. April 2025 Die Ausstellung „A.D.M.D.M.G.A.G.S.H.D.K.S.K.R.M.D.P.A.S.A.W.: Stipendiat:innen der Stiftung Kunstfonds“ eröffnet am Dienstag, 1. April 2025, um 18 Uhr in der Kunststiftung Sachsen-Anhalt in Halle (Neuwerk 11, 06108 Halle an der Saale).…",
+      "summary_ko": "12. März 2025 Stipendiat:innen-Ausstellung der Stiftung Kunstfonds: Einladung zur Eröffnung am 1. April 2025 Die Ausstellung „A.D.M.D.M.G.A.G.S.H.D.K.S.K.R.M.D.P.A.S.A.W.: Stipendiat:innen der Stiftung Kunstfonds“ eröffnet am Dienstag, 1. A",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/stipendiatinnen-ausstellung-der-stiftung-kunstfonds-einladung-zur-eroeffnung-am-1-april-2025"
+        }
+      ],
+      "content_hash": "c1fd4a0b17a33062b37c6ba371ced7bb081cf1d7c65d67e94d731683a8dc8950",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "4cde6ad57ad6d277",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Ausgezeichnete zeitgenössische Kunst: Stiftung Kunstfonds präsentiert Werke ihrer Stipendiat:innen in Halle",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnete-zeitgenoessische-kunst-stiftung-kunstfonds-praesentiert-werke-ihrer-stipendiatinnen-in-halle",
+      "publication_date": "",
+      "deadline": "21. Januar 2025",
+      "announcement_text": "21. Januar 2025 Ausgezeichnete zeitgenössische Kunst: Stiftung Kunstfonds präsentiert Werke ihrer Stipendiat:innen in Halle Freiraum für ein konzentriertes Schaffen, für innovative Ideen und die Stärkung des künstlerischen Profils: Das alles ermöglicht das Stipendium der Stiftung Kunstfonds. Es unterstützt bildende Künstler:innen in ganz Deutschland und ist…",
+      "summary_ko": "21. Januar 2025 Ausgezeichnete zeitgenössische Kunst: Stiftung Kunstfonds präsentiert Werke ihrer Stipendiat:innen in Halle Freiraum für ein konzentriertes Schaffen, für innovative Ideen und die Stärkung des künstlerischen Profils: Das alle",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnete-zeitgenoessische-kunst-stiftung-kunstfonds-praesentiert-werke-ihrer-stipendiatinnen-in-halle"
+        }
+      ],
+      "content_hash": "7621e26e8c2fb3a829485d7176c83cb9039126dff3711fdca730004bfbe7e4b4",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "aa2479f82d9fb98e",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Förderbedarf bleibt hoch: Rund 1200 Bewerbungen im Programm KUNSTFONDS_Stipendium",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/foerderbedarf-bleibt-hoch-rund-1200-bewerbungen-im-programm-kunstfonds-stipendium",
+      "publication_date": "",
+      "deadline": "20. Januar 2025",
+      "announcement_text": "20. Januar 2025 Förderbedarf bleibt hoch: Rund 1200 Bewerbungen im Programm KUNSTFONDS_Stipendium Die Antragsfrist endete am 15. Januar 2025, Bewerbungen sind nicht mehr möglich. Nach der verwaltungsinternen Prüfung der 1.171 eingegangenen Anträge startet das Kuratorium (Vergabejury) mit der eingehenden Sichtung und Bewertung der…",
+      "summary_ko": "20. Januar 2025 Förderbedarf bleibt hoch: Rund 1200 Bewerbungen im Programm KUNSTFONDS_Stipendium Die Antragsfrist endete am 15. Januar 2025, Bewerbungen sind nicht mehr möglich. Nach der verwaltungsinternen Prüfung der 1.171 eingegangenen ",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "Förderbedarf bleibt hoch: Rund 1200 Bewe",
+          "url": "https://www.kunstfonds.de/aktuelles/details/foerderbedarf-bleibt-hoch-rund-1200-bewerbungen-im-programm-kunstfonds-stipendium"
+        }
+      ],
+      "content_hash": "238798eb51b103f9b504f23af1b06667e55bbb397ad9e627b59bdeefa2152e0f",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "0b2b2f9923e25add",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSGEZEICHNET #8: Simon Pfeffel",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-8-simon-pfeffel",
+      "publication_date": "",
+      "deadline": "28. November 2024",
+      "announcement_text": "28. November 2024 AUSGEZEICHNET #8: Simon Pfeffel Die jährliche Ausstellungsreihe AUSGEZEICHNET des Kunstmuseum Bonn und der Stiftung Kunstfonds geht in die nächste Runde: Vom 4. Dezember 2024 bis zum 9. Februar 2025 werden Arbeiten des Kunstfonds-Stipendiaten Simon Pfeffel…",
+      "summary_ko": "28. November 2024 AUSGEZEICHNET #8: Simon Pfeffel Die jährliche Ausstellungsreihe AUSGEZEICHNET des Kunstmuseum Bonn und der Stiftung Kunstfonds geht in die nächste Runde: Vom 4. Dezember 2024 bis zum 9. Februar 2025 werden Arbeiten des Kun",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-8-simon-pfeffel"
+        }
+      ],
+      "content_hash": "b8f6bdb9414cdce226015b8ccea9c3c8f097088445dc6a6373fa1708e04152c1",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "ed03c9303c1bec97",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Die Stiftung Kunstfonds vergibt über 2 Mio. Euro an bildende Künstler:innen",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/die-stiftung-kunstfonds-vergibt-ueber-2-mio-euro-an-bildende-kuenstlerinnen",
+      "publication_date": "",
+      "deadline": "26. April 2024",
+      "announcement_text": "26. April 2024 Die Stiftung Kunstfonds vergibt über 2 Mio. Euro an bildende Künstler:innen PRESSEMITTEILUNG: Im Rahmen eines mehrstufigen Auswahlverfahrens hat eine Fachjury in den Programmen KUNSTFONDS_Stipendium, KUNSTFONDS_SoloProjekt und KUNSTFONDS_Publikation 112 Förderungen in einer Höhe von 2.055.450 Mio. Euro…",
+      "summary_ko": "26. April 2024 Die Stiftung Kunstfonds vergibt über 2 Mio. Euro an bildende Künstler:innen PRESSEMITTEILUNG: Im Rahmen eines mehrstufigen Auswahlverfahrens hat eine Fachjury in den Programmen KUNSTFONDS_Stipendium, KUNSTFONDS_SoloProjekt un",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "Die Stiftung Kunstfonds vergibt über 2 M",
+          "url": "https://www.kunstfonds.de/aktuelles/details/die-stiftung-kunstfonds-vergibt-ueber-2-mio-euro-an-bildende-kuenstlerinnen"
+        }
+      ],
+      "content_hash": "2aa1e3f69994d370f683489c6c7034fd51b3cd72f34fed6d0d5260105798cb79",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "61674432918e0f1b",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Hohe Antragszahlen: Für das Förderprogramm 2024 erhält die Stiftung Kunstfonds 2.869 Bewerbungen",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/hohe-antragszahlen-fuer-das-foerderprogramm-2024-erhaelt-die-stiftung-kunstfonds-2869-bewerbungen",
+      "publication_date": "",
+      "deadline": "06. März 2024",
+      "announcement_text": "06. März 2024 Hohe Antragszahlen: Für das Förderprogramm 2024 erhält die Stiftung Kunstfonds 2.869 Bewerbungen Mit 1.809 Bewerbungen verzeichnet das KUNSTFONDS_Stipendium die meisten Anträge. Im Programm KUNSTFONDS_Publikation liegt die Antragszahl mit 453 Bewerbungen ebenfalls hoch. Im Programm KUNSTFONDS_Plattformen gingen 313, im Programm KUN…",
+      "summary_ko": "06. März 2024 Hohe Antragszahlen: Für das Förderprogramm 2024 erhält die Stiftung Kunstfonds 2.869 Bewerbungen Mit 1.809 Bewerbungen verzeichnet das KUNSTFONDS_Stipendium die meisten Anträge. Im Programm KUNSTFONDS_Publikation liegt die Ant",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "Hohe Antragszahlen: Für das Förderprogra",
+          "url": "https://www.kunstfonds.de/aktuelles/details/hohe-antragszahlen-fuer-das-foerderprogramm-2024-erhaelt-die-stiftung-kunstfonds-2869-bewerbungen"
+        }
+      ],
+      "content_hash": "0c1e477faf4fa7550c3c8587a458550f3bc14fcb3788acefb57d4f39df46e153",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "01681ca3999a77f3",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "FAQs Ausschreibungen 2024",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/faqs-ausschreibungen-2024",
+      "publication_date": "",
+      "deadline": "09. Januar 2024",
+      "announcement_text": "09. Januar 2024 FAQs Ausschreibungen 2024 Wie stelle ich einen Antrag auf Förderung? Was soll das Projekt-Dossier beinhalten? Was sind zuwendungsfähige Kosten? Wir haben für die aktuell ausgeschriebenen Förderprogramme ausführliche FAQs zusammengestellt. Die FAQs bieten…",
+      "summary_ko": "09. Januar 2024 FAQs Ausschreibungen 2024 Wie stelle ich einen Antrag auf Förderung? Was soll das Projekt-Dossier beinhalten? Was sind zuwendungsfähige Kosten? Wir haben für die aktuell ausgeschriebenen Förderprogramme ausführliche FAQs zus",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "FAQs Ausschreibungen 2024",
+          "url": "https://www.kunstfonds.de/aktuelles/details/faqs-ausschreibungen-2024"
+        }
+      ],
+      "content_hash": "da355e56e1c888e630b9f207c2a926803c8bf03d556ac316f2e66b17136773fe",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "8196886891db0f62",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSSCHREIBUNGEN: Förderprogramme 2024 starten",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausschreibungen-foerderprogramme-2024-starten",
+      "publication_date": "",
+      "deadline": "04. Januar 2024",
+      "announcement_text": "04. Januar 2024 AUSSCHREIBUNGEN: Förderprogramme 2024 starten Die Stiftung Kunstfonds schreibt vier neue Programme für das aktuelle Förderjahr aus. Drei Programme richten sich an freiberufliche bildende Künstler:innen. Für das Programm KUNSTFONDS_Plattformen können sich Kunstorte, Kollektive und…",
+      "summary_ko": "04. Januar 2024 AUSSCHREIBUNGEN: Förderprogramme 2024 starten Die Stiftung Kunstfonds schreibt vier neue Programme für das aktuelle Förderjahr aus. Drei Programme richten sich an freiberufliche bildende Künstler:innen. Für das Programm KUNS",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "AUSSCHREIBUNGEN: Förderprogramme 2024 st",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausschreibungen-foerderprogramme-2024-starten"
+        }
+      ],
+      "content_hash": "1725bfe58db2b8fe20c8f20c439ecea567c2660e06a64b741992d6225983a3fa",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "dfd766f34671e3af",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Ankündigung: Ausschreibungen starten im Januar 2024",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ankuendigung-ausschreibungen-starten-im-januar-2024",
+      "publication_date": "",
+      "deadline": "13. Dezember 2023",
+      "announcement_text": "13. Dezember 2023 Ankündigung: Ausschreibungen starten im Januar 2024 Die Stiftung Kunstfonds wird Anfang 2024 vier neue Förderprogramme ausschreiben. Zu beachten ist: Die Ausschreibungen sind bis zur Verabschiedung des Bundeshaushalts 2024 durch den Bundestag und der damit verbundenen verlässlichen…",
+      "summary_ko": "13. Dezember 2023 Ankündigung: Ausschreibungen starten im Januar 2024 Die Stiftung Kunstfonds wird Anfang 2024 vier neue Förderprogramme ausschreiben. Zu beachten ist: Die Ausschreibungen sind bis zur Verabschiedung des Bundeshaushalts 2024",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "Ankündigung: Ausschreibungen starten im ",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ankuendigung-ausschreibungen-starten-im-januar-2024"
+        }
+      ],
+      "content_hash": "367199f829021f0ed9bfef9fe495dba7bfce68ac4f74aaaa9408a00be56edfbd",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "03f8deb265e842e4",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSGEZEICHNET #7: Helen Verhoeven",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-7-helen-verhoeven",
+      "publication_date": "",
+      "deadline": "27. September 2023",
+      "announcement_text": "27. September 2023 AUSGEZEICHNET #7: Helen Verhoeven Die jährliche Ausstellungsreihe AUSGEZEICHNET des Kunstmuseum Bonn und der Stiftung Kunstfonds geht in die nächste Runde: Vom 26. Oktober 2023 bis zum 28. Januar 2024 werden Arbeiten der Kunstfonds-Stipendiatin Helen Verhoeven…",
+      "summary_ko": "27. September 2023 AUSGEZEICHNET #7: Helen Verhoeven Die jährliche Ausstellungsreihe AUSGEZEICHNET des Kunstmuseum Bonn und der Stiftung Kunstfonds geht in die nächste Runde: Vom 26. Oktober 2023 bis zum 28. Januar 2024 werden Arbeiten der ",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-7-helen-verhoeven"
+        }
+      ],
+      "content_hash": "db892f3cc32cd40ffe35ff134bf17d295d4f7232a98127b47d2d7de0979391da",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "beccf604b134ba27",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "NEUSTARTplus-Programme: Stiftung Kunstfonds vergibt 15 Mio. Euro an Künstler:innen und Plattformen der bildenden Kunst",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/neustartplus-programme-stiftung-kunstfonds-vergibt-15-mio-euro-an-kuenstlerinnen-und-plattformen-der-bildenden-kunst",
+      "publication_date": "",
+      "deadline": "06. Dezember 2022",
+      "announcement_text": "06. Dezember 2022 NEUSTARTplus-Programme: Stiftung Kunstfonds vergibt 15 Mio. Euro an Künstler:innen und Plattformen der bildenden Kunst Mit Unterstützung des Bundesprogramms NEUSTART KULTUR bewilligt die Stiftung Kunstfonds 123 Projektförderungen sowie 628 Halbjahresstipendien in Höhe von je 18.000 Euro. In der Förderlinie NEUSTARTplus setzt der Kunstfonds zwei…",
+      "summary_ko": "06. Dezember 2022 NEUSTARTplus-Programme: Stiftung Kunstfonds vergibt 15 Mio. Euro an Künstler:innen und Plattformen der bildenden Kunst Mit Unterstützung des Bundesprogramms NEUSTART KULTUR bewilligt die Stiftung Kunstfonds 123 Projektförd",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/neustartplus-programme-stiftung-kunstfonds-vergibt-15-mio-euro-an-kuenstlerinnen-und-plattformen-der-bildenden-kunst"
+        }
+      ],
+      "content_hash": "0eccebee2720de6dd413c5277dd0bbd53f10c2f8fc597e8c8ebce76161530c98",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "7e5f656085f738cc",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Stiftung Kunstfonds fördert 17 Residenz-Stipendien für bildende Künstler:innen aus der Ukraine",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/die-stiftung-kunstfonds-foerdert-17-residenz-stipendien-fuer-bildende-kuenstlerinnen-aus-der-ukraine",
+      "publication_date": "",
+      "deadline": "20. September 2022",
+      "announcement_text": "20. September 2022 Stiftung Kunstfonds fördert 17 Residenz-Stipendien für bildende Künstler:innen aus der Ukraine Pressemitteilung. Die Gesamtfördersumme in Höhe von 138.400 Euro stammt aus den vom Deutschen Bundestag bewilligten Sondermitteln „Ukraine“. Antragsberechtigt waren Künstlerhäuser, Atelierhäuser, Kunstvereine, Kommunen und…",
+      "summary_ko": "20. September 2022 Stiftung Kunstfonds fördert 17 Residenz-Stipendien für bildende Künstler:innen aus der Ukraine Pressemitteilung. Die Gesamtfördersumme in Höhe von 138.400 Euro stammt aus den vom Deutschen Bundestag bewilligten Sondermitt",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "Stiftung Kunstfonds fördert 17 Residenz-",
+          "url": "https://www.kunstfonds.de/aktuelles/details/die-stiftung-kunstfonds-foerdert-17-residenz-stipendien-fuer-bildende-kuenstlerinnen-aus-der-ukraine"
+        }
+      ],
+      "content_hash": "3650a9d4ef94d2f6958a1889455bccc0a868cf5ed2c0cf43ca773582697adac1",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "077d52bec9f825ca",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "27 Millionen Euro für bildende Künstler:innen",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/27-millionen-euro-fuer-bildende-kuenstlerinnen",
+      "publication_date": "",
+      "deadline": "03. Mai 2022",
+      "announcement_text": "03. Mai 2022 27 Millionen Euro für bildende Künstler:innen Die Stiftung Kunstfonds vergibt rund 3.000 NEUSTART KULTUR-Stipendien für freiberuflich tätige bildende Künstler:innen in Höhe von je 9.000 Euro. Die Halbjahresstipendien sind ortsunabhängig und werden nun in festen Monatsraten und im…",
+      "summary_ko": "03. Mai 2022 27 Millionen Euro für bildende Künstler:innen Die Stiftung Kunstfonds vergibt rund 3.000 NEUSTART KULTUR-Stipendien für freiberuflich tätige bildende Künstler:innen in Höhe von je 9.000 Euro. Die Halbjahresstipendien sind ortsu",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/27-millionen-euro-fuer-bildende-kuenstlerinnen"
+        }
+      ],
+      "content_hash": "d7bbf56676298232e01694127bca400fc5a055e11dc355868ad2ace8f61193d4",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "79a86aaa34e59de9",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "NEUSTART KULTUR-Stipendien: Jury entscheidet Anfang Mai",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/neustart-kultur-stipendien-jury-entscheidet-anfang-mai",
+      "publication_date": "",
+      "deadline": "20. April 2022",
+      "announcement_text": "20. April 2022 NEUSTART KULTUR-Stipendien: Jury entscheidet Anfang Mai Für das NEUSTART KULTUR-Stipendium für freischaffende bildende Künstler:innen sind bei der Stiftung Kunstfonds rund 6.700 Bewerbungen eingegangen. Aufgrund der hohen Antragszahl verzögert sich der Juryentscheid um zwei Wochen. Die…",
+      "summary_ko": "20. April 2022 NEUSTART KULTUR-Stipendien: Jury entscheidet Anfang Mai Für das NEUSTART KULTUR-Stipendium für freischaffende bildende Künstler:innen sind bei der Stiftung Kunstfonds rund 6.700 Bewerbungen eingegangen. Aufgrund der hohen Ant",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/neustart-kultur-stipendien-jury-entscheidet-anfang-mai"
+        }
+      ],
+      "content_hash": "0968c4ed8ee3f6336ffa9fc30051eeb8fb3eb17418cba56f3bb4d7fc68ede4fa",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "d52dbe43231a9848",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "1,7 Millionen Euro für bildende Künstler:innen",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/17-millionen-euro-fuer-bildende-kuenstlerinnen",
+      "publication_date": "",
+      "deadline": "08. Februar 2022",
+      "announcement_text": "08. Februar 2022 1,7 Millionen Euro für bildende Künstler:innen Pressemitteilung. Stiftung Kunstfonds vergibt in ihrem regulären Förderprogramm 70 Arbeitsstipendien für bildende Künstler:innen und fördert neun künstlerische Projektvorhaben. Die jährlich mit Einreichfrist zum 31. Oktober…",
+      "summary_ko": "08. Februar 2022 1,7 Millionen Euro für bildende Künstler:innen Pressemitteilung. Stiftung Kunstfonds vergibt in ihrem regulären Förderprogramm 70 Arbeitsstipendien für bildende Künstler:innen und fördert neun künstlerische Projektvorhaben.",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/17-millionen-euro-fuer-bildende-kuenstlerinnen"
+        }
+      ],
+      "content_hash": "4cdba0893ec84fb962ccf779f450aa2f3b26223ed7f27984171e269be916f671",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "3e73cd17ccb1d093",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "REMINDER: Ausschreibung NEUSTART KULTUR: Stipendium für freiberufliche bildende Künstler:innen",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausschreibung-neustart-kultur-stipendium-fuer-freiberufliche-bildende-kuenstlerinnen",
+      "publication_date": "",
+      "deadline": "18. Januar 2022",
+      "announcement_text": "18. Januar 2022 REMINDER: Ausschreibung NEUSTART KULTUR: Stipendium für freiberufliche bildende Künstler:innen Die Stiftung Kunstfonds schreibt im Rahmen des NEUSTART KULTUR-Sonderförderprogramms Halbjahresstipendien für freiberuflich tätige bildende Künstler:innen in Höhe von je 9.000 Euro aus. Mit einem Gesamtförderetat von 27 Mio. Euro werden…",
+      "summary_ko": "18. Januar 2022 REMINDER: Ausschreibung NEUSTART KULTUR: Stipendium für freiberufliche bildende Künstler:innen Die Stiftung Kunstfonds schreibt im Rahmen des NEUSTART KULTUR-Sonderförderprogramms Halbjahresstipendien für freiberuflich tätig",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausschreibung-neustart-kultur-stipendium-fuer-freiberufliche-bildende-kuenstlerinnen"
+        }
+      ],
+      "content_hash": "e4aae6b53eccd12463359cdc75a7fccf60bfb61e5b8781a590d53313885a7dda",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "b780f583d9dc9a09",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Rund 2,7 Millionen Euro für bildende Künstler:innen",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/rund-27-millionen-euro-fuer-bildende-kuenstlerinnen",
+      "publication_date": "",
+      "deadline": "12. März 2021",
+      "announcement_text": "12. März 2021 Rund 2,7 Millionen Euro für bildende Künstler:innen Stiftung Kunstfonds vergibt 104 Jahresstipendien und fördert 27 Projekte von Künstlerinnen und Künstlern. Darüber hinaus wählte die Jury den HAP Grieshaber-Preisträger der VG BILD-Kunst 2021: Martin Schmidt. Die Jahresstipendien der…",
+      "summary_ko": "12. März 2021 Rund 2,7 Millionen Euro für bildende Künstler:innen Stiftung Kunstfonds vergibt 104 Jahresstipendien und fördert 27 Projekte von Künstlerinnen und Künstlern. Darüber hinaus wählte die Jury den HAP Grieshaber-Preisträger der VG",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/rund-27-millionen-euro-fuer-bildende-kuenstlerinnen"
+        }
+      ],
+      "content_hash": "c7e2dc2f8dbffee62c65d96a4c01120776f64990630185c2d74752bcdb9cbd6b",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "80de0b7a8e8aef8b",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "581 NEUSTART KULTUR-Stipendien für bildende Künstler*innen",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/581-neustart-kultur-stipendien-fuer-bildende-kuenstlerinnen",
+      "publication_date": "",
+      "deadline": "26. Oktober 2020",
+      "announcement_text": "26. Oktober 2020 581 NEUSTART KULTUR-Stipendien für bildende Künstler*innen Stiftung Kunstfonds vergibt 5,2 Millionen Euro Die Förderungen des zweiten Teils des von der Beauftragten der Bundesregierung für Kultur und Medien ermöglichten Sonderförderprogramms 20/21–NEUSTART KULTUR stehen fest. Die Ausschreibung…",
+      "summary_ko": "26. Oktober 2020 581 NEUSTART KULTUR-Stipendien für bildende Künstler*innen Stiftung Kunstfonds vergibt 5,2 Millionen Euro Die Förderungen des zweiten Teils des von der Beauftragten der Bundesregierung für Kultur und Medien ermöglichten Son",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/581-neustart-kultur-stipendien-fuer-bildende-kuenstlerinnen"
+        }
+      ],
+      "content_hash": "63731ad3059b9b78f7aa905fc3f03117aa244817e294679558ffe6568f01b862",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "d937a6bc407f4db1",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "1,1 Millionen Euro als NEUSTART KULTUR – Stipendien für bildenden Künstler*innen mit Kindern unter 7 Jahren",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/11-millionen-euro-als-neustart-kultur-stipendien-fuer-bildenden-kuenstlerinnen-mit-kindern-unter-7-jahren",
+      "publication_date": "",
+      "deadline": "08. September 2020",
+      "announcement_text": "08. September 2020 1,1 Millionen Euro als NEUSTART KULTUR – Stipendien für bildenden Künstler*innen mit Kindern unter 7 Jahren 94 Stipendien konnten im ersten Teil des Sonderförderprogramms 20/21 bewilligt werden Die ersten Förderungen des von der Beauftragten der Bundesregierung für Kultur und Medien ermöglichten Sonderförderprogramms 20/21 – NEUSTART KULTUR…",
+      "summary_ko": "08. September 2020 1,1 Millionen Euro als NEUSTART KULTUR – Stipendien für bildenden Künstler*innen mit Kindern unter 7 Jahren 94 Stipendien konnten im ersten Teil des Sonderförderprogramms 20/21 bewilligt werden Die ersten Förderungen des ",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/11-millionen-euro-als-neustart-kultur-stipendien-fuer-bildenden-kuenstlerinnen-mit-kindern-unter-7-jahren"
+        }
+      ],
+      "content_hash": "2ca87ddbec80cb2bb406fcaad0d9e0bf6416c10aef6f5b0c67f8291596f5981f",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "33b58da34d549f26",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSSCHREIBUNG NEUSTART KULTUR – Sonderförderprogramm 20/21 – Stipendium für bildende Künstler*innen",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausschreibung-neustart-kultur-sonderfoerderprogramm-20-21-stipendium-fuer-bildende-kuenstlerinnen",
+      "publication_date": "",
+      "deadline": "10. August 2020",
+      "announcement_text": "10. August 2020 AUSSCHREIBUNG NEUSTART KULTUR – Sonderförderprogramm 20/21 – Stipendium für bildende Künstler*innen Bewerbungsschluss: 10. September 2020 (Online-Einreichung) Freischaffende, solo-selbstständige bildende Künstler*innen können sich ab sofort bei der Stiftung Kunstfonds im Sonderförderprogramms 20/21 um ein halbjährliches Stipendium in…",
+      "summary_ko": "10. August 2020 AUSSCHREIBUNG NEUSTART KULTUR – Sonderförderprogramm 20/21 – Stipendium für bildende Künstler*innen Bewerbungsschluss: 10. September 2020 (Online-Einreichung) Freischaffende, solo-selbstständige bildende Künstler*innen könne",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "AUSSCHREIBUNG NEUSTART KULTUR – Sonderfö",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausschreibung-neustart-kultur-sonderfoerderprogramm-20-21-stipendium-fuer-bildende-kuenstlerinnen"
+        }
+      ],
+      "content_hash": "8c96607353e263bc151c67981f8425af4011fe482f68e39c3d13adcfccbd2665",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "31cc90d480a9d82b",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Programm „Stipendium für Künstler*innen mit Kindern unter 7 Jahren“ zehnfach überzeichnet",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/programm-stipendium-fuer-kuenstlerinnen-mit-kindern-unter-7-jahren-zehnfach-ueberzeichnet",
+      "publication_date": "",
+      "deadline": "10. August 2020",
+      "announcement_text": "10. August 2020 Programm „Stipendium für Künstler*innen mit Kindern unter 7 Jahren“ zehnfach überzeichnet Am 6. August 2020 endete die Einreichfrist für die erste Ausschreibung des Sonderförderprogramms 20/21, das durch das von der Beauftragten der Bundesregierung für Kultur und Medien initiierte Hilfspaket NEUSTART KULTUR ermöglicht wurde.…",
+      "summary_ko": "10. August 2020 Programm „Stipendium für Künstler*innen mit Kindern unter 7 Jahren“ zehnfach überzeichnet Am 6. August 2020 endete die Einreichfrist für die erste Ausschreibung des Sonderförderprogramms 20/21, das durch das von der Beauftra",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/programm-stipendium-fuer-kuenstlerinnen-mit-kindern-unter-7-jahren-zehnfach-ueberzeichnet"
+        }
+      ],
+      "content_hash": "c8887224a2d95eb3faa28063906ee43a54d075552b19edcefcd350d80ec61b94",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "a406fe0b7e189b5e",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSSCHREIBUNG – Stipendien und Projektförderung für bildende Künstler*innen in 2021",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausschreibung-stipendien-und-projektfoerderung-fuer-bildende-kuenstlerinnen-in-2021",
+      "publication_date": "",
+      "deadline": "10. Juli 2020",
+      "announcement_text": "10. Juli 2020 AUSSCHREIBUNG – Stipendien und Projektförderung für bildende Künstler*innen in 2021 Bildende Künstlerinnen und Künstler können sich bei der Stiftung Kunstfonds um ein Arbeitsstipendium (22.000 Euro) oder um einen Projektkostenzuschuss bis maximal 25.000 Euro bewerben. Anträge können nur bildende Künstlerinnen und…",
+      "summary_ko": "10. Juli 2020 AUSSCHREIBUNG – Stipendien und Projektförderung für bildende Künstler*innen in 2021 Bildende Künstlerinnen und Künstler können sich bei der Stiftung Kunstfonds um ein Arbeitsstipendium (22.000 Euro) oder um einen Projektkosten",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "AUSSCHREIBUNG – Stipendien und Projektfö",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausschreibung-stipendien-und-projektfoerderung-fuer-bildende-kuenstlerinnen-in-2021"
+        }
+      ],
+      "content_hash": "4c5413f20f69f8679b179e745174276b064e8632e69d8809ca57533ec789ffd0",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "9b2b7b76714a50ca",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "Stiftung Kunstfonds vergibt Stipendien",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/stiftung-kunstfonds-vergibt-stipendien",
+      "publication_date": "",
+      "deadline": "17. Februar 2020",
+      "announcement_text": "17. Februar 2020 Stiftung Kunstfonds vergibt Stipendien 1,2 Millionen Euro für Bildende Künstler*innen 56 Künstler*innen erhalten ein mit je 18.500 Euro dotiertes Jahresstipendium, für sieben Künstlerprojekte stehen projektbezogene Fördermittel bereit. Der für die VG Bild-Kunst vergebene…",
+      "summary_ko": "17. Februar 2020 Stiftung Kunstfonds vergibt Stipendien 1,2 Millionen Euro für Bildende Künstler*innen 56 Künstler*innen erhalten ein mit je 18.500 Euro dotiertes Jahresstipendium, für sieben Künstlerprojekte stehen projektbezogene Fördermi",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "Stiftung Kunstfonds vergibt Stipendien",
+          "url": "https://www.kunstfonds.de/aktuelles/details/stiftung-kunstfonds-vergibt-stipendien"
+        }
+      ],
+      "content_hash": "af3a17f085f46ae7aa8c8b2ffeb461a28c9c5015f364bd3fe26b46b83e87b5e5",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "ffe6f8b02b17203d",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSGEZEICHNET #4 im Kunstmuseum Bonn",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-4-stipendiaten-der-stiftung-kunstfonds-im-kunstmuseum-bonn",
+      "publication_date": "",
+      "deadline": "15. Oktober 2019",
+      "announcement_text": "15. Oktober 2019 AUSGEZEICHNET #4 im Kunstmuseum Bonn In der Ausstellungsreihe AUSGEZEICHNET stellt das Kunstmuseum Bonn ab 7. November 2019 zum vierten Mal eine von der Stiftung Kunstfonds geförderte künstlerische Position vor: Agnes Meyer-Brandis.",
+      "summary_ko": "15. Oktober 2019 AUSGEZEICHNET #4 im Kunstmuseum Bonn In der Ausstellungsreihe AUSGEZEICHNET stellt das Kunstmuseum Bonn ab 7. November 2019 zum vierten Mal eine von der Stiftung Kunstfonds geförderte künstlerische Position vor: Agnes Meyer",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-4-stipendiaten-der-stiftung-kunstfonds-im-kunstmuseum-bonn"
+        }
+      ],
+      "content_hash": "a0fce06117ace728fc49f742729cecb6e29816dcc020973231ce810dd45c9d68",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "b29d786d14183cdc",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSSCHREIBUNG – Stipendien und Projektförderung für bildende Künstler*innen in 2020",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausschreibung-stipendien-und-projektfoerderung-fuer-bildende-kuenstlerinnen-in-2020",
+      "publication_date": "",
+      "deadline": "01. Juli 2019",
+      "announcement_text": "01. Juli 2019 AUSSCHREIBUNG – Stipendien und Projektförderung für bildende Künstler*innen in 2020 Bildende Künstlerinnen und Künstler können sich bei der Stiftung Kunstfonds um ein Arbeitsstipendium (18.500 Euro) oder um einen Projektkostenzuschuss bis maximal 25.000 Euro bewerben. Anträge können nur bildende Künstlerinnen und…",
+      "summary_ko": "01. Juli 2019 AUSSCHREIBUNG – Stipendien und Projektförderung für bildende Künstler*innen in 2020 Bildende Künstlerinnen und Künstler können sich bei der Stiftung Kunstfonds um ein Arbeitsstipendium (18.500 Euro) oder um einen Projektkosten",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 5,
+      "verdict": "review",
+      "match_reasons": [],
+      "links": [
+        {
+          "label": "AUSSCHREIBUNG – Stipendien und Projektfö",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausschreibung-stipendien-und-projektfoerderung-fuer-bildende-kuenstlerinnen-in-2020"
+        }
+      ],
+      "content_hash": "e2ded84f0db445fb3b0e9127ddad921ebfae87190445993986c54e089bc76013",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "40db5908978b72dc",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSGEZEICHNET #3 – Stipendiaten der Stiftung Kunstfonds im Kunstmuseum Bonn",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-3-stipendiaten-der-stiftung-kunstfonds-im-kunstmuseum-bonn",
+      "publication_date": "",
+      "deadline": "05. Oktober 2018",
+      "announcement_text": "05. Oktober 2018 AUSGEZEICHNET #3 – Stipendiaten der Stiftung Kunstfonds im Kunstmuseum Bonn In der Ausstellungsreihe AUSGEZEICHNET stellt das Kunstmuseum Bonn zum dritten Mal eine von der Stiftung Kunstfonds geförderte künstlerische Position vor: Frauke Dannert. Besonders bekannt ist die Künstlerin Frauke Dannert (*1979 in…",
+      "summary_ko": "05. Oktober 2018 AUSGEZEICHNET #3 – Stipendiaten der Stiftung Kunstfonds im Kunstmuseum Bonn In der Ausstellungsreihe AUSGEZEICHNET stellt das Kunstmuseum Bonn zum dritten Mal eine von der Stiftung Kunstfonds geförderte künstlerische Positi",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-3-stipendiaten-der-stiftung-kunstfonds-im-kunstmuseum-bonn"
+        }
+      ],
+      "content_hash": "bd096d4eb3c3e2bf10d0f5fe0c88b5ed827ba199a5cd60adbc4cfde1c9456f16",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "de8e527375ca94bf",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSGEZEICHNET #2 – Stipendiaten der Stiftung Kunstfonds im Kunstmuseum Bonn",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-2-stipendiaten-der-stiftung-kunstfonds-im-kunstmuseum-bonn",
+      "publication_date": "",
+      "deadline": "02. November 2017",
+      "announcement_text": "02. November 2017 AUSGEZEICHNET #2 – Stipendiaten der Stiftung Kunstfonds im Kunstmuseum Bonn Im zweiten Teil der Ausstellungsreihe AUSGEZEICHNET stellt das Kunstmuseum Bonn eine weitere von der Stiftung Kunstfonds geförderte künstlerische Position vor: Viktoria Binschtok. #2 VIKTORIA BINSCHTOK – Golden Horn/Golden Case Im…",
+      "summary_ko": "02. November 2017 AUSGEZEICHNET #2 – Stipendiaten der Stiftung Kunstfonds im Kunstmuseum Bonn Im zweiten Teil der Ausstellungsreihe AUSGEZEICHNET stellt das Kunstmuseum Bonn eine weitere von der Stiftung Kunstfonds geförderte künstlerische ",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-2-stipendiaten-der-stiftung-kunstfonds-im-kunstmuseum-bonn"
+        }
+      ],
+      "content_hash": "2f560d3f2124cebd20b3ceb5b5b553d293de50613a85a527bd181504c9d73fee",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "6c61ffb8d6c02953",
+      "source": "KUNSTFONDS",
+      "organization": "Kunstfonds",
+      "institution": "Kunstfonds",
+      "title": "AUSGEZEICHNET – Stipendiaten der Stiftung Kunstfonds im Kunstmuseum Bonn",
+      "source_url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-stipendiaten-der-stiftung-kunstfonds-im-kunstmuseum-bonn",
+      "publication_date": "",
+      "deadline": "28. Oktober 2016",
+      "announcement_text": "28. Oktober 2016 AUSGEZEICHNET – Stipendiaten der Stiftung Kunstfonds im Kunstmuseum Bonn Mit der Ausstellungsreihe AUSGEZEICHNET erlaubt das Kunstmuseum Bonn einen Blick auf von der Stiftung Kunstfonds geförderte künstlerische Positionen #1 MISCHA LEINKAUF / MATTHIAS WERMKE – Terror Artists Mit der Ausstellungsreihe…",
+      "summary_ko": "28. Oktober 2016 AUSGEZEICHNET – Stipendiaten der Stiftung Kunstfonds im Kunstmuseum Bonn Mit der Ausstellungsreihe AUSGEZEICHNET erlaubt das Kunstmuseum Bonn einen Blick auf von der Stiftung Kunstfonds geförderte künstlerische Positionen #",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 6,
+      "verdict": "match",
+      "match_reasons": [
+        "관심 키워드: zeichn"
+      ],
+      "links": [
+        {
+          "label": "원문 보기",
+          "url": "https://www.kunstfonds.de/aktuelles/details/ausgezeichnet-stipendiaten-der-stiftung-kunstfonds-im-kunstmuseum-bonn"
+        }
+      ],
+      "content_hash": "09f145b170127d8ff6bddf8a5627723637f35575c9cf2a5bbf515c2a0d1af2ba",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "match",
+        "pre_score": 6,
+        "reasons": [
+          "관심 키워드: zeichn"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    {
+      "id": "5c1a6285ac1dec25",
+      "source": "KUNSTBUERO_BW",
+      "organization": "Kunstbüro Baden-Württemberg",
+      "institution": "Kunstbüro Baden-Württemberg",
+      "title": "Ausschreibungen",
+      "source_url": "https://www.igbk.de/index.php/de/service/ausschreibungen",
+      "publication_date": "",
+      "deadline": "-",
+      "announcement_text": "Ausschreibungen Unsere umfangreiche Ausschreibungsplattform listet zahlreiche regionale, deutschlandweite und internationale Stipendien, Projektförderungen, Preise und Wettbewerbe. Über den regelmäßig erscheinenden Newsletter können sich Künstler:innen über die wichtigsten aktuellen Ausschreibungen sowie das Programm des Kunstbüros informieren. Hinweis zur Auflistung Aus organisatorischen Gründen kann das Kunstbüro der Kunststiftung Baden-Württemberg keine Ausschreibungen listen, die einen ersten Wohnsitz oder den künstlerischen Schaffensmittelpunkt in einem anderen deutschen Bundesland voraussetzen. Alle gelisteten Ausschreibungen sind offen für Bewerbungen. Ausschreibungen und Preise, die auf Vorschlägen beruhen werden hier nicht berücksichtigt. Hinweis zur Auflistung Aus organisatorischen Gründen kann das Kunstbüro der Kunststiftung Baden-Württemberg keine Ausschreibungen listen, die einen ersten Wohnsitz oder den künstlerischen Schaffensmittelpunkt in einem anderen deutschen Bundesland voraussetzen. Alle gelisteten Ausschreibungen sind offen für Bewerbungen. Ausschreibungen und Preise, die auf Vorschlägen beruhen werden hier nicht berücksichtigt. Stipendien Preise Projektförderungen Wettbewerbe Extras Alle anzeigen Weitere Organisationen Weitere ausführliche Ausschreibungs- und Förderdatenbanken sind u.a. auf den Seiten der folgenden Institutionen und Organisationen zu finden: ← → IGBK Auf den Seiten der IGBK (Internationale Gesellschaft der Bildenden Künste) finden sich ausgewählte aktuelle Ausschreibungen sowie zahlreiche Links zu Förderdatenbanken und -projekten. → Zur Website touring artists Die Förderdatenbank des Portals touring artists informiert über Förderangebote für Auslandsaufenthalte Bildender Künstler.:innen → zur Website Artports Eine umfangreiche Zusammenfassung aller länderspezifischen Förderinstrumente findet sich auf der Website von Artports. → zur Website Goethe-Institut Das Goethe-Institut bietet eine Auflistung der Künstlerhäuser in Deutschland sowie eine Übersicht über die eigenen weltweiten Residenzprogramme. → zur Website",
+      "summary_ko": "Ausschreibungen Unsere umfangreiche Ausschreibungsplattform listet zahlreiche regionale, deutschlandweite und internationale Stipendien, Projektförderungen, Preise und Wettbewerbe. Über den regelmäßig erscheinenden Newsletter können sich Kü",
+      "pdf_url": "",
+      "pdf_text": "",
+      "pdf_text_status": "none",
+      "pdf_reason": "",
+      "match_score": 0,
+      "verdict": "excluded",
+      "match_reasons": [
+        "제외 규칙 일치: newsletter"
+      ],
+      "links": [
+        {
+          "label": "→ Zur Website",
+          "url": "https://www.igbk.de/index.php/de/service/ausschreibungen"
+        },
+        {
+          "label": "원문 보기",
+          "url": "https://www.touring-artists.info/foerderdatenbank.html"
+        },
+        {
+          "label": "→ zur Website",
+          "url": "https://www.artports.com/wettbewerbe.php"
+        }
+      ],
+      "content_hash": "988a33ffd12da0fcd0f838324eee8567e2dd48bc287bd9ddda54cf4acccf5f9d",
+      "first_seen": "2027-01-01T17:35:32Z",
+      "last_seen": "2027-01-01T17:35:32Z",
+      "last_changed": "2027-01-01T17:35:32Z",
+      "missing_in_latest_scan": false,
+      "changed_in_latest_scan": true,
+      "prefilter": {
+        "passed": false,
+        "stage_verdict": "excluded",
+        "pre_score": 0,
+        "reasons": [
+          "제외 규칙 일치: newsletter"
+        ],
+        "exclusion_reason": "Matched excluded term: newsletter",
+        "needs_ai": false,
+        "manual_review_required": false
+      },
+      "excluded": true,
+      "exclusion_reason": "Matched excluded term: newsletter"
+    },
     {
       "id": "6b0e5fea3f236d30",
       "source": "BBK",
@@ -9,16 +1590,27 @@
       "deadline": "2027-02-05",
       "summary_ko": "BBK 등록일 18.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://ovf.wettbewerbe-aktuell.de/de/wettbewerb-63517"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "7575999fbd8ce3cb",
@@ -28,10 +1620,8 @@
       "deadline": "2027-02-25",
       "summary_ko": "BBK 등록일 17.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -41,7 +1631,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/utopien.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "026ed9763207b4bb",
@@ -51,16 +1654,31 @@
       "deadline": "2027-01-31",
       "summary_ko": "BBK 등록일 15.12.2026",
       "match_score": 5,
-      "verdict": "match",
+      "verdict": "review",
       "match_reasons": [
-        "기간 한정"
+        "검토 키워드: druckgrafik"
       ],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.quellen-hof.de/kulturgut-quellenhof/artists-in-residence/"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "검토 키워드: druckgrafik"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "2b6ecf33aa34268b",
@@ -70,10 +1688,8 @@
       "deadline": "2027-03-31",
       "summary_ko": "BBK 등록일 14.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -83,7 +1699,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/auslobung_hlgp2027.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "6915144fb96daf29",
@@ -93,10 +1722,8 @@
       "deadline": "2027-01-18",
       "summary_ko": "BBK 등록일 11.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -106,7 +1733,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/perspektive_arts_visuels_reglement_leitfaden_2027.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "20011b5a9279af0a",
@@ -116,10 +1756,8 @@
       "deadline": "2027-03-15",
       "summary_ko": "BBK 등록일 11.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -129,7 +1767,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_neuenburger_kunstwoche_2027_public.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "09f0f28150d5fe08",
@@ -139,16 +1790,27 @@
       "deadline": "2027-01-15",
       "summary_ko": "BBK 등록일 11.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.gera.de/maerkte-und-feste/20-jahre-buga-gera-ronneburg"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "e299781851bc749d",
@@ -158,16 +1820,27 @@
       "deadline": "2027-04-30",
       "summary_ko": "BBK 등록일 09.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.rosenheim-kunstpreis.de/"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "5a4a65a05fd19abd",
@@ -177,10 +1850,8 @@
       "deadline": "2027-02-14",
       "summary_ko": "BBK 등록일 09.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -190,7 +1861,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibungschwalenberg-stipendium_2027.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "748a7948a0913e08",
@@ -200,10 +1884,8 @@
       "deadline": "2027-01-31",
       "summary_ko": "BBK 등록일 02.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -213,7 +1895,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/2026_pm_stipendienprogramm_weiherhof.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "6ef7ad7c87847d53",
@@ -223,16 +1918,27 @@
       "deadline": "2027-01-17",
       "summary_ko": "BBK 등록일 01.12.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.bbk-bayern.de/aktuelles/ausschreibung-verbindungslinien-2027"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "6141d71f252cccca",
@@ -242,9 +1948,9 @@
       "deadline": "2027-01-31",
       "summary_ko": "BBK 등록일 30.11.2026",
       "match_score": 5,
-      "verdict": "match",
+      "verdict": "review",
       "match_reasons": [
-        "기간 한정"
+        "검토 키워드: siebdruck"
       ],
       "links": [
         {
@@ -255,7 +1961,22 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/supalife_siebdruck_residenz_2027.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "검토 키워드: siebdruck"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "8f064b2594dccb6b",
@@ -265,9 +1986,10 @@
       "deadline": "2027-01-31",
       "summary_ko": "BBK 등록일 27.11.2026",
       "match_score": 5,
-      "verdict": "match",
+      "verdict": "review",
       "match_reasons": [
-        "기간 한정"
+        "조각 키워드 포함(문맥 확인 필요)",
+        "검토 키워드: bildhauer"
       ],
       "links": [
         {
@@ -278,7 +2000,23 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ibs_st._blasien_ausschreibung_2027.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "조각 키워드 포함(문맥 확인 필요)",
+          "검토 키워드: bildhauer"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "459c40b91dbe32ff",
@@ -288,10 +2026,8 @@
       "deadline": "2027-01-16",
       "summary_ko": "BBK 등록일 25.11.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -301,7 +2037,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/713.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "71d46b603a2bea62",
@@ -311,16 +2060,33 @@
       "deadline": "2027-03-31",
       "summary_ko": "BBK 등록일 24.11.2026",
       "match_score": 5,
-      "verdict": "match",
+      "verdict": "review",
       "match_reasons": [
-        "기간 한정"
+        "조각 키워드 포함(문맥 확인 필요)",
+        "검토 키워드: bildhauer"
       ],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.francois-maher-presley.com/wettbewerbe/s%C3%A4chsischer-bildhauerwettbewerb-kunst-und-kultur-im-l%C3%A4ndlichen-raum-2026/"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "조각 키워드 포함(문맥 확인 필요)",
+          "검토 키워드: bildhauer"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "4c8a4bbb06159689",
@@ -330,9 +2096,10 @@
       "deadline": "2027-02-15",
       "summary_ko": "BBK 등록일 18.11.2026",
       "match_score": 5,
-      "verdict": "match",
+      "verdict": "review",
       "match_reasons": [
-        "기간 한정"
+        "조각 키워드 포함(문맥 확인 필요)",
+        "검토 키워드: bildhauer"
       ],
       "links": [
         {
@@ -343,7 +2110,23 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/iobs_2027_bewerbungsformular_de-1.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "조각 키워드 포함(문맥 확인 필요)",
+          "검토 키워드: bildhauer"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "eb4b16f38e168ce9",
@@ -353,10 +2136,8 @@
       "deadline": "2027-02-01",
       "summary_ko": "BBK 등록일 18.11.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -366,7 +2147,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/iartausschreibungversand.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "cd568229be2a6023",
@@ -376,10 +2170,8 @@
       "deadline": "2027-02-15",
       "summary_ko": "BBK 등록일 17.11.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -389,7 +2181,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_kunststipendium_traum.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "db4700cd21de5df1",
@@ -399,10 +2204,8 @@
       "deadline": "2027-01-11",
       "summary_ko": "BBK 등록일 16.11.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -412,7 +2215,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/bb-stiftung_opencall_veryimportantpublic_2027_de-en.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "c762a39675b69992",
@@ -423,10 +2239,7 @@
       "summary_ko": "BBK 등록일 10.11.2026",
       "match_score": 5,
       "verdict": "review",
-      "match_reasons": [
-        "기간 한정",
-        "마감일이 지남: 원문 확인"
-      ],
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -436,7 +2249,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_27.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "bc9eb76c6031cf8c",
@@ -446,10 +2272,8 @@
       "deadline": "2027-01-29",
       "summary_ko": "BBK 등록일 09.11.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -459,7 +2283,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_-_kunst_vor_ort_in_m__hlheim_am_main_2027.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "88394f43bd88dad5",
@@ -469,16 +2306,27 @@
       "deadline": "2027-03-15",
       "summary_ko": "BBK 등록일 16.10.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.berching.de/berchinale/"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "f3fd49f0a5aae019",
@@ -488,9 +2336,10 @@
       "deadline": "2027-03-01",
       "summary_ko": "BBK 등록일 15.10.2026",
       "match_score": 5,
-      "verdict": "match",
+      "verdict": "review",
       "match_reasons": [
-        "기간 한정"
+        "조각 키워드 포함(문맥 확인 필요)",
+        "검토 키워드: bildhauer"
       ],
       "links": [
         {
@@ -501,7 +2350,23 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/poster_bhs_2027_a4.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "조각 키워드 포함(문맥 확인 필요)",
+          "검토 키워드: bildhauer"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "9571bbe0d4fd6257",
@@ -511,9 +2376,9 @@
       "deadline": "2027-01-07",
       "summary_ko": "BBK 등록일 06.10.2026",
       "match_score": 5,
-      "verdict": "match",
+      "verdict": "review",
       "match_reasons": [
-        "기간 한정"
+        "검토 키워드: kab"
       ],
       "links": [
         {
@@ -524,7 +2389,22 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/261005_kab_zinstsanbw_bekanntmachung_wettbewerb_standort_a_foyer_deu.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "검토 키워드: kab"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "96292bfad8a28e03",
@@ -534,16 +2414,27 @@
       "deadline": "2027-02-10",
       "summary_ko": "BBK 등록일 01.10.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.da-kunsthaus.de/projektstipendium/20-jahre-pskk/"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "24dc7b738ee45cf4",
@@ -553,16 +2444,27 @@
       "deadline": "2027-01-15",
       "summary_ko": "BBK 등록일 30.09.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.roland-graefe-stiftung.de/downloads/260718_KP05_2027_Ausschreibung_dt.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "6875050d6ac292f1",
@@ -572,16 +2474,27 @@
       "deadline": "2027-04-01",
       "summary_ko": "BBK 등록일 03.09.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.atelier-otto-niemeyer-holstein.de/de/pleinair-2027"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "8c7aa54d63acc7cf",
@@ -591,10 +2504,8 @@
       "deadline": "2027-03-01",
       "summary_ko": "BBK 등록일 09.07.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -604,7 +2515,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/kunstverein_m__nsterland_27.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "3f525fe53550415d",
@@ -614,10 +2538,8 @@
       "deadline": "2027-05-04",
       "summary_ko": "BBK 등록일 29.06.2026",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "기간 한정"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
@@ -627,7 +2549,20 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/ausschreibung_f__r_den_f__rderpreis_der_antonia_und_hermann_g__tz-stiftung_2027.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "142c95f5802b9703",
@@ -637,9 +2572,9 @@
       "deadline": "2027-03-12",
       "summary_ko": "BBK 등록일 24.04.2026",
       "match_score": 5,
-      "verdict": "match",
+      "verdict": "review",
       "match_reasons": [
-        "기간 한정"
+        "검토 키워드: senefelder"
       ],
       "links": [
         {
@@ -650,7 +2585,22 @@
           "label": "공고문",
           "url": "https://www.bbk-bundesverband.de/fileadmin/user_upload/uploads/ausschreibungen/internationaler_senefelder-preis_2028.pdf"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "검토 키워드: senefelder"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "3c5c1b1cc8c93961",
@@ -661,16 +2611,26 @@
       "summary_ko": "BBK 등록일 23.09.2013",
       "match_score": 5,
       "verdict": "review",
-      "match_reasons": [
-        "정기·상시",
-        "마감일 없음"
-      ],
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "http://www.plueschow.de/kuenstler/bewerbung/"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "1235c49f9cd63d19",
@@ -682,15 +2642,29 @@
       "match_score": 5,
       "verdict": "review",
       "match_reasons": [
-        "정기·상시",
-        "마감일 없음"
+        "검토 키워드: touring artists"
       ],
       "links": [
         {
           "label": "공식 페이지",
           "url": "http://www.touring-artists.info/"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "검토 키워드: touring artists"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "586ec88ffc9447c9",
@@ -700,17 +2674,27 @@
       "deadline": "2027-01-31",
       "summary_ko": "",
       "match_score": 5,
-      "verdict": "match",
-      "match_reasons": [
-        "정기·상시",
-        "halbjährlich"
-      ],
+      "verdict": "review",
+      "match_reasons": [],
       "links": [
         {
           "label": "공식 페이지",
           "url": "http://www.ifa.de/kunst/kunstfoerderung/ausstellungsfoerderung.html"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": false
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "326001aa5665cb02",
@@ -722,15 +2706,29 @@
       "match_score": 5,
       "verdict": "review",
       "match_reasons": [
-        "정기·상시",
-        "마감일 없음"
+        "검토 키워드: kunstbüro"
       ],
       "links": [
         {
           "label": "공식 페이지",
           "url": "https://www.kunstbuero-bw.de/ausschreibungen/"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "검토 키워드: kunstbüro"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     },
     {
       "id": "81cb78be89e4e858",
@@ -742,15 +2740,29 @@
       "match_score": 5,
       "verdict": "review",
       "match_reasons": [
-        "정기·상시",
-        "마감일 없음"
+        "검토 키워드: kulturpreise allgemein"
       ],
       "links": [
         {
           "label": "공식 페이지",
           "url": "http://www.kulturpreise.de/"
         }
-      ]
+      ],
+      "missing_in_latest_scan": true,
+      "changed_in_latest_scan": false,
+      "prefilter": {
+        "passed": true,
+        "stage_verdict": "review",
+        "pre_score": 5,
+        "reasons": [
+          "검토 키워드: kulturpreise allgemein"
+        ],
+        "exclusion_reason": "",
+        "needs_ai": true,
+        "manual_review_required": true
+      },
+      "excluded": false,
+      "exclusion_reason": ""
     }
   ]
 }
