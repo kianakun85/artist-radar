@@ -1,0 +1,15 @@
+# Secrets & local profile
+.env
+profile.json
+data/user_state.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & temp
+.DS_Store
+*.tmp
