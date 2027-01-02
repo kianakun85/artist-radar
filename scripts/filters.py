@@ -61,7 +61,7 @@ def prefilter_opportunity(item: dict[str, Any], rules: dict[str, Any]) -> dict[s
 
     # 1. 명백한 비공고/법적 고지 하드 제외
     for term in list(HARD_EXCLUDE_TERMS) + exclude_kw:
-        if term and term in blob:
+        if term and term in title.lower():
             return {
                 "passed": False,
                 "stage_verdict": "excluded",
@@ -84,17 +84,17 @@ def prefilter_opportunity(item: dict[str, Any], rules: dict[str, Any]) -> dict[s
     exclusion_reason = ""
 
     if has_dedicated_pattern and not has_broader_context:
-        stage_verdict = "excluded"
+        stage_verdict = "review"
         score = 1
-        reasons.append("조각 전용 공모 패턴 감지(1차 제외 후보)")
-        exclusion_reason = "Dedicated sculpture call without broader/installation context"
+        reasons.append("조각 전용 공모 패턴 감지(검토 필요)")
+        exclusion_reason = ""
         return {
-            "passed": False,
+            "passed": True,
             "stage_verdict": stage_verdict,
             "pre_score": score,
             "reasons": reasons,
             "exclusion_reason": exclusion_reason,
-            "needs_ai": False,
+            "needs_ai": True,
             "manual_review_required": True,
         }
 
