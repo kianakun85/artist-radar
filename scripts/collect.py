@@ -337,6 +337,25 @@ def main() -> None:
     if not raw_items:
         raise SystemExit(f"수집 0건: {errors}")
 
+    # 직접 찾은 공고(manual.json) 추가
+    for m in load_json(ROOT / "manual.json", []):
+        url = m.get("source_url") or ""
+        raw_items.append(
+            {
+                "id": make_opportunity_id("MANUAL", url, m["title"]),
+                "source": "MANUAL",
+                "organization": m.get("organization", ""),
+                "institution": m.get("organization", ""),
+                "title": m["title"],
+                "source_url": url,
+                "deadline": m.get("deadline", "-"),
+                "announcement_text": m.get("text", ""),
+                "summary_ko": m.get("summary_ko", ""),
+                "pdf_url": m.get("pdf_url", ""),
+                "links": [{"label": "공식 페이지", "url": url}],
+            }
+        )
+
     enrich_pdfs(raw_items, config)
 
     prev_collected = load_json(COLLECTED_PATH, {"items": []})
