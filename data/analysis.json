@@ -1,777 +1,750 @@
 {
-  "updated_at": "2027-01-02T20:17:54Z",
+  "updated_at": "2027-01-02T20:42:58Z",
   "records": {
     "c3d3bc588e1edd34": {
       "content_hash": "9dd812db846ed25f8a6d5ba7f2935e429b1786d175292f9f5ff316195a1e3f76",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:12:56Z",
-      "summary_ko": "한자 및 대학도시 로스토크에서 주관하는 새로운 시의회장(Bürgerschaftssaal) 건립을 위한 미술 공모전입니다. 회화, 드로잉, 키네틱 조각 및 공간 설치 등 다양한 시각예술 매체를 활용하는 작가에게 참여 기회를 제공합니다. 마감일은 2027년 2월 5일입니다.",
+      "analyzed_at": "2027-01-02T20:37:21Z",
+      "summary_ko": "한세 및 대학도시 로스톡에서 새로운 시민의회 홀(Bürgerschaftssaal)을 위한 미술 공모전을 개최합니다. 공모전의 마감일은 2027년 2월 5일입니다.",
       "deadline": "2027-02-05",
       "eligibility": {
         "status": "insufficient_information",
-        "reason": "공고문 텍스트가 매우 제한적이어서 지역 거주 요건, 작가 자격 제한, 국적 요건 등 세부 지원 자격을 확인할 수 없습니다."
+        "reason": "공고문 텍스트가 제공되지 않아 상세한 거주지 및 자격 요건을 확인할 수 없습니다."
       },
       "artistic_relevance": {
-        "score": 8,
-        "reason": "공공 공간을 위한 미술 작품 공모전으로, 공간 설치 및 키네틱 조각을 포함한 대규모 시각예술 작업 역량을 발휘하기에 적합합니다."
+        "score": 6,
+        "reason": "시각예술 및 공공미술 분야의 일반적인 공모전으로 회화 작업도 포함될 수 있으나 상세 매체 제한 여부는 추가 확인이 필요합니다."
       },
       "strategic_value": {
-        "score": 7,
-        "reason": "독일 지자체에서 주관하는 공공미술 프로젝트로 당선 시 공공 포트폴리오를 크게 강화할 수 있으나, 상세 공모 지침(Auslobung)을 추가로 확인해야 합니다."
+        "score": 5,
+        "reason": "공공 공간을 위한 미술 공모전으로 작가 경력에 도움이 될 수 있으나, 공고 내용이 부족하여 전략적 가치를 정확히 판단하기 어렵습니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공유된 링크를 통해 공식 공모 요강(Auslobung)과 상세 지원 자격을 확인한 뒤 지원 여부를 결정하십시오."
+      "recommendation": "공모전 원문 링크를 방문하여 상세 자격 요건과 제출 가이드라인을 확인하십시오."
     },
     "18d3f09aa80eb42d": {
       "content_hash": "ff691151d83a0604d7428b6a32cc2e5eb6c7231239e840824ab3c356c5a7e0a2",
-      "analysis_status": "error",
-      "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:13:02Z",
-      "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-    },
-    "ed4e4b66a9da6e0e": {
-      "content_hash": "1cb7a37bce2eed7e379f2b224d80cf32984fa38c7119eed94073a39ff66d7ce7",
-      "analysis_status": "error",
-      "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:13:08Z",
-      "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-    },
-    "32c10190da74730e": {
-      "content_hash": "b18570ecb9362a0ef1d37b2491237dad45c0afce64bdc96db7fb82a80635dc9a",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:13:15Z",
-      "summary_ko": "한스-운데-레아-그룬디히 상(Hans-und-Lea-Grundig-Preis) 2027은 디아스포라, 저항, 이주, 망명 등 정치적이고 비판적인 주제를 다루는 시각예술, 미술사, 미술 매개 분야의 실현된 작업에 수여되는 공모입니다. 총상금 1만 유로 규모이며, 독일어 또는 영어로 작성된 디지털 PDF 지원서를 이메일로 접수합니다. 공고문에는 거주지나 국적에 따른 별도의 명시적 배제 조항이 없어 지원 자격을 충족합니다.",
-      "deadline": "2027-03-31",
+      "analyzed_at": "2027-01-02T20:37:35Z",
+      "summary_ko": "본 공고는 공공장소 및 전시 큐브를 위한 유토피아 주제의 국제 오픈 콜로, 회화를 포함한 모든 2차원 시각예술 매체를 대상으로 합니다. 선정된 작품은 대형 출력물로 Würzburg와 Turin에서 전시되며, 제작비 지원 및 소정의 상금 기회가 주어집니다. 지원 자격은 전 세계 예술가에게 열려 있어 거주지 제한을 충족합니다.",
+      "deadline": "2027-02-25",
       "eligibility": {
         "status": "eligible",
-        "reason": "공고에 국적이나 특정 지역 거주 제한에 대한 명시적 배제 조건이 없으며, 허용되는 매체(회화, 드로잉, 조각, 공간 설치 등)와 연령 요건을 충족합니다."
+        "reason": "국제 오픈 콜로서 전 세계 예술가를 대상으로 하며 지역 및 나이 제한이 없어 지원자 조건을 충족합니다."
       },
       "artistic_relevance": {
-        "score": 4,
-        "reason": "제시된 매체(회화, 드로잉, 키네틱 조각, 공간 설치)가 공모전에서 요구하는 예술 부문(회화, 그래픽, 드로잉, 사진, 조각, 설치 등)과 정확히 일치하며 디아스포라 및 정치적 맥락의 작업과 연계될 수 있습니다."
+        "score": 8,
+        "reason": "회화, 드로잉 등 2차원 평면 작업이 주요 매체로 포함되며 대형 출력물 형태로 전시되므로 회화 중심 작업에 적합합니다."
       },
       "strategic_value": {
-        "score": 4,
-        "reason": "로사 룩셈부르크 재단 산하의 저명한 상으로 정치적, 사회비판적 예술 작업의 맥락에서 높은 레퍼런스와 가치를 지닙니다."
+        "score": 7,
+        "reason": "공공장소에서의 대중적 노출과 이탈리아(Torin) 전시 연계 가능성이 있으며, 소액의 참가비가 있으나 높은 가시성을 제공합니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "디아스포라와 정치적 맥락을 다루는 기존 작업 중 적합한 포트폴리오를 선정하여 마감일까지 이메일로 지원하세요."
+      "recommendation": "주제에 부합하는 회화 또는 드로잉 작업으로 지원을 권장합니다."
+    },
+    "ed4e4b66a9da6e0e": {
+      "content_hash": "1cb7a37bce2eed7e379f2b224d80cf32984fa38c7119eed94073a39ff66d7ce7",
+      "analysis_status": "ok",
+      "profile_hash": "d34158795f93",
+      "model": "gemini-3.5-flash-lite",
+      "analyzed_at": "2027-01-02T20:37:46Z",
+      "summary_ko": "본 공고는 판화 분야의 레지던시 및 장학 프로그램으로, 회화 중심의 시각예술 작가에게는 매체 적합성이 낮습니다. 마감일은 2027년 1월 31일입니다.",
+      "deadline": "2027-01-31",
+      "eligibility": {
+        "status": "eligible",
+        "reason": "거주지 및 연령 제한에 대한 특수 규정이 없으며, 국제 작가 지원이 가능한 일반적인 레지던시 조건에 부합합니다."
+      },
+      "artistic_relevance": {
+        "score": 3,
+        "reason": "판화(Druckgrafik) 전용 장학 및 레지던시 프로그램으로 회화가 부차적이거나 제외되어 적합성이 낮습니다."
+      },
+      "strategic_value": {
+        "score": 3,
+        "reason": "지원자의 주 매체가 회화 및 드로잉 중심이므로 판화 작업에 특화된 본 그랜트의 전략적 가치는 제한적입니다."
+      },
+      "excluded": false,
+      "exclusion_reason": "",
+      "recommendation": "판화 작업 확장이 목적이 아니라면 지원을 권장하지 않습니다."
+    },
+    "32c10190da74730e": {
+      "content_hash": "b18570ecb9362a0ef1d37b2491237dad45c0afce64bdc96db7fb82a80635dc9a",
+      "analysis_status": "error",
+      "model": "gemini-3.5-flash-lite",
+      "analyzed_at": "2027-01-02T20:37:59Z",
+      "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
     },
     "6d3af7b33eac0969": {
       "content_hash": "14692c6408c35a7f2a50fefc2754e454adf471c780d166514c28b5079ccb5285",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:13:22Z",
-      "summary_ko": "본 공고는 프랑스와 독일 간의 시각 예술 및 건축 분야 교류를 촉진하는 프로젝트를 지원하는 기금입니다. 개인 지원은 불가하며 반드시 법적 지위를 가진 양국의 문화 기관이 프로젝트를 주관해야 합니다.",
+      "analyzed_at": "2027-01-02T20:38:12Z",
+      "summary_ko": "본 공고는 프랑스와 독일 간의 문화적 교류 및 대화를 촉진하는 미술 및 건축 프로젝트를 지원하는 기금입니다. 개인 지원은 불가능하며, 반드시 법적 지위를 가진 양국의 기관이나 문화예술 단체가 프로젝트를 주도해야 합니다.",
       "deadline": "2027-01-18",
       "eligibility": {
         "status": "ineligible",
-        "reason": "개인 예술가 단독 지원이 불가능하며, 법적 지위를 가진 기관(뮤지엄, 쿤스트페라인 등)이 공동으로 프로젝트를 주관해야 하는 조건으로 인해 개인 자격으로는 직접 지원할 수 없습니다."
+        "reason": "개인 예술가 단독 지원이 불가하며 법적 지위를 갖춘 기관이나 문화예술 단체(미술관, 쿤스트페어라인 등)를 통해서만 신청할 수 있습니다."
       },
       "artistic_relevance": {
-        "score": 3,
-        "reason": "시각예술 및 설치미술 등의 매체는 본 기금의 지원 분야에 부합하나, 본 공고는 작가 개인의 작업 지원이 아닌 양국 간 교류 프로젝트를 위한 기금입니다."
+        "score": 6,
+        "reason": "시각예술 전 분야를 포괄하여 회화 중심의 프로젝트도 포함될 수 있으나, 본 기금은 순수 개인 작품 제작비가 아니라 기관 간 교류 및 전시 프로젝트를 지원합니다."
       },
       "strategic_value": {
         "score": 2,
-        "reason": "독일 거주 작가로서 프랑스 기관과의 협업 프로젝트를 기획할 경우 문화 기관과의 파트너십을 통해 참여할 수 있으나, 단독 신청이 불가하여 전략적 효용성이 낮습니다."
+        "reason": "개인 자격으로는 직접 지원할 수 없고 기관 파트너십이 필수적이므로, 현재 단계에서 전략적으로 활용하기에는 적합하지 않습니다."
       },
       "excluded": true,
-      "exclusion_reason": "지원 자격이 개인 예술가에게 열려 있지 않고 법적 지위를 가진 문화 기관(Institution)의 신청만 허용함.",
-      "recommendation": "법적 지위를 가진 문화 기관과의 협업 가능성이 없다면 지원을 보류하고 기관 주도형 프로젝트 공모를 탐색하십시오."
+      "exclusion_reason": "개인 지원 불가 및 기관 주도 필수 조건 불충족",
+      "recommendation": "법적 지위를 갖춘 기관과의 공동 프로젝트가 준비되지 않은 경우 지원을 권장하지 않습니다."
     },
     "a9216f7c9c7c5129": {
       "content_hash": "30dd92143da09a0ebd09d63b6f9aa4a90bc8b5663858a323df6ecf54973b8be7",
-      "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "analysis_status": "error",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:13:34Z",
-      "summary_ko": "본 공고는 독일 자르문에서 열리는 제44회 노이엔부르크 예술주간(Neuenburger Kunstwoche) 예술 심포지엄 참여 작가를 모집합니다. 이번 회차의 주제는 '종이 예술'로, 종이와 셀룰로오스, 판지 등을 활용한 조각, 설치, 회화 등 다양한 시각예술 작업을 포괄합니다. 선정된 작가들은 현장 작업 및 오픈 아틀리에를 진행하며, 소정의 지원금과 숙식이 제공됩니다.",
-      "deadline": "2027-03-15",
-      "eligibility": {
-        "status": "eligible",
-        "reason": "독일 전역(bundesweit)을 대상으로 하는 공고이며, 거주지 및 활동 조건에 부합합니다."
-      },
-      "artistic_relevance": {
-        "score": 4,
-        "reason": "지원 매체 중 조각 및 공간 설치 등이 포함되어 있어 종이를 활용한 입체적이고 실험적인 작업 제안이 가능하나, 주력 매체가 주로 회화 및 조각 중심이므로 세부 주제인 '종이'에 대한 해석이 중요합니다."
-      },
-      "strategic_value": {
-        "score": 3,
-        "reason": "대중과의 소통과 오픈 아틀리에 형식을 강조하는 지역 커뮤니티 기반 심포지엄으로, 독일 내 대외 활동 및 현장 전시 경력을 쌓는 데 유용합니다."
-      },
-      "excluded": false,
-      "exclusion_reason": "",
-      "recommendation": "종이 소재를 활용한 입체 작업 또는 설치 계획을 중심으로 지원서를 준비하십시오."
+      "analyzed_at": "2027-01-02T20:38:21Z",
+      "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
     },
     "cc475f1b3e425ec8": {
       "content_hash": "fff34b7c35b5b107df383141b42335d45a8bf3ed2f90f24b84b24ddd96b6961f",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:13:44Z",
-      "summary_ko": "본 공고는 게라 시 문화청이 주관하는 연방원예박람회(Bundesgartenschau) 연계 미술 산책 프로젝트 'StadtLandFluss' 공모전입니다. 자연 순환을 주제로 하며 상세한 매체나 자격 요건은 제공되지 않았습니다.",
+      "analyzed_at": "2027-01-02T20:38:28Z",
+      "summary_ko": "본 공고는 연방정원박람회(Bundesgartenschau)를 기념하여 자연 순환 속의 예술적 산책을 주제로 한 미술 전시 프로젝트입니다. 지원자는 독일 베를린과 노르드하우젠에 거주하며 거주지 요건을 충족할 가능성이 있으나, 공고문 내용이 극도로 간략하여 세부 지원 자격과 매체 제한을 정확히 확인할 수 없습니다.",
       "deadline": "2027-01-15",
       "eligibility": {
         "status": "insufficient_information",
-        "reason": "공고문(pdf_text) 내용이 없어 연령, 거주지, 매체 등 구체적인 지원 자격 요건을 확인할 수 없습니다."
+        "reason": "거주지 요건은 충족하나, 공고문 본문 및 PDF 내용이 없어 작가 자격, 세부 매체 규정, 예산 등의 필수 정보를 확인할 수 없습니다."
       },
       "artistic_relevance": {
-        "score": 3,
-        "reason": "자연 순환을 주제로 한 미술 산책 프로젝트이나, 구체적인 장르나 설치 관련 지침이 명시되어 있지 않아 연관성 판단에 한계가 있습니다."
+        "score": 6,
+        "reason": "자연과 순환을 다루는 야외 전시 및 아트파크 성격의 프로젝트로, 회화뿐만 아니라 설치 및 공간 작업의 연계 가능성이 있으나 회화 중심성에 대한 명시적 정보가 부족합니다."
       },
       "strategic_value": {
-        "score": 3,
-        "reason": "독일 내 대규모 문화 행사이므로 작가 경력에 도움이 될 수 있으나, 상세 요건 파악을 위해 공식 웹사이트를 통한 추가 확인이 필수적입니다."
+        "score": 5,
+        "reason": "지자체 주관의 대규모 문화 행사와 연계된 공공 프로젝트이나, 상세 요강이 누락되어 지원 대비 효용성을 판단하기 어렵습니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공식 웹사이트를 방문하여 상세 공모 지침과 지원 자격을 직접 확인한 후 지원 여부를 결정하세요."
+      "recommendation": "공식 웹사이트를 방문하여 상세 공모 요강과 지원 자격(매체 및 지역 제한 등)을 직접 확인한 후 지원 여부를 결정하세요."
     },
     "26c27b828055d15e": {
       "content_hash": "4629fad31180e28c89e011243382ea62922bda941a6f4cc9689477a2793f8f71",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:13:51Z",
-      "summary_ko": "본 공고는 베른트 및 기젤라 로젠하임 재단이 주최하는 제14회 유럽 미술상(Europäischer Kunstpreis)으로, 'Homo ludens'를 주제로 작품을 공모합니다. 마감일은 2027년 4월 30일입니다.",
+      "analyzed_at": "2027-01-02T20:38:41Z",
+      "summary_ko": "Bernd und Gisela Rosenheim-Stiftung에서 주관하는 제14회 유럽 미술상 'Homo ludens' 공모입니다. 회화 등 시각예술 전반을 대상으로 하며, 마감일은 2027년 4월 30일입니다.",
       "deadline": "2027-04-30",
       "eligibility": {
         "status": "insufficient_information",
-        "reason": "공고문에서 구체적인 연령, 거주지, 학력, 매체 제한에 대한 상세 정보를 확인할 수 없어 명확한 자격 판유가 불가능합니다."
+        "reason": "유럽 전역을 대상으로 하는 미술상이나 구체적인 국적, 거주지, 연령 제한의 세부 요건이 공고 텍스트에 명시되어 있지 않아 추가 확인이 필요합니다."
       },
       "artistic_relevance": {
-        "score": 4,
-        "reason": "회화, 드로잉, 키네틱 조각, 공간 설치 등의 시각예술 매체와 주제의 연계성을 검토할 수 있으나, 상세 요강이 부족하여 잠정적인 점수를 부여했습니다."
+        "score": 8,
+        "reason": "회화를 포함한 시각예술 전반을 다루는 미술상으로, 회화 중심의 작업 스타일에 적합합니다."
       },
       "strategic_value": {
-        "score": 3,
-        "reason": "유럽 내 재단이 주관하는 미술상으로 프로필의 활동 지역과 부합할 가능성이 있으나, 상세 가이드라인 확인 후 전략적 지원 여부를 결정해야 합니다."
+        "score": 7,
+        "reason": "유럽 지역의 미술상 수상은 작가의 국제적 인지도와 이력 형성에 긍정적이나, 상세 지원 요건과 수상 혜택을 확인한 후 지원을 확정해야 합니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공식 웹사이트를 방문하여 상세 공모 요강 및 자격 요건을 직접 확인하십시오."
+      "recommendation": "공식 웹사이트를 방문하여 상세 공모 요강 및 자격 요건을 확인한 뒤 지원을 준비하세요."
     },
     "8795e8da3abf38fb": {
       "content_hash": "29d836e5432cbe2affb0d02185816c14f3d3953eeacee6446236df7383dbe8cd",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:14:02Z",
-      "summary_ko": "본 공고는 독일의 말러슈타트 슈발렌베르크에서 진행되는 6개월 간의 레지던시 프로그램으로, 숙소, 공동 작업실, 월별 지원금 및 결과물 전시와 카탈로그 제작을 지원합니다. 지원 자격으로는 시각예술 분야의 대학 또는 전문대학 학위 소지, 졸업 또는 마이스터슐러 수료 후 7년 이내, 그리고 독일에 합법적 체류 자격이 요구됩니다. 최종 선정자는 해당 기간 동안 슈발렌베르크에 거주하며 창작 활동을 하고 마무리 전시를 진행해야 합니다.",
+      "analyzed_at": "2027-01-02T20:38:53Z",
+      "summary_ko": "본 공고는 독일 리페 지역에서 진행하는 시각예술가 대상 6개월 체류형 레지던시 프로그램입니다. 월 지원금, 작업실, 재료비 지원과 함께 카탈로그 제작 및 최종전 기회를 제공합니다. 지원 자격으로는 시각예술 전공 졸업 후 일정 기간 이내일 것과 독일 체류 허가가 요구됩니다.",
       "deadline": "2027-02-14",
       "eligibility": {
-        "status": "ineligible",
-        "reason": "학위 취득(2021년 Diplom/Meisterschüler) 후 공고 마감 시점(2027년)까지 7년 이상 경과하여 지원 자격 요건을 충족하지 않습니다."
+        "status": "eligible",
+        "reason": "시각예술 전공 학위 취득이 7년 이내이며 독일 체류 자격을 갖추고 있고, 회화 중심의 매체 역량이 공고의 전 장르 포용 조건에 부합합니다."
       },
       "artistic_relevance": {
-        "score": 4,
-        "reason": "회화, 드로잉, 키네틱 조각, 공간 설치 등 지원자의 매체는 레지던시의 시각예술 및 공간 활용 조건에 부합하나, 졸업 후 경과 연수 제한으로 인해 지원이 불가합니다."
+        "score": 8,
+        "reason": "회화를 중심으로 한 다원적 시각예술 작업을 포용하는 공고로, 전통적인 Malerstadt(화가의 도시) 맥락과도 잘 부합합니다."
       },
       "strategic_value": {
-        "score": 1,
-        "reason": "자격 요건 불일치로 인해 전략적 가치가 매우 낮습니다."
+        "score": 8,
+        "reason": "독일 내에서 레지던시 경력과 함께 대규모 개인전 및 도록 출판 기회를 확보할 수 있어 작가 경력에 높은 가치를 지닙니다."
       },
-      "excluded": true,
-      "exclusion_reason": "졸업 후 7년 이내라는 연한 제한을 초과하여 지원 자격이 결격됨.",
-      "recommendation": "지원 자격 조건 중 졸업 연한 제한을 확인하고 다른 레지던시 공고를 탐색하십시오."
+      "excluded": false,
+      "exclusion_reason": "",
+      "recommendation": "포트폴리오와 프로젝트 계획서를 준비하여 마감일까지 이메일로 지원하세요."
     },
     "31d9dca09722cb65": {
       "content_hash": "d0ee333cd116360ee455b39ef21235ec8d529cc7b9896a2fcb04f0e51e4d8aab",
-      "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "analysis_status": "error",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:14:13Z",
-      "summary_ko": "슈바벤 지구가 게제르트하우젠의 쿤스트_라움 바이허호프에서 진행하는 신규 레지던시 프로그램으로, 회화 및 조형 등 시각예술 작가 8명을 선정하여 2개월간 숙식과 월 1,500유로의 지원금을 제공합니다. 연령 제한이 없고 지역 외 국내외 지원이 가능하나, 전시 경력이 총 5년을 넘지 않는 신진 작가만을 대상으로 합니다.",
-      "deadline": "2027-01-31",
-      "eligibility": {
-        "status": "ineligible",
-        "reason": "공고에 따르면 지원 자격은 전시 활동 경력이 총 5년을 넘지 않는 신진 작가로 제한됩니다. 지원자는 이미 오랜 기간 활동해 온 이력이 있어 이 기준을 충족하지 못할 가능성이 높습니다."
-      },
-      "artistic_relevance": {
-        "score": 80,
-        "reason": "회화, 드로잉, 키네틱 조각, 공간 설치 등 다양한 시각예술 매체를 포괄하며 레지던시의 작업 환경과 잘 부합합니다."
-      },
-      "strategic_value": {
-        "score": 20,
-        "reason": "신진 작가(전시 경력 5년 이내)를 대상으로 하는 프로그램이므로, 경력이 쌓인 중견급 작가에게는 전략적 가치가 낮습니다."
-      },
-      "excluded": true,
-      "exclusion_reason": "전시 활동 경력 5년 이하 제한 조건으로 인해 지원 자격을 충족하지 않습니다.",
-      "recommendation": "자격 요건 중 전시 경력 제한 조항을 면밀히 검토하고 지원 여부를 결정하세요."
+      "analyzed_at": "2027-01-02T20:39:02Z",
+      "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
     },
     "71ec096f18392ac5": {
       "content_hash": "f9f31b480d8e17517f0c4b85ea2069b49ddea19e32eb2e611e3029cc3b8a8d60",
-      "analysis_status": "error",
+      "analysis_status": "ok",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:14:19Z",
-      "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+      "analyzed_at": "2027-01-02T20:39:14Z",
+      "summary_ko": "BBK Bayern에서 주관하는 Verbindungslinien 2027 공모전입니다. 바이에른주 지역 작가 또는 관련 활동을 대상으로 할 가능성이 있으나 제공된 데이터만으로는 구체적인 자격 요건을 확인할 수 없습니다.",
+      "deadline": "2027-01-17",
+      "eligibility": {
+        "status": "insufficient_information",
+        "reason": "공고 텍스트가 매우 간략하며 바이에른주 거주 또는 소속 요건 등에 대한 상세 정보가 없어 자격 충족 여부를 판단할 수 없습니다."
+      },
+      "artistic_relevance": {
+        "score": 6,
+        "reason": "시각예술 전반을 다루는 공모로 추정되나 회화 중심성에 대한 구체적 지침이 부족하여 보통 수준의 연관성을 부여합니다."
+      },
+      "strategic_value": {
+        "score": 5,
+        "reason": "독일 지역 미술협회 공모이나 상세 지원 혜택과 요건이 불분명하여 추가 정보 확인이 필요합니다."
+      },
+      "excluded": false,
+      "exclusion_reason": "",
+      "recommendation": "공식 웹사이트 링크를 방문하여 상세 공고문과 지역 거주 요건을 확인한 후 지원 여부를 결정하세요."
     },
     "d6ac8eb8bbf26ed6": {
       "content_hash": "010dfbaa544cf684c8221ea2890686823fa366c30cef388867e853e6f047717f",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:14:26Z",
-      "summary_ko": "수팔라이프(Supalife e.V.)에서 베를린 거주자를 제외한 EU 및 스위스 국적의 전문 시각예술가를 대상으로 하는 6주간의 실크스크린 레지던시 프로그램을 공고합니다. 선정된 작가에게는 숙박, 작업장, 2,800유로의 활동비 및 400유로의 재료비가 지원되며 결과물은 전시됩니다.",
+      "analyzed_at": "2027-01-02T20:39:26Z",
+      "summary_ko": "본 공고는 베를린 소재 Supalife Kiosk에서 진행하는 6주간의 판화(실크스크린) 중심 레지던시 프로그램입니다. 전문 예술가를 대상으로 숙식, 작업장, 재료비 및 지원금을 제공하며 결과물 전시가 포함됩니다.",
       "deadline": "2027-01-31",
       "eligibility": {
         "status": "ineligible",
-        "reason": "공고 조건에 따라 베를린 및 인근 지역에 거주하는 예술가는 지원이 배제되나, 지원자의 주요 거주지가 베를린으로 등록되어 있어 자격 요건을 충족하지 않습니다."
+        "reason": "공고문 명시에 따라 베 및 및 인근 지역에 거주하는 예술가는 지원이 불가능하며, 지원자는 베를린에 거주지를 두고 있어 자격 요건을 충족하지 않습니다."
       },
       "artistic_relevance": {
-        "score": 3,
-        "reason": "회화와 드로잉 등의 매체를 다루는 시각예술 작가이나, 본 레지던시는 실크스크린(Siebdruck) 매체 특화 프로그램으로 독립적인 판화 작업 역량을 요구하므로 매체 적합성이 상대적으로 제한적입니다."
+        "score": 4,
+        "reason": "회화 작업이 가능하지만 주력 매체인 회화가 아니라 실크스크린 판화 제작을 핵심으로 요구하므로 장르적 연관성이 낮습니다."
       },
       "strategic_value": {
         "score": 2,
-        "reason": "거주지 제한 규정으로 인해 지원이 불가능하므로 전략적 가치가 낮습니다."
+        "reason": "거주지 제한 규정으로 인해 지원이 원천적으로 불가능하므로 전략적 가치가 없습니다."
       },
       "excluded": true,
-      "exclusion_reason": "베를린 거주자 지원 불가 조항 위반",
-      "recommendation": "지원 자격 요건 중 거주지 제한(베를린 거주자 배제)에 해당하므로 본 공모에는 지원할 수 없습니다."
+      "exclusion_reason": "베를린 및 인근 지역 거주자 지원 불가 조항에 해당함.",
+      "recommendation": "거주지 제한 조건으로 인해 지원이 불가하므로 다른 지역의 레지던시를 탐색하세요."
     },
     "aed7bb9340c41783": {
       "content_hash": "2923370f9d4926557b6681c0f76da06aae7d532243a8bdb2166e7ff498e28566",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:14:38Z",
-      "summary_ko": "본 공고는 독일 성 블라시엔에서 개최되는 제30회 국제 조각 심포지엄 참여 작가를 모집합니다. 선정된 작가들은 야외에서 대중앞으로 목재 조각 작업을 진행하며, 완성된 작품은 공공 경매에 출품됩니다. 지원을 위해서는 자유 주제의 작품 제안서와 비타, 작품 설명 등을 제출해야 합니다.",
+      "analyzed_at": "2027-01-02T20:39:36Z",
+      "summary_ko": "본 공고는 야외에서 목재(가문비나무)를 조각하는 국제 조각 심포지엄으로, 공개 경매를 위한 현장 제작 작업을 포함합니다. 지원자의 주 매체인 회화 중심의 작업 방향과 맞지 않으며 조각 중심의 행사입니다.",
       "deadline": "2027-01-31",
       "eligibility": {
         "status": "eligible",
-        "reason": "전문적으로 활동하는 모든 예술가를 대상으로 하며, 거주지 제한 없이 지원이 가능합니다."
+        "reason": "전문 예술가를 대상으로 하며 거주지 제한이 없는 국제 공모이므로 자격 요건을 충족합니다."
       },
       "artistic_relevance": {
-        "score": 3,
-        "reason": "주요 매체 중 공간 설치 및 조각 역량이 부합하나, 본 심포지엄은 주로 목재(Fichtenholz)를 다루는 조각 작업에 특화되어 있습니다."
+        "score": 1,
+        "reason": "본 공고는 목재를 다루는 조각 심포지엄으로 회화 작업 중심의 지원자 매체와 맞지 않습니다."
       },
       "strategic_value": {
-        "score": 2,
-        "reason": "대중 앞에서 진행하는 라이브 작업 및 경매 참여 경험을 제공하지만, 회화나 드로잉 중심의 포트폴리오 비중이 높다면 전략적 중요도는 낮을 수 있습니다."
+        "score": 1,
+        "reason": "지원자의 주력 매체인 페인팅과 관련이 없으며 현장 조각 제작 및 경매 성격의 행사로 전략적 부합도가 낮습니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "목재 조각 작업이 포트폴리오의 중요한 비중을 차지한다면 구체적인 현장 작업 제안서를 준비하여 지원을 권고합니다."
+      "recommendation": "조각 중심의 심포지엄이므로 지원을 권장하지 않습니다."
     },
     "71d84f8278fa889e": {
       "content_hash": "32cfa5092d801f27e3062d9cf7d281ae8d1f4ed3d90df9f6996c6fc074c42758",
       "analysis_status": "error",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:14:44Z",
+      "analyzed_at": "2027-01-02T20:39:45Z",
       "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
     },
     "7da1a9721f2c3ebb": {
       "content_hash": "84833206b3f0f0afd8a9f1ca45904799b3f0e614f28a6146c2af9fb17ca85ff9",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:14:50Z",
-      "summary_ko": "프랑수아 마헤 프레슬리 예술문화재단에서 주관하는 작센주 조각 공모전입니다. 농촌 지역의 예술과 문화를 주제로 2027년 3월까지 작품을 접수합니다.",
+      "analyzed_at": "2027-01-02T20:39:55Z",
+      "summary_ko": "본 공고는 작센 지역의 농촌 지역 예술과 문화를 위한 조각 공모전으로, 프랑수아 마헤르 프레슬리 재단에서 주최합니다. 마감일은 2027년 3월 31일이며, 조각 중심의 공모 성격을 지니고 있습니다.",
       "deadline": "2027-03-31",
       "eligibility": {
-        "status": "insufficient_information",
-        "reason": "공고 텍스트가 매우 간략하여 작센주 거주 요건, 연령 제한, 세부 매체 제한 등의 자격 요건을 확인할 수 있는 정보가 부족합니다."
+        "status": "ineligible",
+        "reason": "본 공고는 조각(Bildhauer) 장르를 특화하여 다루는 공모전으로, 회화 중심의 지원자 매체 적합성과 맞지 않으며 작센(Sachsen) 지역 관련 요건이 충족되지 않을 수 있습니다."
       },
       "artistic_relevance": {
-        "score": 3,
-        "reason": "조각 및 공간 설치 작업을 포함하는 지원자의 매체와 부분적으로 부합하나, 구체적인 공모 지침이 없어 정확한 연관성 판단이 어렵습니다."
+        "score": 2,
+        "reason": "공고명이 'Bildhauerwettbewerb(조각가 공모전)'로 명시되어 있어 조각 중심이며, 회화 중심의 작업 위주인 지원자에게는 부합하지 않습니다."
       },
       "strategic_value": {
-        "score": 2,
-        "reason": "마감일이 많이 남아 있으며 재단 웹사이트를 통해 상세 공모 요강을 추가로 확인한 후 지원 전략을 수립해야 합니다."
+        "score": 1,
+        "reason": "장르와 지역적 초점이 지원자의 주력 활동 분야와 일치하지 않아 전략적 가치가 매우 낮습니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공식 웹사이트를 방문하여 상세 공모 요강과 자격 조건을 확인한 후 지원 여부를 결정하십시오."
+      "recommendation": "조각 장르 중심의 공모전이므로 지원을 권장하지 않습니다."
     },
     "9416ed9fca630bb2": {
       "content_hash": "6f5f20cc453396693c3294c4080e779af3863f0f19f5a2ab350f655818cf7c33",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:15:01Z",
-      "summary_ko": "오베른키르헨에서 열리는 국제 조각 심포지엄으로, 선정된 작가들이 현장에서 사암을 가공하여 조각 작품을 제작하는 프로그램입니다. 주최 측은 숙식, 재료, 여행 경비 일부 및 소정의 창작 지원금을 제공하며, 완성된 작품은 작가 소유로 하되 일정 기간 대여 형태로 전시됩니다. 지원은 우편 접수만 가능하며 포트폴리오와 이력서를 아날로그 형식으로 제출해야 합니다.",
+      "analyzed_at": "2027-01-02T20:40:06Z",
+      "summary_ko": "본 공고는 오베른키르헨에서 개최되는 국제 조각 심포지엄으로, 참가자들이 현장에서 직접 사암을 가공하여 조각 작품을 제작하는 프로그램입니다. 지역 및 국적 제한은 없으나, 주된 작업 매체가 조각 및 석공예에 특화되어 있습니다.",
       "deadline": "2027-02-15",
       "eligibility": {
         "status": "eligible",
-        "reason": "국적이나 연령 제한 없이 국내외 작가를 대상으로 하며, 조각 및 공간 설치 작업을 다루는 작가에게 열려 있는 심포지엄입니다."
+        "reason": "국제 지원자를 허용하는 열린 공고이며, 거주지 및 연령 관련 별도의 제한 조항이 없습니다."
       },
       "artistic_relevance": {
-        "score": 4,
-        "reason": "키네틱 스컬프처와 공간 설치 등 입체 작업 중심의 매체 역량이 공고의 요구 조건과 일치하나, 전통적인 사암 조각 작업 경험이나 현장 제작 방식에 대한 추가적인 아이디어가 필요합니다."
+        "score": 1,
+        "reason": "본 공고는 명백히 조각(Bildhauer-Symposium) 중심이며, 특히 현장에서 사암을 직접 가공하는 조각 작업을 요구하므로 회화 중심의 지원자 프로필과 매체 적합도가 매우 낮습니다."
       },
       "strategic_value": {
-        "score": 3,
-        "reason": "유명한 야외 조각 심포지엄을 통해 유럽 지역 내 오프라인 네트워크를 넓히고 대중적인 노출을 얻을 수 있는 기회입니다. 다만 디지털 접수가 불가하고 철저한 우편물 준비가 요구되므로 행정적 준비 과정이 필요합니다."
+        "score": 2,
+        "reason": "키네틱 조각 경험이 일부 있더라도 본 심포지엄은 전통적인 석조(Sandstein) 작업과 현장 실기 능력을 핵심으로 하므로, 회화 및 공간 설치 위주의 경력 발전에는 전략적 연계성이 낮습니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "우편 접수 규정과 물리적 포트폴리오 제작 지침을 철저히 확인하여 마감일 전 우편 발송을 준비하세요."
+      "recommendation": "조각 및 석공예 중심의 현장 작업이 요구되므로 지원을 권장하지 않습니다."
     },
     "418498e7e91d2b02": {
       "content_hash": "9c310b2819d9693a9024ecc48b26fc0a92999fd60371a37544204f716f8f476b",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:15:12Z",
-      "summary_ko": "본 공고는 예술적 연구와 사회적·미적 전환 과정을 다루는 국제 공모전입니다. 미술 전공자 및 졸업 후 5년 이내의 작가를 대상으로 하며, 상금과 온라인 및 오프라인 전시 기회를 제공합니다. 25유로의 참가비가 있으며, 단일 PDF 형식으로 지원서를 제출해야 합니다.",
+      "analyzed_at": "2027-01-02T20:40:13Z",
+      "summary_ko": "본 공고는 예술적 연구와 사회적 변혁을 주제로 하는 국제 오픈 콜로, 학생 및 졸업 후 5년 이내의 작가를 대상으로 합니다. 지원자는 다양한 창조적 표현 형식을 허용하는 공모에 참여할 수 있으며, 소정의 참가비와 함께 관련 증빙서류를 제출해야 합니다.",
       "deadline": "2027-02-01",
       "eligibility": {
         "status": "ineligible",
-        "reason": "공고에 따르면 졸업한 지 5년이 지나지 않은 졸업생만 지원할 수 있으나, 지원자의 최종 학업 수료 연도가 기준을 초과하여 자격 요건을 충족하지 않습니다."
+        "reason": "졸업 후 5년 이내인 자를 대상으로 하나, 마지막 졸업 후 6년이 경과하여 자격 요건을 충족하지 못합니다."
       },
       "artistic_relevance": {
-        "score": 85,
-        "reason": "회화, 드로잉, 키네틱 조각, 공간 설치 등 다양한 시각예술 매체와 예술적 연구를 탐구하는 작업 성향이 공모전의 주제와 부합합니다."
+        "score": 7,
+        "reason": "다양한 창조적 표현 형식을 수용하며 회화 및 시각예술 전반을 포괄하는 공모입니다."
       },
       "strategic_value": {
-        "score": 40,
-        "reason": "졸업 연도 제한으로 인해 지원 자격을 충족하지 못하므로, 전략적 지원 대상에서 제외됩니다."
+        "score": 3,
+        "reason": "졸업 연차 제한으로 인해 지원 자격을 충족하지 못하므로 전략적 가치가 낮습니다."
       },
       "excluded": true,
-      "exclusion_reason": "졸업 후 5년 이내 졸업생이라는 자격 요건을 충족하지 않음.",
-      "recommendation": "지원 자격 요건인 졸업 연도 제한에 해당하므로 본 공모전에는 지원할 수 없습니다."
+      "exclusion_reason": "졸업 후 경과 연수 초과로 인한 지원 자격 미달",
+      "recommendation": "졸업 연차 제한을 충족하는 다른 공모를 탐색할 것을 권장합니다."
     },
     "f638b6abbd45a1bb": {
       "content_hash": "d8a0648b89411f5a3f9157063c7d550cdd2cfeb7bf0a6369f9a44992d69dab00",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:15:24Z",
-      "summary_ko": "본 공고는 Künstlerhaus Meinersen과 Bösenberg-Stiftung이 주관하는 국제 예술 3개년/연차 기금 지원 및 레지던시 프로그램입니다. 'Traum(꿈)'을 주제로 하며, 회화 및 디지털/아날로그 사진 부문에서 창작 활동을 지원합니다.",
+      "analyzed_at": "2027-01-02T20:40:23Z",
+      "summary_ko": "본 공고는 괴젠베르크 재단과 마이네르젠 예술가 저택이 주관하는 2027년 예술가 레지던시 및 창작 지원금 프로그램입니다. 회화 및 사진 분야를 대상으로 하며, 체류 지원과 창작 지원금을 제공합니다. 마감일은 2027년 2월 15일입니다.",
       "deadline": "2027-02-15",
       "eligibility": {
-        "status": "ineligible",
-        "reason": "지원자는 주로 회화, 드로잉, 키네틱 조각, 공간 설치 매체를 다루며, 본 공고에서 요구하는 지원 부문(회화, 디지털 사진, 아날로그 사진) 중 회화 외의 주력 매체는 부합하지 않거나, 본 공고의 세부 stipendium 1(회화) 외에 사진 부문 조건과 일치하지 않을 수 있으며, 특히 공고문 본문에 명시된 마감일 연도(2026년 표기 오류 가능성 존재)와 세부 자격 요건의 정확한 대조가 필요하나 회화 부문 지원은 가능할 수 있음. 단, 공고문에서 'junge Künstler(젊은 예술가)'를 대상으로 하며 사진 및 회화로 한정하고 있어 공간 설치나 키네틱 조각 등 다른 매체 중심의 작업은 대상에서 제외될 소지가 있음."
+        "status": "eligible",
+        "reason": "회화(Malerei) 부문 지원이 가능하며, 독일 거주 요건을 충족하고 어학 조건(독일어 또는 영어)을 만족합니다."
       },
       "artistic_relevance": {
-        "score": 60,
-        "reason": "회화(Malerei) 부문 지원 시 보유한 회화 및 드로잉 경력과 부합하나, 핵심 매체 중 하나인 공간 설치나 키네틱 조각은 본 공고의 지정 장르(회화, 디지털/아날로그 사진)에 직접 포함되지 않아 예술적 관련성이 제한적임."
+        "score": 9,
+        "reason": "회화(Malerei)를 명시적으로 다루는 전용 트랙이 존재하며 회화 중심 작업에 매우 적합합니다."
       },
       "strategic_value": {
-        "score": 50,
-        "reason": "독일 내 레지던시 체류와 월 지원금을 제공하는 매력적인 기회이나, 지정된 매체(회화 또는 사진)로 포트폴리오를 엄선하여 제출해야 하므로 전략적 집중이 필요함."
+        "score": 8,
+        "reason": "체류 공간과 창작 지원금이 모두 제공되며 독일 내 주요 재단 지원 사업으로 경력에 큰 도움이 됩니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "회화 부문(Stipendium 1)으로 지원을 고려하되, '꿈'을 주제로 한 회화 작업 중심의 별도 포트폴리오 구성 여부를 검토 후 지원할 것."
+      "recommendation": "회화 부문 지원을 위해 프로젝트 아이디어와 포트폴리오를 준비하여 마감일 전까지 이메일로 접수하세요."
     },
     "8e0cbdb3a0072532": {
       "content_hash": "1430dc1ad52b691bac9eb94bc8da5907669d234a43771a578787644290d42c67",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:15:30Z",
-      "summary_ko": "본 공고는 Stuttgart의 Projektraum L16에서 2027년 4월부터 6월까지 진행될 전시 및 프로젝트 지원 사업입니다. 공간의 물리적 제한(최대 20명 동시 입장)을 주제로 삼아 접근성과 배제, 대중성을 탐구하는 시각예술 전시 프로젝트를 모집합니다. 선정된 작가에게는 약 150㎡의 전시장과 1,000유로의 전시 Honorar가 제공됩니다.",
+      "analyzed_at": "2027-01-02T20:40:30Z",
+      "summary_ko": "본 공고는 제한된 공간 조건과 예술계의 접근성 문제를 다루는 슈투트가르트 기반의 전시 및 프로젝트 지원 프로그램입니다. 모든 시각예술 장르를 포괄하며, 선정된 작가에게는 150제곱미터의 공간과 1,000유로의 전시 지원금이 제공됩니다.",
       "deadline": "2027-01-11",
       "eligibility": {
         "status": "eligible",
-        "reason": "모든 예술적 장르와 표현 형태의 예술가 및 집단이 지원할 수 있으며, 지원 매체(회화, 드로잉, 키네틱 조각, 공간 설치)가 공고의 허용 범위에 부합합니다."
+        "reason": "거주지나 연령에 대한 제한 없이 모든 예술가와 집단이 지원할 수 있으며, 회화 및 설치 작업을 포함한 다양한 매체가 허용되므로 지원 자격을 충족합니다."
       },
       "artistic_relevance": {
-        "score": 9,
-        "reason": "공간 설치 및 키네틱 조각을 포함한 매체적 특성이 제한된 공간의 물리적 조건과 관객 참여적 맥락을 탐구하기에 매우 적합합니다."
+        "score": 8,
+        "reason": "회화를 포함한 모든 시각예술 장르를 개방적으로 수용하며, 공간적 특성을 활용한 개념적 전시 제안이 중심이 되므로 회화 중심 작가에게 적합합니다."
       },
       "strategic_value": {
-        "score": 8,
-        "reason": "독일 내에서 전시 경력을 쌓고 공간적 제약을 활용한 개념적 실험을 선보일 수 있는 좋은 기회입니다."
+        "score": 7,
+        "reason": "독일 내 전시 경력을 쌓고 공간 제약을 활용한 개념적 실험을 선보일 수 있는 기회이나, 지원금 규모가 상대적으로 작고 제작 비용이 포함되어 있어 전략적 가치는 중간 수준입니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공간의 수용 인원 제한(20명)이라는 독특한 제약을 시각적으로 풀어낼 수 있는 구체적인 설치 및 전시 계획서를 준비하여 지원하세요."
+      "recommendation": "공간의 물리적 제약과 접근성이라는 주제를 해석한 회화 및 설치 중심의 전시안을 준비하여 기한 내에 지원할 것을 권고합니다."
     },
     "624000d44c5a1097": {
       "content_hash": "a71063ea562ae09f951de0d8d1d719c7fd0885677c2466a1fd163e838eaf6f12",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:15:37Z",
-      "summary_ko": "본 공고는 독일 우커마르크 지역의 미술관 및 레지던시에서 시각예술 작가를 대상으로 진행하는 한 달간의 거주 및 작업 지원 프로그램입니다. 선정된 작가에게는 작업 공간과 숙소가 제공되며 소정의 지원금과 함께 오픈 아튜디오 참여 및 여름철 전시 기회가 주어집니다. 마감일은 2026년 2월 1일까지이며 디지털 방식으로 지원할 수 있습니다.",
+      "analyzed_at": "2027-01-02T20:40:46Z",
+      "summary_ko": "본 공고는 브란덴부르크주 우커마크(Grimme)의 쿤스트호프에서 진행되는 한 달간의 레지던시 프로그램입니다. 시각예술 분야 전 장르의 작가를 대상으로 하며, 창작 지원금과 숙소, 전시 기회를 제공합니다. 마감일은 2026년 2월 1일입니다.",
       "deadline": "2026-02-01",
       "eligibility": {
         "status": "eligible",
-        "reason": "시각예술 전 분야의 작가를 대상으로 하며 독일 거주 조건이 충족되므로 지원 자격에 부합합니다."
+        "reason": "시각예술 전 분야(Bildende Künstler aller Sparten)를 대상으로 하며 거주지 제한에 대한 별도의 배제 조항이 없어 지원이 가능합니다."
       },
       "artistic_relevance": {
-        "score": 4,
-        "reason": "회화, 드로잉, 키네틱 조각, 공간 설치 등 다양한 시각예술 매체를 수용하며 작업과 전시를 병행할 수 있는 환경을 제공합니다."
+        "score": 7,
+        "reason": "회화를 포함한 전 장르를 포괄하는 레지던시 공고로, 회화 중심의 작업 방향성과 부합합니다."
       },
       "strategic_value": {
-        "score": 4,
-        "reason": "독일 내 지역 레지던시 경력을 쌓고 오픈 아튜디오와 여름 전시를 통해 현지 미술계 네트워크를 확장할 수 있는 좋은 기회입니다."
+        "score": 8,
+        "reason": "체류 지원금과 전시 기회가 포함되어 있으며, 독일 내에서 레퍼런스를 쌓고 네트워크를 확장하기에 좋은 기회입니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "지원 마감일에 맞춰 포트폴리오와 지원서를 디지털로 제출하세요."
+      "recommendation": "마감일 전까지 디지털 포트폴리오를 준비하여 지원하세요."
     },
     "61ed0b50f6a7f423": {
       "content_hash": "b079b703f16d23b7cdbd488cff465c537a9ae112a84a6a0b67e71058a91c989c",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:15:43Z",
-      "summary_ko": "오펜바흐군과 마인강변 뮐하임시가 주관하는 'Kunst vor Ort 2027' 공공미술 공모전입니다. 시민공원(Bürgerpark) 내 지정 구역에 영구 설치될 조각, 설치 미술 등 입체 예술 작품의 디자인과 실행을 공모합니다. 다만 본 공고는 초청 기반의 제한경쟁 방식으로 진행되어 일반 공개 지원 여부가 불명확합니다.",
+      "analyzed_at": "2027-01-02T20:40:55Z",
+      "summary_ko": "본 공고는 공공 장소에 영구적으로 설치될 예술 작품을 공모하는 경쟁 부문으로, 회화 중심의 지원자에게는 매체 적합성이 낮습니다. 또한 비공개 초대 기반의 제한적 경쟁(beschränkter Wettbewerb)으로 진행되어 일반 지원이 불가할 수 있습니다.",
       "deadline": "2027-01-29",
       "eligibility": {
-        "status": "insufficient_information",
-        "reason": "전문 예술가 자격과 교육 배경 요건은 충족하나, 공고문상 '초청에 의한 참여(Teilnahme erfolgt auf Einladung)' 및 제한경쟁으로 명시되어 있어 공개 지원이 가능한지 여부를 확인할 수 없음."
+        "status": "ineligible",
+        "reason": "공고에 따르면 본 공모는 초청 기반의 제한적 경쟁(beschränkter Wettbewerb)으로 진행되어 일반 지원 자격이 충족되지 않습니다."
       },
       "artistic_relevance": {
-        "score": 9,
-        "reason": "공간 설치, 조각 등 시각예술 매체와 공공 공간 프로젝트 성격이 매우 부합하며, 주제 해석의 자율성이 높음."
+        "score": 3,
+        "reason": "야외 공공 공간에 영구 설치되는 조각 및 공간 설치 작업(Skulptur, Installation)을 대상으로 하여 회화 중심의 작업 성향과 거리가 있습니다."
       },
       "strategic_value": {
-        "score": 8,
-        "reason": "독일 내 공공미술 레퍼런스를 구축하고 지역 사회 연계 프로젝트를 확장하는 데 높은 가치가 있음."
+        "score": 2,
+        "reason": "초청 기반 공모인 데다 회화 중심 지원자의 주력 매체와 맞지 않아 전략적 지원 가치가 낮습니다."
       },
-      "excluded": false,
-      "exclusion_reason": "",
-      "recommendation": "공개 지원 가능 여부 및 초청 절차에 대해 주관 기관에 직접 문의하여 확인 후 지원을 검토할 것."
+      "excluded": true,
+      "exclusion_reason": "초청 기반의 제한적 경쟁(beschränkter Wettbewerb) 공고임.",
+      "recommendation": "지원 자격 및 매체 성향이 부합하지 않으므로 지원을 권장하지 않습니다."
     },
     "ba0cef8d81e89601": {
       "content_hash": "d7034d1f101b17dd2088f9da542d622d78c67cf2cba813cf3650ef11d504966b",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:15:52Z",
-      "summary_ko": "베르칭 문화청에서 주관하는 '베르치날레 빛과 예술' 공모전은 빛과 예술을 주제로 한 작품 출품을 모집합니다. 마감일은 2027년 3월 15일이며, 공고 본문 및 PDF 내용이 제한적이어서 세부 지원 자격과 매체 요건을 확인하기 어렵습니다.",
+      "analyzed_at": "2027-01-02T20:41:05Z",
+      "summary_ko": "본 공고는 베르힝(Berching) 문화청에서 주관하는 '베르히날레 빛과 예술' 오픈콜입니다. 시각예술 작가들을 대상으로 하며 구체적인 장르나 거주지 제한 조건이 공고문에 명시되어 있지 않습니다.",
       "deadline": "2027-03-15",
       "eligibility": {
         "status": "insufficient_information",
-        "reason": "공고문과 PDF 텍스트에 연령, 거주지, 학력, 허용 매체 등 세부 지원 자격에 대한 정보가 누락되어 있어 적격 여부를 판단할 수 없습니다."
+        "reason": "공고문과 텍스트 내용이 극도로 제한되어 있어 지역 제한, 연령, 상세한 매체 요구사항 등을 확인할 수 없습니다."
       },
       "artistic_relevance": {
-        "score": 5,
-        "reason": "빛과 예술을 결합한 축제 성격의 공모전으로, 공간 설치나 키네틱 조형 작업 등 시각예술 분야의 접목 가능성이 있으나 상세 가이드라인이 없어 점수는 중간 수준으로 부여합니다."
+        "score": 6,
+        "reason": "일반적인 빛과 예술 관련 전시 및 프로젝트로 보이나, 회화 중심인지 설치 중심인지 상세 장르 규격이 없어 중간 점수를 부여합니다."
       },
       "strategic_value": {
-        "score": 4,
-        "reason": "독일 내 지자체 문화청 주관 행사이므로 지역 전시 경력에는 도움이 될 수 있으나, 제공된 정보가 부족하여 공식 웹사이트를 통한 추가 조사가 선행되어야 합니다."
+        "score": 5,
+        "reason": "공고의 세부 지원 조건, 예산, 지원 혜택 등에 대한 정보가 부족하여 전략적 가치를 판단하기 어렵습니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공식 웹사이트를 방문하여 상세 공모 요강과 지원 자격 요건을 직접 확인하고 지원 여부를 결정하세요."
+      "recommendation": "공식 웹사이트를 방문하여 상세 요강과 지원 자격 및 장르 조건을 직접 확인해야 합니다."
     },
     "5ff8aa94b1bd32f8": {
       "content_hash": "70a32b80605fd0331ef574b7c309f57aea6f56945bd63c662da588b17f51375c",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:16:03Z",
-      "summary_ko": "본 공고는 베데르슬로에서 개최되는 조각 심포지엄 참여 작가를 모집하는 프로그램입니다. 다양한 재료를 활용한 조각, 설치 및 오브제 작업 중심의 시각예술 작가에게 적합합니다.",
+      "analyzed_at": "2027-01-02T20:41:16Z",
+      "summary_ko": "본 공고는 조각 및 입체 매체를 중심 예술가들을 위한 심포지엄 프로그램입니다. 회화 작가로서 지원할 경우 매체 적합성이 매우 낮아 선정 가능성이 적습니다.",
       "deadline": "2027-03-01",
       "eligibility": {
         "status": "eligible",
-        "reason": "독일 거주 및 관련 매체(조각, 설치 등) 경력을 갖추고 있어 지원 자격에 부합합니다."
+        "reason": "독일 거주 요건을 충족하나, 매체 중심성이 맞지 않습니다."
       },
       "artistic_relevance": {
-        "score": 85,
-        "reason": "공고에서 요구하는 조각 및 공간 설치 중심의 매체와 작가의 주요 작업 매체가 매우 일치합니다."
+        "score": 1,
+        "reason": "조각, 석공예, 철제, 유리 등 전통적인 조각 및 입체 장르만을 대상으로 하여 회화 중심의 작업과 맞지 않습니다."
       },
       "strategic_value": {
-        "score": 80,
-        "reason": "독일 내에서 진행되는 심포지엄 참여를 통해 현지 네트워크 확장 및 야외 조각/설치 실적을 쌓기에 좋은 기회입니다."
+        "score": 1,
+        "reason": "지원자의 주력 매체인 회화와 거리가 먼 조각 심포지엄이므로 전략적 가치가 낮습니다."
       },
-      "excluded": false,
-      "exclusion_reason": "",
-      "recommendation": "마감일 전까지 포트폴리오와 재료별 작업 계획을 준비하여 지원하세요."
+      "excluded": true,
+      "exclusion_reason": "조각 중심의 심포지엄으로 회화 작가에게 부적합함",
+      "recommendation": "회화 및 드로잉 중심의 다른 공모전이나 레지던시에 집중할 것을 권장합니다."
     },
     "5c911284d29d3d7d": {
       "content_hash": "f2123f952765759852bae770470ac2a78f77e5e0429f6664387f453580842fb4",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:16:10Z",
-      "summary_ko": "본 공고는 독일 연방군 의무대 중앙연구소 신축 건물의 로비 공간을 위한 개방형 2단계 미술 장식(Kunst am Bau) 공모전입니다. 전문 미술가 및 예술가 그룹을 대상으로 하며, 현장 Foyer 공간에 설치될 독창적이고 정체성을 부여하는 예술적 솔루션을 모집합니다.",
+      "analyzed_at": "2027-01-02T20:41:23Z",
+      "summary_ko": "본 공고는 독일 연방군 소속 연구소 신축 건물의 로비 공간을 대상으로 하는 '건축 미술(Kunst am Bau)' 공개 미술 공모전입니다. 전문 미술가 및 예술가 그룹을 대상으로 하며, 1단계 아이디어 스케치 심사를 거쳐 2단계에서 상세 설계를 평가합니다.",
       "deadline": "2027-01-07",
       "eligibility": {
         "status": "eligible",
-        "reason": "전문 미술가로서 요구되는 미술대학 학위 조건과 매체 역량을 충족하며, 국적 및 거주지 요건 측면에서 공고의 참가 자격 기준에 부합합니다."
+        "reason": "전문 미술가 자격 요건(미대 졸업 등)을 충족하며, 거주지 제한 없이 전 세계 프로 작가 지원이 가능한 오픈 공모입니다."
       },
       "artistic_relevance": {
-        "score": 5,
-        "reason": "공간 설치, 조각, 회화 등 다양한 시각적 매체를 아우르는 작업 경험이 본 공모전의 Foyer 공간 및 대형 건축물 내 예술적 개입 요구사항과 매우 잘 부합합니다."
+        "score": 6,
+        "reason": "공간 설치 및 조형적 작업이 중심이 되는 대규모 건축 미술 프로젝트로, 회화적 요소를 공간에 접목하는 방향으로 접근할 수 있으나 순수 회화 중심은 아닙니다."
       },
       "strategic_value": {
-        "score": 4,
-        "reason": "독일 공공 미술 시장에서 대규모 예산이 배정된 대표적인 'Kunst am Bau' 프로젝트로, 공공 예술 경력을 확장하고 현지 네트워크를 강화하는 데 높은 전략적 가치를 지닙니다."
+        "score": 5,
+        "reason": "독일 연방 공공 미술 프로젝트로 실적과 예산 규모가 크지만, 2단계 경쟁과 까다로운 현장 설치 조건 및 독일어 소통 능력이 요구되어 진입 장벽이 다소 높습니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "1단계 공모를 위해 공간 특성을 반영한 독창적인 아이디어 스케치와 개념적 제안서를 독일어로 준비하여 기한 내에 지원할 것을 권고합니다."
+      "recommendation": "공간 설치 역량을 활용한 대형 로비 아트 프로젝트에 관심이 있다면 1단계 아이디어 스케치 지원을 고려해 보세요."
     },
     "9c108f602775c24f": {
       "content_hash": "e4f2732acd4b3d7f8fb63f166808d63ee03e41fcc172a4ec19424e43cc9247e9",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:16:22Z",
-      "summary_ko": "본 공고는 DA, Kunsthaus Kloster Gravenhorst에서 주관하는 'Projektstipendium KunstKommunikation 28' 프로젝트 레지던시 및 그랜트 프로그램입니다. 마감일은 2027년 2월 10일이며, 공간 기반 설치 및 예술 소통 작업에 초점을 맞추고 있습니다.",
+      "analyzed_at": "2027-01-02T20:41:30Z",
+      "summary_ko": "본 공고는 DA, Kunsthaus Kloster Gravenhorst에서 주관하는 프로젝트 장학금 'KunstKommunikation 28'의 지원자를 모집합니다. 2027년 2월 10일까지 마감되며, 구체적인 자격 요건과 프로젝트 세부 사항은 공식 링크를 통해 확인할 수 있습니다.",
       "deadline": "2027-02-10",
       "eligibility": {
         "status": "insufficient_information",
-        "reason": "공고 텍스트에 구체적인 자격 요건(나이, 거주지 제한, 특정 매체 제한 등)에 대한 상세 정보가 포함되어 있지 않아 정확한 판정이 불가능합니다."
+        "reason": "공고문 텍스트가 제공되지 않아 상세한 거주지 제한이나 프로젝트 성격 등의 자격 조건을 확인할 수 없습니다."
       },
       "artistic_relevance": {
-        "score": 8,
-        "reason": "공간 설치 및 키네틱 조각 등 다양한 매체를 아우르는 시각예술 작가의 작업 성향과 공공 장소에서의 소통을 다루는 레지던시 성격이 잘 부합합니다."
+        "score": 6,
+        "reason": "공고의 매체별 제한 여부가 명시되지 않았으나, 일반적인 미술관 프로젝트 지원이므로 회화 중심 작업의 적용 가능성을 열어두어 기본 점수를 부여했습니다."
       },
       "strategic_value": {
-        "score": 8,
-        "reason": "독일 내 미술관급 기관에서 주관하는 저명한 프로젝트 장학 프로그램으로, 장기적인 현지 활동 기반을 다지고 네트워크를 확장하는 데 전략적 가치가 높습니다."
+        "score": 5,
+        "reason": "공식 웹사이트를 통해 상세 요강을 직접 확인하고 프로젝트 성격이 본인의 작업 방향과 부합하는지 검토가 필요합니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공식 웹사이트를 방문하여 상세 요강 및 추가 제출 서류를 확인하고 지원을 준비하세요."
+      "recommendation": "공식 웹사이트 링크에 접속하여 상세 요강 및 자격 요건을 직접 확인 후 지원을 검토하세요."
     },
     "eff0392a5ee807e2": {
       "content_hash": "a0b8ad40ddc61defeef922a69947e89b5e799b37f6322b77092dcfd11ad70cc7",
-      "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "analysis_status": "error",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:16:28Z",
-      "summary_ko": "롤랜드 그레페 재단(Roland Gräfe Stiftung)에서 주관하는 2027년 미술상(Kunstpreis 2027) 공모입니다. 이번 주제는 'Das Vogtland – Hier! – Heute! – Jetzt! – Malerei'로, 회화 매체를 중심으로 보트글란트(Vogtland) 지역의 풍경, 도시 공간, 사람들을 다룬 작품을 공모합니다. 선정된 작가에게는 7,500유로의 상금과 전시 및 도록 출판의 기회가 주어집니다.",
-      "deadline": "2027-01-15",
-      "eligibility": {
-        "status": "ineligible",
-        "reason": "지원 자격 조건으로 보트글란트(Vogtland) 지역에 거주지 및/또는 작업 중심지가 있어야 합니다. 지원자의 주요 거주지 및 작업실은 베를린과 노르트하우젠에 있어 해당 지역 요건을 충족하지 못합니다."
-      },
-      "artistic_relevance": {
-        "score": 3,
-        "reason": "지원자는 회화 매체를 다루고 있으나, 공모전이 요구하는 특정 지역(보트글란트)의 사회·문화적 맥락과 풍경을 주제로 한 작업 방향성과 직접적으로 부합하는지 정보가 불충분합니다."
-      },
-      "strategic_value": {
-        "score": 1,
-        "reason": "엄격한 지역 거주 요건(Vogtland)을 충족하지 못하므로 전략적 지원 가치가 낮습니다."
-      },
-      "excluded": true,
-      "exclusion_reason": "지역 거주 및 작업 중심지 요건 불충족 (Vogtland 지역 한정)",
-      "recommendation": "지역 요건이 맞지 않으므로 지원하지 않는 것을 권장합니다."
+      "analyzed_at": "2027-01-02T20:41:36Z",
+      "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
     },
     "90fc619bcb15935c": {
       "content_hash": "f3e0154069065887f6887d8a208f49e4df81126ad7c0d499ab837d6dab2e093a",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:16:35Z",
-      "summary_ko": "오토 니에마이어 홀슈타인 아틀리에에서 주관하는 제14회 국제 플레네르(Pleinair) 프로그램입니다. 회화 및 조형 예술가들을 대상으로 하며, 상세한 지원 자격과 조건은 추가 확인이 필요합니다.",
+      "analyzed_at": "2027-01-02T20:41:46Z",
+      "summary_ko": "오토 니에마이어-홀슈타인 아틀리에에서 주관하는 제14회 국제 플레네르(야외 미술 작업) 프로그램입니다. 회화를 중심으로 한 시각예술 작가들을 대상으로 하며 국제 지원이 가능합니다.",
       "deadline": "2027-04-01",
       "eligibility": {
-        "status": "insufficient_information",
-        "reason": "국제 플레네르 행사의 성격상 시각예술 매체는 부합하나, 연령, 구체적인 거주지 제한, 언어 요건 등 상세한 지원 자격 정보가 공고문에 누락되어 있어 명확한 판정이 어렵습니다."
+        "status": "eligible",
+        "reason": "국제(International) 지원이 가능하며, 회화 매체 중심의 작업 환경에 부합합니다."
       },
       "artistic_relevance": {
-        "score": 4,
-        "reason": "플레네르(야외 미술) 및 회화/조각 중심의 프로그램으로, 지원자의 회화 및 드로잉 중심 매체 역량과 연계될 수 있습니다."
+        "score": 9,
+        "reason": "플레네르 작업 특성상 회화 및 드로잉 중심의 작업에 매우 적합합니다."
       },
       "strategic_value": {
-        "score": 3,
-        "reason": "독일 내에서 진행되는 국제 예술가 프로그램으로 지역 네트워크 확장에는 도움이 되나, 구체적인 지원 혜택과 조건이 불명확합니다."
+        "score": 8,
+        "reason": "국제 교류 및 레지던시 경력 축소에 유용한 프로그램입니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공식 웹사이트를 방문하여 상세 요강 및 지원서 양식을 확인한 후 지원 여부를 결정하세요."
+      "recommendation": "공고의 세부 지원 양식과 제출 서류를 확인하여 마감일 전까지 지원하세요."
     },
     "b36d73f5f0143ef5": {
       "content_hash": "751349951bded9e8fe5d30ad3d8a965f01d342f201b39d4c2079b4ec02a23c6b",
-      "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "analysis_status": "error",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:16:46Z",
-      "summary_ko": "문스터랜드 미술협회(Kunstverein Münsterland)에서 주관하는 2027년 미술상 공모로, 회화, 그래픽, 조각, 사진 부문의 작가를 대상으로 상금 1만 유로와 개인전 개최 기회를 제공한다. 지원 자격은 독일 미술대학 또는 동등한 해외 대학 졸업 후 5년 이상 경과한 작가이며, 마감일은 2027년 3월 1일이다.",
-      "deadline": "2027-03-01",
-      "eligibility": {
-        "status": "eligible",
-        "reason": "독일 미술대학 졸업 학위와 5년 이상의 경력 요건을 충족하며, 허용되는 매체 및 거주 지역 조건에 부합한다."
-      },
-      "artistic_relevance": {
-        "score": 5,
-        "reason": "회화, 드로잉, 공간 설치 등 지원자의 주요 작업 매체가 공모전의 시각예술 분야 기준과 정확히 일치한다."
-      },
-      "strategic_value": {
-        "score": 4,
-        "reason": "상금 1만 유로와 함께 독일 내 미술관급 기관에서의 수상자 전시가 포함되어 있어 경력 개발과 현지 인지도 제고에 매우 유익하다."
-      },
-      "excluded": false,
-      "exclusion_reason": "",
-      "recommendation": "요구되는 포맷과 이미지 규격에 맞춰 지원 서류와 최근 작업 이미지를 준비하여 이메일로 제때 접수할 것을 권고한다."
+      "analyzed_at": "2027-01-02T20:41:52Z",
+      "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
     },
     "f5ca291b0fe25e9f": {
       "content_hash": "78b825b89f478356a7f331ac270788313d3f33dcd9219cb382ec36a700144176",
-      "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "analysis_status": "error",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:16:57Z",
-      "summary_ko": "본 공고는 안토니아·헤르만 게츠 재단이 주관하는 미술상 및 전시로, 회화, 그래픽, 조소 분야의 젊은 작가를 대상으로 합니다. 선정된 1인의 작품에 5,000유로의 상금과 마르크토베르도르프 예술의집 전시 기회가 주어집니다.",
-      "deadline": "2027-05-04",
-      "eligibility": {
-        "status": "ineligible",
-        "reason": "공고의 지원 자격은 만 34세 이하이거나 최근 3년 이내 교육을 수료한 자 중 슈바벤 또는 오베르바이에른 지역에 출생 또는 거주하는 자로 한정되나, 프로필상의 연령 및 거주 요건이 이에 부합하지 않습니다."
-      },
-      "artistic_relevance": {
-        "score": 7,
-        "reason": "회화 및 조소(플라스틱) 매체를 다루어 공고에서 요구하는 장르적 기준에는 부합하나, 연령 및 지역 제한 조건으로 인해 실제 지원이 불가합니다."
-      },
-      "strategic_value": {
-        "score": 2,
-        "reason": "지역 거주 및 연령 요건을 충족하지 못하므로 전략적 지원 가치가 낮습니다."
-      },
-      "excluded": true,
-      "exclusion_reason": "나이 상한선(만 34세 이하) 및 특정 지역 거주·출생 요건을 충족하지 못함.",
-      "recommendation": "지원 자격 요건(나이 및 지역 제한)을 충족하지 않으므로 본 공고에 대한 지원을 권장하지 않습니다."
+      "analyzed_at": "2027-01-02T20:41:58Z",
+      "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
     },
     "70660541f0fb6b91": {
       "content_hash": "e27dcead56fa043988a58efde55935b197c2d3a92bf1dc329bf31b4477da48df",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:17:04Z",
-      "summary_ko": "본 공고는 예술적 석판화 및 평판화 분야의 우수 성과를 기리기 위한 국제 세네펠더 상(Internationaler Senefelder-Preis) 공모전입니다. 수상자에게는 상금과 함께 오펜바흐 암 마인 등에서의 전시 기회가 주어집니다. 지원자는 2023년 이후 제작된 오리지널 판화 작품을 디지털 이미지 형태로 1차 접수해야 합니다.",
+      "analyzed_at": "2027-01-02T20:42:07Z",
+      "summary_ko": "본 공고는 석판화 및 평판화 분야의 예술적 성취를 기리는 국제적 상인 제네펠더 프라이스 공모입니다. 오리지널 판화 작품을 대상으로 하며, 수상자에게는 상금과 함께 오펜바흐 am Main 등에서의 전시 기회가 제공됩니다. 마감일은 2027년 3월 12일입니다.",
       "deadline": "2027-03-12",
       "eligibility": {
-        "status": "ineligible",
-        "reason": "공고에서 요구하는 주요 매체는 석판화, 평판화 및 실험적 평판화(리소그래피 등)이나, 지원자의 주력 매체는 회화, 드로잉, 키네틱 조각 및 공간 설치로 판화 중심의 본 공모 요건과 일치하지 않습니다."
+        "status": "eligible",
+        "reason": "국제적인 공모전으로 거주지 및 나이 제한이 없으며, 지원자의 매체 중 드로잉 및 회화적 요소가 포함되어 있으나 본 공고는 석판화 및 평판화에 특화되어 있습니다. 다만 지원 자격 자체는 거주지나 국적 제한 없이 열려 있습니다."
       },
       "artistic_relevance": {
-        "score": 2,
-        "reason": "본 상은 전통 및 실험적 판화(리소그래피) 작품을 대상으로 하나, 지원자의 매체는 설치와 조각 중심이므로 예술적 연관성이 낮습니다."
+        "score": 3,
+        "reason": "지원자의 주력 매체는 회화 및 설치이나, 본 공고는 오직 석판화 및 평판화(Lithographie, Flachdruck) 작업만을 대상으로 하므로 매체 적합성이 낮습니다."
       },
       "strategic_value": {
-        "score": 1,
-        "reason": "판화 전문 공모전으로, 주력 매체가 다른 시각예술 작가에게는 전략적 중요도가 매우 낮습니다."
+        "score": 4,
+        "reason": "국제적인 인지도가 있는 판화 전문 공모전이나, 판화가 주력 작업이 아닌 경우 당선 가능성이 낮고 입상작이 컬렉션에 귀속되는 조건이 있어 전략적 중요도가 제한적입니다."
       },
-      "excluded": true,
-      "exclusion_reason": "주요 매체가 공모전에서 요구하는 판화(Lithographie/Flachdruck) 분야에 부합하지 않음.",
-      "recommendation": "판화 전문 작업이 주를 이루지 않으므로 본 공모전보다는 설치 및 조각을 지원하는 다른 그랜트나 레지던시에 집중할 것을 권장합니다."
+      "excluded": false,
+      "exclusion_reason": "",
+      "recommendation": "석판화나 평판화 중심의 별도 작업이 없다면 지원을 권장하지 않습니다."
     },
     "f1167fecebf78495": {
       "content_hash": "29a2fd240e97da6e604e1fff69e07fe8fa7fc2d558b74e96ca21c6c6fb3f2877",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:17:10Z",
-      "summary_ko": "본 공고는 메클렌부르크 지역의 아틀리에 지원 사업으로, 슐로스 플뤼쇼(Schloss Plüschow)에서 주관합니다. 마감일은 명시되어 있지 않으며 추가적인 상세 지원 요건은 원본 링크를 통해 확인해야 합니다.",
+      "analyzed_at": "2027-01-02T20:42:14Z",
+      "summary_ko": "본 공고는 메클렌부르크 지역의 아티스트 스튜디오 입주 작가를 모집하는 프로그램입니다. 마감일과 상세 지원 요건에 대한 정보가 누락되어 있어 추가 확인이 필요합니다.",
       "deadline": "-",
       "eligibility": {
         "status": "insufficient_information",
-        "reason": "공고 텍스트와 본문에 구체적인 거주지, 나이, 매체 등 자격 요건에 대한 정보가 누락되어 있어 충족 여부를 판단할 수 없습니다."
+        "reason": "공고 본문에 상세한 거주 요건, 대상 매체, 지원 자격에 대한 정보가 전혀 제공되지 않아 적격 여부를 판단하기 어렵습니다."
       },
       "artistic_relevance": {
-        "score": 3,
-        "reason": "시각예술 전반의 아틀리에 지원 프로그램으로 예상되나, 상세한 스튜디오 목적이나 프로그램 방향성이 제공되지 않아 예술적 관련성을 높게 평가하기 어렵습니다."
+        "score": 6,
+        "reason": "시각예술 전반을 아우르는 스튜디오 지원 프로그램으로 추정되나, 회화 중심성에 대한 구체적인 명시가 없어 중간 수준의 점수를 부여합니다."
       },
       "strategic_value": {
-        "score": 2,
-        "reason": "마감일과 상세 요건이 불분명하고 정보가 부족하므로, 추가 조사가 선행되지 않으면 전략적 가치가 낮습니다."
+        "score": 4,
+        "reason": "정보가 매우 부족하고 공고일이 오래되어 현재 유효한 프로그램인지 불확실하므로 전략적 가치가 낮습니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공식 웹사이트 링크를 방문하여 최신 모집 요강 및 세부 자격 조건을 직접 확인하십시오."
+      "recommendation": "공식 웹사이트를 방문하여 현재 유효한 공고인지 확인하고 상세 요건을 검토하십시오."
     },
     "4919a40d379fadcf": {
       "content_hash": "95cc0b282bf76a1a2d1eb5e98c61bbea25af1196f1aaba8d20cd68e2f4787bcc",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:17:23Z",
-      "summary_ko": "본 공고는 국제적으로 이동하는 시각예술가들을 위한 온라인 정보 포탈 서비스인 'Touring artists'의 안내 공고입니다. 예술가 지원금이나 레지던시 프로그램이 아닌 정보 제공 플랫폼으로, 직접적인 공모전이나 지원금에 해당하지 않습니다.",
+      "analyzed_at": "2027-01-02T20:42:23Z",
+      "summary_ko": "본 공고는 국제적으로 이동하는 예술가들을 위한 온라인 정보 포털(Touring artists)을 안내하는 플랫폼 페이지입니다. 작가 지원 공모전이나 레지던시가 아닌 정보 제공용 사이트이므로 직접적인 지원 대상이 아닙니다.",
       "deadline": "-",
       "eligibility": {
-        "status": "insufficient_information",
-        "reason": "해당 공고는 직접적인 지원 사업이나 공모전이 아닌 정보 포탈 안내이므로, 지원 자격을 심사할 수 있는 조건이 명시되어 있지 않습니다."
+        "status": "ineligible",
+        "reason": "예술가 지원 공모전이나 레지던시 프로그램이 아니라 단순 정보 제공용 온라인 포털 사이트입니다."
       },
       "artistic_relevance": {
         "score": 0,
-        "reason": "예술 작품 제작이나 전시 지원이 아닌 단순 정보 플랫폼 안내이므로 예술적 연관성을 평가할 수 없습니다."
+        "reason": "작가 지원 프로그램이나 공모전이 아니므로 예술적합성을 평가할 수 없습니다."
       },
       "strategic_value": {
-        "score": 2,
-        "reason": "독일 내에서 활동하는 예술가들을 위한 행정, 비자, 자금 지원 등의 유용한 정보를 얻을 수 있는 포탈이나, 직접적인 지원 사업이 아니므로 전략적 가치는 낮습니다."
+        "score": 0,
+        "reason": "국제 이동 및 독일 활동 관련 행정·비자 정보를 얻는 데 참고할 수 있으나 직접적인 지원 혜택은 없습니다."
       },
       "excluded": true,
-      "exclusion_reason": "예술가 대상 직접 지원 공모전이나 레지던시가 아닌 단순 정보 제공 웹사이트 안내임.",
-      "recommendation": "직접적인 지원 혜택이 없으므로 지원을 생략하고 향후 행정 정보 참고용으로만 활용하십시오."
+      "exclusion_reason": "지원 가능한 공모전이나 레지던시가 아닌 단순 정보 제공 사이트임.",
+      "recommendation": "독일 내 활동 관련 행정 정보가 필요할 때 참고용으로만 방문하세요."
     },
     "c4c3575e5a0192e7": {
       "content_hash": "91e8ee1aaa399d0abe94a1b5c8ac9bbeca98a4e3a24f7d33ba68f3690964962e",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:17:36Z",
-      "summary_ko": "독일 대외관계연구소(ifa)에서 주관하는 미술 전시 지원 사업으로, 반기별로 마감일이 도래합니다. 해외에서의 독일 예술가 전시 또는 독일에 거주하는 외국인 예술가의 국제 전시 프로젝트를 지원합니다.",
+      "analyzed_at": "2027-01-02T20:42:33Z",
+      "summary_ko": "본 공고는 독일 대외관계연구소(ifa)에서 주관하는 해외 전시 지원 프로그램입니다. 회화 중심의 시각예술 작가에게 적합한 해외 전시 및 프로젝트 경비를 지원합니다.",
       "deadline": "-",
       "eligibility": {
         "status": "insufficient_information",
-        "reason": "공고 내용에 구체적인 자격 요건(국적, 거주지, 프로젝트 장소 등)의 상세 조건이 명시되어 있지 않아 명확한 판단을 내리기 어렵습니다."
+        "reason": "지원자 프로필의 거주지 및 매체 조건은 부합하나, 공고 본문에 구체적인 대상 자격 요건이나 상세 규정이 기재되어 있지 않아 정확한 확인이 불가능합니다."
       },
       "artistic_relevance": {
         "score": 8,
-        "reason": "회화, 드로잉, 키네틱 조각, 공간 설치 등 다양한 시각예술 매체를 아우르는 현대미술 전시 프로젝트에 적합한 기금입니다."
+        "reason": "회화 중심의 시각예술 작가가 해외에서 진행하는 전시 및 프로젝트에 적합한 지원 프로그램입니다."
       },
       "strategic_value": {
         "score": 7,
-        "reason": "독일에 기반을 둔 작가가 국제적인 전시를 추진할 때 재정적 지원과 기관 네트워크를 확보하는 데 전략적으로 유용합니다."
+        "reason": "독일 ifa의 전시 지원은 국제적 인지도와 네트워크를 확장하는 데 전략적으로 매우 유용한 기회입니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공식 웹사이트를 방문하여 상세 가이드라인과 구체적인 지원 자격 요건을 확인한 후 신청을 준비하세요."
+      "recommendation": "공식 웹사이트 링크를 방문하여 상세 지원 지침과 마감일, 필수 제출 서류를 확인한 후 지원을 준비하세요."
     },
     "04cded79fbbda605": {
       "content_hash": "d5d8c97b87f1cd4eec78cc5227e07caeb3cb139ca54a9e3f140c7a9cee324833",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:17:42Z",
-      "summary_ko": "본 공고는 바덴뷔르템베르크주 예술가들을 위한 예술 사무소(Kunstbüro)의 지원 프로그램 정보 페이지입니다. 구체적인 공모 요강이나 마감일이 명시되어 있지 않아 추가 확인이 필요합니다.",
+      "analyzed_at": "2027-01-02T20:42:40Z",
+      "summary_ko": "본 공고는 바덴뷔르템베르크주 예술가들을 지원하는 쿤스트뷔로의 정보 제공 페이지로 추정되며, 특정 공모 요강이나 지원서 접수 링크가 명시되어 있지 않습니다. 마감일과 구체적인 지원 자격이 확인되지 않아 현재로서는 지원 적합성을 판단하기에 정보가 부족합니다.",
       "deadline": "-",
       "eligibility": {
         "status": "insufficient_information",
-        "reason": "공고 내용에 구체적인 지원 자격 요건이나 거주지 제한 조건이 포함되어 있지 않습니다."
+        "reason": "공고 내용에 구체적인 지원 조건이나 요강이 기재되어 있지 않아 자격 충족 여부를 확인할 수 없습니다."
       },
       "artistic_relevance": {
         "score": 0,
-        "reason": "제공된 텍스트에 예술적 성격이나 매체 관련 정보가 없어 관련성을 평가할 수 없습니다."
+        "reason": "시각예술 전반을 아우르는 정보 페이지일 수 있으나, 구체적인 프로그램 내용이 없어 회화 매체와의 연관성을 평가할 수 없습니다."
       },
       "strategic_value": {
         "score": 0,
-        "reason": "구체적인 지원 사업 내용과 혜택을 파악할 수 없어 전략적 가치를 산정하기 어렵습니다."
+        "reason": "활성화된 공모나 그랜트 모집 공고가 아니므로 전략적 가치를 산정할 수 없습니다."
       },
       "excluded": false,
       "exclusion_reason": "",
-      "recommendation": "공식 웹사이트 링크를 방문하여 상세한 공모 요강 및 지원 자격을 직접 확인하십시오."
+      "recommendation": "원문 링크를 방문하여 최신 개별 지원 사업 공고가 올라와 있는지 주기적으로 확인해야 합니다."
     },
     "83a0c2b5eff5d252": {
       "content_hash": "d63a91460ce6a209bda77cea293e901b17d362e6b7c6ca1d23815e62b46f25b1",
       "analysis_status": "ok",
-      "profile_hash": "5b3737eeea8b",
+      "profile_hash": "d34158795f93",
       "model": "gemini-3.5-flash-lite",
-      "analyzed_at": "2027-01-02T20:17:54Z",
-      "summary_ko": "본 공고는 독일 전반의 문화예술상 정보를 제공하는 플랫폼 아카이브로, 특정 예술가 지원 공모전이나 레지던시 프로그램이 아닙니다. 따라서 직접적인 지원이나 적합성 평가를 진행할 수 있는 개별 사업 요강이 존재하지 않습니다.",
+      "analyzed_at": "2027-01-02T20:42:51Z",
+      "summary_ko": "본 공고는 독일의 문화 예술상 및 지원 프로그램 정보를 종합적으로 아카이빙하고 제공하는 플랫폼의 일반 안내 페이지입니다. 개별 공모전의 구체적인 지원 요강이나 마감일이 명시되어 있지 않아 직접적인 지원 대상 여부를 판단할 수 없습니다.",
       "deadline": "-",
       "eligibility": {
         "status": "insufficient_information",
-        "reason": "공고가 개별 지원 사업이 아닌 문화예술상 정보 플랫폼 링크에 해당하여 구체적인 지원 자격 요건을 확인할 수 없습니다."
+        "reason": "개별 공모전의 구체적인 요강이 없는 일반 정보 페이지이므로 자격 요건을 확인할 수 없습니다."
       },
       "artistic_relevance": {
         "score": 0,
-        "reason": "특정 예술 장르나 프로젝트를 대상으로 하는 공모가 아닌 단순 정보 아카이브 사이트이므로 예술적 연관성을 평가할 수 없습니다."
+        "reason": "특정 시각예술 공모전이 아닌 문화 예술 정보 아카이브 사이트이므로 예술적 연관성을 평가할 수 없습니다."
       },
       "strategic_value": {
         "score": 0,
-        "reason": "개별 그랜트나 레지던시 공고가 아니므로 전략적 활용 가치가 없습니다."
+        "reason": "개별 지원 프로그램이 아닌 전체 정보 포털 링크이므로 전략적 가치가 없습니다."
       },
-      "excluded": true,
-      "exclusion_reason": "지원 가능한 단일 공모전이나 레지던시가 아니라 일반 문화예술상 정보 포털 웹사이트임.",
-      "recommendation": "해당 플랫폼 내에서 본인의 매체와 조건에 맞는 개별 공모 정보를 탐색할 것을 권장합니다."
+      "excluded": false,
+      "exclusion_reason": "",
+      "recommendation": "해당 플랫폼 내에서 구체적인 개별 지원 사업 및 공모전 페이지를 탐색하십시오."
+    },
+    "2bbed414405b1d68": {
+      "content_hash": "557ab1ba4683def672b28a90d16be3b303e9b28368c6658e671e302cdb283aa8",
+      "analysis_status": "ok",
+      "profile_hash": "d34158795f93",
+      "model": "gemini-3.5-flash-lite",
+      "analyzed_at": "2027-01-02T20:42:58Z",
+      "summary_ko": "본 공고는 베를린 및 브란덴부르크주를 중심으로 활동하는 전문 예술가를 대상으로 하는 회화 및 드로잉/판화 중심의 미술상입니다. 총상금은 규모별로 차등 지급되며 우편 접수만 허용됩니다.",
+      "deadline": "2027-04-16",
+      "eligibility": {
+        "status": "eligible",
+        "reason": "지원자는 베를린에 거주 기반을 두고 있으며, 회화 및 드로잉 매체를 주력으로 하는 전문 예술가로서 지역 및 장르 요건을 충족합니다."
+      },
+      "artistic_relevance": {
+        "score": 10,
+        "reason": "공고 대상 매체가 회화(Malerei) 및 드로잉/판화(Zeichnung/Druckgrafik)의 2차원 평면 작업으로 한정되어 있어, 회화 중심 작가인 지원자의 매체 적합성이 매우 높습니다."
+      },
+      "strategic_value": {
+        "score": 9,
+        "reason": "베를린 지역 기반 작가들을 위한 주요 미술상으로 상금 규모가 크고 이력 구축에 전략적으로 매우 유용합니다."
+      },
+      "excluded": false,
+      "exclusion_reason": "",
+      "recommendation": "포트폴리오와 신청서를 준비하여 우편 마감일에 맞춰 적시에 지원할 것"
     }
   }
 }
