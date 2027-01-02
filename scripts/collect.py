@@ -192,23 +192,47 @@ def extract_cards_generic(
     return results
 
 
+def parse_bbk_table(html, base_url):
+    out = []
+    for table in BeautifulSoup(html, "html.parser").find_all("table"):
+        head = []
+        for tr in table.find_all("tr"):
+            cells = tr.find_all(["th", "td"])
+            texts = [clean_text(c.get_text(" ", strip=True)) for c in cells]
+            if "Titel" in texts:
+                head = texts
+                continue
+            if not head or len(cells) != len(head):
+                continue
+            col = dict(zip(head, cells))
+            txt = dict(zip(head, texts))
+            m = re.fullmatch(r"(\d{2})\.(\d{2})\.(\d{4})", txt.get("endet am", ""))
+            deadline = f"{m[3]}-{m[2]}-{m[1]}" if m else "-"
+            def href(name):
+                a = col[name].find("a", href=True) if name in col else None
+                return urljoin(base_url, a["href"]) if a else ""
+            url, info = href("Links"), href("Infos")
+            title, org = txt.get("Titel", ""), txt.get("Organisation", "")
+            if not title:
+                continue
+            links = [{"label": l, "url": u} for l, u in (("공식 페이지", url), ("공고 PDF", info)) if u]
+            out.append({
+                "id": make_opportunity_id("BBK_BUND", "", f"{title} {org}"),
+                "source": "BBK_BUND", "organization": org, "institution": org,
+                "title": title, "source_url": url or base_url, "publication_date": "",
+                "deadline": deadline, "announcement_text": " | ".join(texts),
+                "summary_ko": f"{org} · {title}", "links": links,
+                "pdf_url": info if is_pdf_url(info) else (url if is_pdf_url(url) else ""),
+            })
+    return out
+
+
 def collect_bbk_bund(session: requests.Session, pages: int, sleep_sec: float) -> list[dict[str, Any]]:
-    base_url = SOURCES["BBK_BUND"]
-    collected: list[dict[str, Any]] = []
-    for p in range(max(1, pages)):
-        url = base_url if p == 0 else with_query_page(base_url, p)
-        html, final_url = fetch_html(session, url)
-        rows = extract_cards_generic(
-            html=html,
-            base_url=final_url,
-            source_code="BBK_BUND",
-            organization="BBK Bundesverband",
-            path_hints=("ausschreibung", "stipend", "residenz", "open-call", "pdf"),
-        )
-        collected.extend(rows)
-        if p + 1 < pages:
-            time.sleep(sleep_sec)
-    return collected
+    html, final_url = fetch_html(session, SOURCES["BBK_BUND"])
+    rows = parse_bbk_table(html, final_url)
+    if not rows:
+        raise RuntimeError("BBK 표 파싱 0건")
+    return rows
 
 
 def collect_bbk_berlin(session: requests.Session, sleep_sec: float) -> list[dict[str, Any]]:
@@ -298,9 +322,6 @@ def main() -> None:
 
     collectors = [
         ("BBK_BUND", lambda: collect_bbk_bund(session, bbk_pages, sleep_sec)),
-        ("BBK_BERLIN", lambda: collect_bbk_berlin(session, sleep_sec)),
-        ("KUNSTFONDS", lambda: collect_kunstfonds(session)),
-        ("KUNSTBUERO_BW", lambda: collect_kunstbuero_bw(session)),
     ]
 
     for code, fn in collectors:
@@ -312,6 +333,9 @@ def main() -> None:
             msg = f"{type(exc).__name__}: {exc}"
             errors[code] = msg
             print(f"[{code}] ERROR -> {msg}")
+
+    if not raw_items:
+        raise SystemExit(f"수집 0건: {errors}")
 
     enrich_pdfs(raw_items, config)
 
