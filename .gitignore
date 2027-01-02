@@ -13,4 +13,3 @@ venv/
 # OS & temp
 .DS_Store
 *.tmp
-data/analysis.json
