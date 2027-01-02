@@ -196,6 +196,12 @@ def build_filtered_payload(
         art = rec.get("artistic_relevance") if same_hash and isinstance(rec.get("artistic_relevance"), dict) else {}
         strat = rec.get("strategic_value") if same_hash and isinstance(rec.get("strategic_value"), dict) else {}
 
+        # Gemini가 가끔 100점 만점으로 답해 10점 만점으로 맞춤
+        art, strat = dict(art), dict(strat)
+        for d in (art, strat):
+            if d.get("score") is not None and float(d["score"]) > 10:
+                d["score"] = round(float(d["score"]) / 10)
+
         base_score = int(prefilter.get("pre_score", raw.get("match_score", 5)))
         art_score = int(art["score"]) if same_hash and art.get("score") is not None else base_score
         strat_score = int(strat["score"]) if same_hash and strat.get("score") is not None else None
@@ -217,6 +223,10 @@ def build_filtered_payload(
         elif same_hash and elig_status == "eligible" and art_score >= 6:
             verdict = "match"
         else:
+            verdict = "review"
+
+        # 조각 공모는 추천 대신 검토로
+        if verdict == "match" and re.search(r"bildhauer|skulptur|sculpt", (raw.get("title") or "").lower()):
             verdict = "review"
 
         reasons = list(prefilter.get("reasons") or raw.get("match_reasons") or [])
