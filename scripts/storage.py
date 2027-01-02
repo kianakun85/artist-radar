@@ -225,9 +225,17 @@ def build_filtered_payload(
         else:
             verdict = "review"
 
-        # 조각 공모는 추천 대신 검토로
-        if verdict == "match" and re.search(r"bildhauer|skulptur|sculpt", (raw.get("title") or "").lower()):
-            verdict = "review"
+        # 조각 공모: 회화 언급이 없으면 설치 포함은 검토, 아니면 제외
+        title = (raw.get("title") or "").lower()
+        blob = f"{title} {raw.get('announcement_text') or ''} {raw.get('pdf_text') or ''}".lower()
+        sculpture_out = False
+        if re.search(r"bildhauer|skulptur|sculpt", title) and not re.search(r"malerei|painting", blob):
+            if "installation" in blob:
+                verdict = "review" if verdict == "match" else verdict
+                art_score = min(art_score, 4)
+            else:
+                verdict, excluded, sculpture_out = "excluded", True, True
+                art_score = min(art_score, 2)
 
         reasons = list(prefilter.get("reasons") or raw.get("match_reasons") or [])
         if same_hash and rec.get("recommendation"):
@@ -239,6 +247,9 @@ def build_filtered_payload(
             exclusion_reason = "마감 지남"
         elif ineligible and not exclusion_reason:
             exclusion_reason = "지원 자격 미충족"
+
+        if sculpture_out and not exclusion_reason:
+            exclusion_reason = "조각 중심 공모"
 
         out_items.append(
             {
