@@ -1,6 +1,7 @@
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -34,6 +35,21 @@ def load_profile() -> dict[str, Any]:
     return json.loads(raw) if raw else load_json(ROOT / "profile.json", {})
 
 
+PROMPT_VERSION = "2"  # 기준을 바꾸면 숫자를 올려 전체 재분석
+
+
+def profile_facts(profile: dict[str, Any]) -> str:
+    year = int(utc_now_iso()[:4])
+    parts = [f"오늘 날짜: {utc_now_iso()[:10]}"]
+    if profile.get("birth_year"):
+        age = year - int(profile["birth_year"])
+        parts.append(f"{year}년 만 나이: {age - 1}~{age}세")
+    years = [int(y) for e in profile.get("education") or [] for y in re.findall(r"(?:19|20)\d{2}", e)]
+    if years:
+        parts.append(f"마지막 졸업 {max(years)}년, {year}년 기준 졸업 후 {year - max(years)}년")
+    return ", ".join(parts)
+
+
 def build_prompt(item: dict[str, Any], profile: dict[str, Any]) -> str:
     payload = {
         "id": item.get("id", ""),
@@ -60,6 +76,13 @@ def build_prompt(item: dict[str, Any], profile: dict[str, Any]) -> str:
         '  "recommendation": "한 줄 행동 권고"\n'
         "}\n\n"
         "모든 score는 0~10 사이의 정수입니다.\n"
+        "지원자는 회화(페인팅) 작가이며 설치는 부차적입니다. artistic_relevance 기준: "
+        "회화 중심 8~10, 회화를 포함한 전 장르 6~8, 설치 중심(회화 불가) 3~4, "
+        "조각 중심 0~2, 회화 제외 0.\n"
+        "지역: Berlin, Thüringen, Nordhausen 거주자 대상이거나 international 또는 거주 제한 없음이면 지역 조건 충족. "
+        "다른 주·도시 거주자만 대상이면 ineligible. 체류 기간에만 거주하면 되는 레지던시는 거주 제한이 아닙니다.\n"
+        "나이·졸업 연차는 아래 계산값을 그대로 쓰세요. 'N년 이내'는 경과 연수가 N 이하이면 충족입니다.\n"
+        f"{profile_facts(profile)}\n"
         "eligibility는 지원자 프로필의 나이·거주지·학력·매체를 공고 조건과 대조해 판단하고, "
         "확인할 수 없으면 insufficient_information.\n"
         "결과는 공개되므로 summary_ko, reason, recommendation 등 모든 문장에 지원자 개인정보를 쓰지 마세요.\n"
@@ -131,7 +154,7 @@ def analyze_items(
     profile = load_profile()
     if not profile:
         raise RuntimeError("프로필 없음: PROFILE_JSON 확인")
-    phash = hashlib.sha256(json.dumps(profile, sort_keys=True).encode()).hexdigest()[:12]
+    phash = hashlib.sha256((PROMPT_VERSION + json.dumps(profile, sort_keys=True)).encode()).hexdigest()[:12]
 
     analyzed = 0
     skipped = 0
