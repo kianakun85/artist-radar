@@ -11,6 +11,9 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: artist-radar-scan
+
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -28,7 +31,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Collect opportunities from 4 sources
+      - name: Collect opportunities from BBK
         env:
           PYTHONUNBUFFERED: "1"
         run: |
@@ -37,15 +40,21 @@ jobs:
       - name: Analyze new/changed opportunities with Gemini
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PROFILE_JSON: ${{ secrets.PROFILE_JSON }}
+          ANALYZE_LIMIT: "60"
           PYTHONUNBUFFERED: "1"
         run: |
           python scripts/analyze_gemini.py
 
       - name: Commit updated collected/analysis/filtered data
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/collected.json data/filtered.json || true
+          for f in data/collected.json data/filtered.json data/analysis.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           git diff --staged --quiet && echo "No data changes to commit." && exit 0
           git commit -m "chore: weekly artist radar scan"
+          git pull --rebase --autostash
           git push
