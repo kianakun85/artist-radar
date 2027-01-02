@@ -120,7 +120,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     <label>GitHub Owner</label>
     <input id="cfgOwner" type="text" value="kianakun85">
     <label>Repository</label>
-    <input id="cfgRepo" type="text" value="AR">
+    <input id="cfgRepo" type="text" value="artist-radar">
     <label>Branch</label>
     <input id="cfgBranch" type="text" value="main">
     <label>JSON 경로</label>
@@ -134,7 +134,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
 
 <script>
 (function () {
-  var CFG_KEY = "ar_cfg_v6";
+  var CFG_KEY = "ar_cfg_v7";
   var SAVED_KEY = "ar_saved_ids";
   var HIDDEN_KEY = "ar_hidden_ids";
   var items = [];
@@ -143,7 +143,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
   var loadFailed = false;
   var serverStateAvailable = false;
   var serverState = { saved_ids: [], hidden_ids: [], notes: {}, applications: {} };
-  var memCfg = { owner: "kianakun85", repo: "AR", branch: "main", path: "data/filtered.json" };
+  var memCfg = { owner: "kianakun85", repo: "artist-radar", branch: "main", path: "data/filtered.json" };
 
   function byId(id) { return document.getElementById(id); }
 
@@ -265,7 +265,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
   function loadData() {
     var cfg = getCfg();
     var owner = (cfg.owner || "kianakun85").trim();
-    var repo = (cfg.repo || "AR").trim();
+    var repo = (cfg.repo || "artist-radar").trim();
     var branch = (cfg.branch || "main").trim();
     var path = (cfg.path || "data/filtered.json").replace(/^\/+/, "");
     var urls = [
@@ -403,7 +403,7 @@ button.primary { background: var(--accent); color: var(--accent-text); border-co
     byId("btnSettings").addEventListener("click", function () {
       var cfg = getCfg();
       byId("cfgOwner").value = cfg.owner || "kianakun85";
-      byId("cfgRepo").value = cfg.repo || "AR";
+      byId("cfgRepo").value = cfg.repo || "artist-radar";
       byId("cfgBranch").value = cfg.branch || "main";
       byId("cfgPath").value = cfg.path || "data/filtered.json";
       byId("settingsModal").classList.add("active");
