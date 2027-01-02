@@ -59,6 +59,7 @@ def build_prompt(item: dict[str, Any], profile: dict[str, Any]) -> str:
         '  "exclusion_reason": "",\n'
         '  "recommendation": "한 줄 행동 권고"\n'
         "}\n\n"
+        "모든 score는 0~10 사이의 정수입니다.\n"
         "eligibility는 지원자 프로필의 나이·거주지·학력·매체를 공고 조건과 대조해 판단하고, "
         "확인할 수 없으면 insufficient_information.\n"
         "결과는 공개되므로 summary_ko, reason, recommendation 등 모든 문장에 지원자 개인정보를 쓰지 마세요.\n"
